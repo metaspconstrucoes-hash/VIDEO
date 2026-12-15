@@ -1,0 +1,250 @@
+{
+ "_doc": "Cue sheet. 'at' = video seconds where the sound's sync point lands. sync: onset (first sample above -30 dB of peak) | peak | start. Beat grid: music 474 at 121.0 BPM, beat B = 0.49588 s, music time == video time (track opens on a transient at 0.005 s). Bars: 0, 1.984, 3.967, 5.951, 7.934, 9.918, 11.901, 13.885, 15.868 (drop), 17.852, 19.835, 21.819 (button). T0 = 2 frames (0.066667 s) of pre-roll: EVERY 'at' below is on the musical clock; mix.py adds T0. Reason: the AAC encoder overshoots ~+4 dBTP on a full-level transient in its very first frame (measured), which makes the renderer's delivery guard cut the whole mix. The picture timeline uses the same T0.",
+ "duration": 23.1,
+ "sample_rate": 48000,
+ "music": {
+  "src": "music_474",
+  "in": 0.0,
+  "out": 21.819,
+  "gain_db": 0.0,
+  "fade_out": 0.03
+ },
+ "cues": [
+  {
+   "id": "amb",
+   "src": "sfx_819",
+   "at": 0.0,
+   "sync": "start",
+   "in": 12.0,
+   "len": 15.0,
+   "gain_db": -21,
+   "fade_in": 0.02,
+   "fade_out": 0.7,
+   "end": 14.876,
+   "lowpass": 9000,
+   "why": "real site bed under the real-work photos; out before the breakdown"
+  },
+  {
+   "id": "hook_hit",
+   "src": "sfx_563",
+   "at": 0.0,
+   "sync": "onset",
+   "gain_db": -4,
+   "why": "headline slams in on frame 0 (with the music downbeat)"
+  },
+  {
+   "id": "hook_metal",
+   "src": "sfx_2980",
+   "at": 0.0,
+   "sync": "onset",
+   "gain_db": -13,
+   "lowpass": 8000,
+   "why": "material layer: steel on site"
+  },
+  {
+   "id": "line2_nail",
+   "src": "sfx_830",
+   "at": 2.017,
+   "sync": "onset",
+   "gain_db": -7,
+   "why": "underline under 'Faça bem à primeira.' nails in (bar 1)"
+  },
+  {
+   "id": "seam_1",
+   "src": "sfx_2639",
+   "at": 3.967,
+   "sync": "peak",
+   "gain_db": -9,
+   "why": "S1 -> S2 upward cut (bar 2)"
+  },
+  {
+   "id": "st1_tape",
+   "src": "sfx_810",
+   "at": 4.1,
+   "sync": "onset",
+   "gain_db": -4,
+   "lowpass": 9000,
+   "why": "progress line extends to node 01 like a tape measure"
+  },
+  {
+   "id": "seam_2",
+   "src": "sfx_168",
+   "at": 5.951,
+   "sync": "peak",
+   "gain_db": -7,
+   "why": "stage 01 -> 02 upward cut (bar 3)"
+  },
+  {
+   "id": "st2_hammer",
+   "src": "sfx_830",
+   "at": 6.1,
+   "sync": "onset",
+   "gain_db": -9,
+   "why": "ESTRUTURA card lands"
+  },
+  {
+   "id": "seam_3",
+   "src": "sfx_3115",
+   "at": 7.934,
+   "sync": "peak",
+   "gain_db": -12,
+   "why": "stage 02 -> 03 upward cut (bar 4)"
+  },
+  {
+   "id": "st3_drill",
+   "src": "sfx_815",
+   "at": 8.08,
+   "sync": "onset",
+   "gain_db": -17,
+   "lowpass": 9000,
+   "why": "INSTALAÇÕES card lands"
+  },
+  {
+   "id": "seam_4",
+   "src": "sfx_168",
+   "at": 9.918,
+   "sync": "peak",
+   "gain_db": -7,
+   "why": "stage 03 -> 04 upward cut (bar 5)"
+  },
+  {
+   "id": "st4_switch",
+   "src": "sfx_2585",
+   "at": 10.4,
+   "sync": "onset",
+   "gain_db": -4,
+   "lowpass": 10000,
+   "why": "ceiling lights switch on (photo brightens on this frame)"
+  },
+  {
+   "id": "seam_5",
+   "src": "sfx_2639",
+   "at": 11.901,
+   "sync": "peak",
+   "gain_db": -10,
+   "why": "S2 -> works montage (bar 6)"
+  },
+  {
+   "id": "shut_1",
+   "src": "sfx_1133",
+   "at": 11.901,
+   "sync": "onset",
+   "gain_db": -9,
+   "why": "work photo 1 flashes in"
+  },
+  {
+   "id": "shut_2",
+   "src": "sfx_1133",
+   "at": 12.397,
+   "sync": "onset",
+   "gain_db": -8,
+   "why": "work photo 2"
+  },
+  {
+   "id": "shut_3",
+   "src": "sfx_1133",
+   "at": 12.893,
+   "sync": "onset",
+   "gain_db": -9,
+   "why": "work photo 3"
+  },
+  {
+   "id": "shut_4",
+   "src": "sfx_1133",
+   "at": 13.389,
+   "sync": "onset",
+   "gain_db": -9,
+   "why": "work photo 4"
+  },
+  {
+   "id": "shut_5",
+   "src": "sfx_1133",
+   "at": 13.885,
+   "sync": "onset",
+   "gain_db": -9,
+   "why": "work photo 5"
+  },
+  {
+   "id": "shut_6",
+   "src": "sfx_1133",
+   "at": 14.381,
+   "sync": "onset",
+   "gain_db": -8,
+   "why": "work photo 6"
+  },
+  {
+   "id": "riser",
+   "src": "sfx_790",
+   "at": 15.868,
+   "sync": "peak",
+   "gain_db": -6,
+   "why": "breakdown inhale into the logo"
+  },
+  {
+   "id": "drop_hit",
+   "src": "sfx_563",
+   "at": 15.868,
+   "sync": "onset",
+   "gain_db": -2,
+   "why": "logo lights up on the drop"
+  },
+  {
+   "id": "drop_bass",
+   "src": "sfx_2303",
+   "at": 15.868,
+   "sync": "onset",
+   "gain_db": -8,
+   "why": "tech sub under the logo hit"
+  },
+  {
+   "id": "logo_glint",
+   "src": "sfx_2669",
+   "at": 15.95,
+   "sync": "onset",
+   "gain_db": -16,
+   "lowpass": 9000,
+   "why": "glint sweeps across the mark"
+  },
+  {
+   "id": "word_rise",
+   "src": "sfx_3115",
+   "at": 16.364,
+   "sync": "peak",
+   "gain_db": -10,
+   "why": "wordmark rises (beat 33)"
+  },
+  {
+   "id": "tag_tick",
+   "src": "sfx_2568",
+   "at": 17.852,
+   "sync": "onset",
+   "gain_db": -7,
+   "why": "tagline lands (bar 9)"
+  },
+  {
+   "id": "cta_pop",
+   "src": "sfx_2573",
+   "at": 19.835,
+   "sync": "onset",
+   "gain_db": -11,
+   "why": "CTA pill lands (bar 10)"
+  },
+  {
+   "id": "end_sub",
+   "src": "sfx_2299",
+   "at": 21.819,
+   "sync": "onset",
+   "gain_db": -4,
+   "why": "button: music stops, logo pulses (bar 11)"
+  },
+  {
+   "id": "end_hit",
+   "src": "sfx_563",
+   "at": 21.819,
+   "sync": "onset",
+   "gain_db": -10,
+   "why": "body of the button"
+  }
+ ],
+ "offset": 0.066667
+}

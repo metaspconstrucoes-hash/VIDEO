@@ -3,6 +3,13 @@
 People, clients, vendors, talent, platform accounts. **Never store passwords, API keys or tokens.**
 Format: Name · role · how to reach (as given by the owner) · notes · last contact.
 
+## METASP Construções (owner's company / client)
+- Lubango, Huíla, Angola · WhatsApp +244 947 923 813 · site metaspbuild-tsztse8v.manus.space · brand file brands/metasp.md.
+
+## Resource authors
+- Mixkit (Envato) — free music/SFX library, mixkit.co · licences: Stock Music Free License, SFX Free License.
+- Diego Nava — composer of Mixkit 474 "What About Action?" (used in metasp-reels-001).
+
 ## Owner
 - GitHub: `metaspconstrucoes-hash` · repo `metaspconstrucoes-hash/VIDEO` (private) · owner of the Video Agent.
 

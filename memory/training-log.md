@@ -3,6 +3,18 @@
 Format: **date — test** · Goal · What was built · Result (numbers, QC) · Score /10 with reasons · Next.
 Scores are honest. A failure written down is worth more than a success claimed.
 
+## 2026-12-15 — Training 002 · METASP Construções 23 s Reels (real brand, PT-AO)
+- **Goal:** answer the owner's audio complaint and make a real ad with the owner's logo and company photos.
+- **Built:** hook / 4-stage process / 6-photo portfolio / logo end card; direction UP; music-structure edit
+  (bars, drop, breakdown); 1 licensed track + 17 real SFX recordings, 30 cues, every sound with a visible cause.
+- **Result:** check 0 errors (1 static false-positive warning). qc.py PASS with warnings: −14.1 LUFS, −2.1 dBTP,
+  23.100 s, h264 High BT.709, faststart; no `audio_lowered`; sync ±2 ms on hook/drop/button.
+- **Self-caught bugs:** card ghosting (immediateRender), black breakdown, frozen end hold, 3 safe-zone breaches,
+  2 AAC overshoots (first frame, head-cut click), scraped id/title mismatch.
+- **Score: 7.5/10.** Real brand, real photos, real sound, clean numbers. Held back by: no VO; stills only (no
+  footage); w3 photo is a 1.6× upscale; process/endcard still leave the bottom third empty; owner hasn't seen it.
+- **Next:** VO in PT-AO (ElevenLabs key or owner's own voice), real site footage, vector logo, 2 hook variants.
+
 ## 2026-12-15 — Training 001 · Alicerce 15 s Reels (fictional construction brand)
 - **Goal:** prove the full pipeline end to end on code-made motion: brief → script → build (HyperFrames)
   → original sound design (earshot) → master → render → QC → retro. No paid APIs, no stock.

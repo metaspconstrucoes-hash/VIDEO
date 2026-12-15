@@ -24,3 +24,7 @@ tmp/
 # HyperFrames scratch (snapshots, check artifacts) and reproducible intermediates
 projects/*/hf/.hyperframes/
 projects/*/hf/assets/soundtrack_raw.wav
+# Licensed audio: never commit raw sources or audio-only mixes (Mixkit licence: no redistribution). Rebuild with build_audio.sh
+projects/*/hf/assets/audio/src/
+projects/*/hf/assets/audio/soundtrack_raw.wav
+projects/*/hf/assets/audio/soundtrack.wav

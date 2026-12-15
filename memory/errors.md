@@ -3,6 +3,26 @@
 Format: **date — short title** · Symptom · Cause · Fix · Prevention. Newest first.
 Before any risky step (new tool, new API, long render), grep this file for the tool name.
 
+## 2026-12-15 — Process stage cards ghosted on top of each other (metasp-reels-001)
+- Symptom: snapshot at 4.6 s showed stage 1 with stage 3's pipes and dim labels showing through.
+- Cause: later stage entries were `fromTo({opacity:0.35}…)` at t>0 with default `immediateRender:true` — their
+  FROM state (opacity 0.35) is rendered from time 0, so all four cards were visible at once.
+- Fix: entries that start later from a hidden state use `opacity:0` in `from` (power4.out reaches 0.35 in ~1 frame).
+- Prevention: a `fromTo` placed later in a timeline paints its `from` immediately; `from` must equal the CSS
+  resting state, or set `immediateRender:false` (and then think about cold seeks). Always snapshot mid-scene.
+
+## 2026-12-15 — AAC overshoot +2 dBTP from the codec's first frame and from a head-cut click
+- Symptom: master −3 dBTP, AAC peaks +2 dBTP at 0.013 s and at 16.6 s.
+- Cause: (1) a full-level transient inside AAC's first frame overshoots ~+4 dB (also on the raw music);
+  (2) trimming a file before its sync point leaves a step (click) the codec rings on.
+- Fix: 2-frame audio pre-roll (T0 = 0.066667 s, picture shifted the same) + 3 ms fade on every head cut.
+- Prevention: never start a mix on a transient at sample 0; always fade cut heads.
+
+## 2026-12-15 — Mixkit scrape: SFX titles shifted by one card
+- Symptom: catalogue durations did not match the files. Cause: regex took the title from the previous card.
+- Fix: parse per `item-grid__item` block. IDs 788, 1143, 1144, 3046 return 403 — skip.
+- Prevention: verify id↔title↔duration on 3 samples before trusting any scraped catalogue.
+
 ## 2026-12-15 — Delivered MP4 at -22.5 LUFS although the WAV master measured -15.0 LUFS / -1.5 dBTP
 - Symptom: HyperFrames render printed `audio_lowered: Audio lowered 7.0 dB across the whole mix`; qc.py → FAIL -22.5 LUFS.
 - Cause: AAC encoding adds inter-sample overshoot (measured: WAV -1.5 dBTP → AAC 192k -0.2 dBTP, up to +3 dBTP

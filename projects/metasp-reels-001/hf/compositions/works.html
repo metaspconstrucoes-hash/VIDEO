@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #050911; overflow: hidden; }
+    #works-world { position: absolute; inset: 0; }
+    #works-head { position: absolute; left: 120px; top: 296px; font-family: "Sora", sans-serif; font-weight: 700; font-size: 64px;
+      letter-spacing: -0.03em; color: #f2f6fb; line-height: 1.02; }
+    #works-sub { position: absolute; left: 122px; top: 376px; font-family: "Manrope", sans-serif; font-weight: 700; font-size: 32px;
+      color: #6cc4f5; letter-spacing: 0.02em; }
+    #works-frame { position: absolute; left: 120px; top: 446px; width: 840px; height: 794px; border-radius: 34px; overflow: hidden;
+      background: #0b1322; box-shadow: 0 30px 80px rgba(0,0,0,0.55), 0 0 0 2px rgba(100,186,237,0.10); }
+    .works-photo { position: absolute; left: -33px; top: -40px; width: 907px; height: 875px; opacity: 0; transform-origin: 50% 50%; }
+    .works-photo img { width: 100%; height: 100%; display: block; }
+    #works-flash { position: absolute; inset: 0; background: #ffffff; opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="works" data-width="1080" data-height="1920">
+    <div id="works-world" class="clip" data-start="0" data-duration="2.97528">
+      <div id="works-head">Trabalhos realizados.</div>
+      <div id="works-sub">Lubango · Huíla · Angola</div>
+      <div id="works-frame">
+        <div id="works-p1" class="works-photo"><img src="assets/img/w1-pintura.jpg" alt="Pintura exterior" /></div>
+        <div id="works-p2" class="works-photo"><img src="assets/img/w2-estucagem.jpg" alt="Estucagem interior" /></div>
+        <div id="works-p3" class="works-photo"><img src="assets/img/w3-carpintaria.jpg" alt="Carpintaria integrada" /></div>
+        <div id="works-p4" class="works-photo"><img src="assets/img/w4-iluminacao.jpg" alt="Iluminação em tecto falso" /></div>
+        <div id="works-p5" class="works-photo"><img src="assets/img/w5-nichos.jpg" alt="Nichos com iluminação" /></div>
+        <div id="works-p6" class="works-photo"><img src="assets/img/w6-reforma.jpg" alt="Sala depois da reforma" /></div>
+        <div id="works-flash"></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const B = 0.49588;                       // local 0 = bar 6 of the music; one photo per beat (beats 24-29)
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#works-world", { y: 230, opacity: 0.35 }, { y: 0, opacity: 1, duration: 0.5, ease: "power4.out" }, 0);
+    for (let i = 0; i < 6; i++) {
+      const t = i * B, p = `#works-p${i + 1}`;
+      // Hard cut on the beat (shutter), arrival by inverse zoom 1.07 -> 1.0.
+      tl.fromTo(p, { opacity: 0 }, { opacity: 1, duration: 0.001, ease: "none" }, t);
+      tl.fromTo(p, { scale: 1.07 }, { scale: 1.0, duration: B, ease: "power2.out" }, t);
+      if (i < 5) tl.fromTo(p, { opacity: 1 }, { opacity: 0, duration: 0.001, ease: "none", immediateRender: false }, t + B);
+      if (i > 0) tl.fromTo("#works-flash", { opacity: 0.32 }, { opacity: 0, duration: 0.12, ease: "power2.out", immediateRender: false }, t);
+    }
+    // Into the breakdown: leave with the current (UP), the music drops its kick here.
+    tl.fromTo("#works-world", { y: 0 }, { y: -230, duration: 0.34, ease: "power4.in", immediateRender: false }, 2.97528 - 0.34);
+    tl.fromTo("#works-world", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "none", immediateRender: false }, 2.97528 - 0.2);
+    window.__timelines["works"] = tl;
+  </script>
+</template>

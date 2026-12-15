@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #050911; overflow: hidden; }
+    #endcard-world { position: absolute; inset: 0; }
+    #endcard-glow { position: absolute; left: -320px; top: -60px; width: 1400px; height: 1200px; opacity: 0;
+      background: radial-gradient(closest-side, rgba(75,134,222,0.55), rgba(54,68,187,0.18) 55%, rgba(5,9,17,0) 100%); }
+    #endcard-mark { position: absolute; left: 230px; top: 366px; width: 300px; height: 331px; transform-origin: 50% 50%; }
+    #endcard-mark img { width: 100%; height: 100%; display: block; }
+    #endcard-glint { position: absolute; inset: 0;
+      -webkit-mask-image: url(assets/img/logo-mark.png); -webkit-mask-size: 100% 100%; mask-image: url(assets/img/logo-mark.png); mask-size: 100% 100%;
+      background: linear-gradient(105deg, rgba(255,255,255,0) 38%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 62%);
+      background-size: 320% 100%; background-repeat: no-repeat; background-position: 110% 0; }
+    #endcard-word { position: absolute; left: 120px; top: 728px; width: 520px; height: 123px; }
+    #endcard-word img { width: 100%; height: 100%; display: block; }
+    #endcard-tag { position: absolute; left: 120px; top: 922px; font-family: "Sora", sans-serif; font-weight: 600;
+      font-size: 48px; letter-spacing: -0.02em; color: #f2f6fb; }
+    #endcard-cta-row { position: absolute; left: 120px; top: 1012px; display: flex; transform-origin: 0% 50%; }
+    #endcard-cta { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 40px; color: #ffffff; padding: 24px 52px; border-radius: 999px;
+      background: linear-gradient(90deg, #4b86de 0%, #3644bb 100%); box-shadow: 0 16px 44px rgba(54,68,187,0.45), inset 0 0 0 2px rgba(255,255,255,0.12); }
+    #endcard-wa { position: absolute; left: 122px; top: 1138px; font-family: "Manrope", sans-serif; font-weight: 700;
+      font-size: 36px; color: #c9d3e0; letter-spacing: 0.01em; }
+    #endcard-wa b { color: #6cc4f5; font-weight: 800; }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
+    <div id="endcard-world" class="clip" data-start="0" data-duration="8.15693">
+      <div id="endcard-glow"></div>
+      <div id="endcard-mark"><img src="assets/img/logo-mark.png" alt="METASP" /><div id="endcard-glint"></div></div>
+      <div id="endcard-word"><img src="assets/img/logo-wordmark-light.png" alt="METASP Construções" /></div>
+      <div id="endcard-tag">Concretize o seu sonho.</div>
+      <div id="endcard-cta-row"><div id="endcard-cta">Agende uma reunião →</div></div>
+      <div id="endcard-wa">WhatsApp <b>+244 947 923 813</b></div>
+    </div>
+  </div>
+  <script>
+    const B = 0.49588;                 // local 0 = beat 30 (breakdown); drop = beat 32
+    const DROP = 2 * B, WORD = 3 * B, TAG = 6 * B, CTA = 10 * B, BUTTON = 14 * B;
+    const tl = gsap.timeline({ paused: true });
+    // BREAKDOWN: stillness with intent. The mark inhales in the dark under the riser (one slow move, no wobble).
+    tl.fromTo("#endcard-mark", { opacity: 0.16, scale: 0.84, filter: "blur(14px) brightness(0.75)" },
+      { opacity: 0.5, scale: 0.93, filter: "blur(5px) brightness(0.75)", duration: DROP, ease: "sine.inOut" }, 0);
+    // DROP: the logo lights up on the downbeat.
+    tl.fromTo("#endcard-mark", { opacity: 0.5, scale: 1.12, filter: "blur(4px) brightness(1.9)" },
+      { opacity: 1, scale: 1, filter: "blur(0px) brightness(1)", duration: 0.62, ease: "expo.out", immediateRender: false }, DROP);
+    tl.fromTo("#endcard-glow", { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, DROP);
+    tl.fromTo("#endcard-glow", { opacity: 1 }, { opacity: 0.42, duration: 0.9, ease: "power2.out", immediateRender: false }, DROP + 0.06);
+    tl.fromTo("#endcard-glint", { backgroundPosition: "110% 0" }, { backgroundPosition: "-10% 0", duration: 0.7, ease: "power2.inOut" }, DROP + 0.08);
+    // The wordmark rises (current = UP) one beat later.
+    tl.fromTo("#endcard-word", { y: 44, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out" }, WORD);
+    // Bar 9: the promise. Bar 10: the action. Both arrive from below and then HOLD to the end (>= 3 s).
+    tl.fromTo("#endcard-tag", { y: 34, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, TAG);
+    tl.fromTo("#endcard-cta-row", { y: 40, opacity: 0, scale: 0.94 }, { y: 0, opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, CTA);
+    tl.fromTo("#endcard-wa", { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, CTA + 0.12);
+    // Slow breathing of the glow keeps the hold alive without moving any text.
+    tl.fromTo("#endcard-glow", { scale: 1 }, { scale: 1.08, duration: BUTTON - DROP, ease: "sine.inOut" }, DROP);
+    // BUTTON (bar 11): music stops on a sub hit, the mark pulses once.
+    tl.fromTo("#endcard-mark", { scale: 1 }, { keyframes: [{ scale: 1.05, duration: 0.08 }, { scale: 1, duration: 0.5 }], ease: "power2.out", immediateRender: false }, BUTTON);
+    tl.fromTo("#endcard-glow", { opacity: 0.42 }, { opacity: 0.95, duration: 0.06, ease: "none", immediateRender: false }, BUTTON);
+    tl.fromTo("#endcard-glow", { opacity: 0.95 }, { opacity: 0.32, duration: 1.0, ease: "power2.out", immediateRender: false }, BUTTON + 0.06);
+    // Slow push-in on the whole card from the drop to the end: the frame never freezes on the hold.
+    tl.fromTo("#endcard-world", { scale: 1 }, { scale: 1.04, transformOrigin: "120px 768px", duration: 8.15693 - DROP, ease: "sine.inOut" }, DROP);
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>

@@ -1,0 +1,96 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #050911; overflow: hidden; }
+    #process-world { position: absolute; inset: 0; }
+    #process-glow { position: absolute; left: -200px; top: 200px; width: 1480px; height: 1300px;
+      background: radial-gradient(closest-side, rgba(75,134,222,0.20), rgba(54,68,187,0.06) 60%, rgba(5,9,17,0) 100%); }
+    #process-head { position: absolute; left: 120px; top: 296px; font-family: "Sora", sans-serif; font-weight: 700; font-size: 64px;
+      line-height: 1.02; letter-spacing: -0.03em; color: #f2f6fb; }
+    #process-head em { font-style: normal; color: #6cc4f5; }
+    #process-track { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #process-base { stroke: #22324d; stroke-width: 5; stroke-linecap: round; }
+    .process-seg { stroke: #64baed; stroke-width: 5; stroke-linecap: round; }
+    .process-ring { fill: #050911; stroke: #2c3f5f; stroke-width: 4; }
+    .process-dot { fill: #64baed; }
+    #process-card { position: absolute; left: 120px; top: 476px; width: 840px; height: 764px; border-radius: 34px; overflow: hidden;
+      background: #0b1322; box-shadow: 0 30px 80px rgba(0,0,0,0.55), 0 0 0 2px rgba(100,186,237,0.10); }
+    .process-stage { position: absolute; inset: 0; opacity: 0; }
+    .process-photo { position: absolute; left: -34px; top: -30px; width: 908px; height: 821px; transform-origin: 50% 50%; }
+    .process-photo img { width: 100%; height: 100%; display: block; }
+    .process-fade { position: absolute; left: 0; right: 0; bottom: 0; height: 380px;
+      background: linear-gradient(180deg, rgba(5,9,17,0) 0%, rgba(5,9,17,0.72) 52%, rgba(5,9,17,0.94) 100%); }
+    .process-label { position: absolute; left: 40px; bottom: 40px; }
+    .process-num { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 30px; letter-spacing: 0.14em; color: #6cc4f5; }
+    .process-title { font-family: "Sora", sans-serif; font-weight: 700; font-size: 66px; letter-spacing: -0.03em; color: #f2f6fb; line-height: 1.05; margin-top: 6px; }
+    .process-line { font-family: "Manrope", sans-serif; font-weight: 600; font-size: 34px; color: #c9d3e0; margin-top: 8px; }
+  </style>
+  <div id="root" data-composition-id="process" data-width="1080" data-height="1920">
+    <div id="process-world" class="clip" data-start="0" data-duration="7.93408">
+      <div id="process-glow"></div>
+      <div id="process-head">Do projecto<br /><em>à entrega.</em></div>
+      <svg id="process-track" viewBox="0 0 1080 1920">
+        <line id="process-base" x1="560" y1="356" x2="944" y2="356" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+        <line id="process-a1" class="process-seg" x1="560" y1="356" x2="688" y2="356" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+        <line id="process-a2" class="process-seg" x1="688" y1="356" x2="816" y2="356" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+        <line id="process-a3" class="process-seg" x1="816" y1="356" x2="944" y2="356" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+        <circle id="process-r1" class="process-ring" cx="560" cy="356" r="17" /><circle id="process-d1" class="process-dot" cx="560" cy="356" r="10" />
+        <circle id="process-r2" class="process-ring" cx="688" cy="356" r="17" /><circle id="process-d2" class="process-dot" cx="688" cy="356" r="10" />
+        <circle id="process-r3" class="process-ring" cx="816" cy="356" r="17" /><circle id="process-d3" class="process-dot" cx="816" cy="356" r="10" />
+        <circle id="process-r4" class="process-ring" cx="944" cy="356" r="17" /><circle id="process-d4" class="process-dot" cx="944" cy="356" r="10" />
+      </svg>
+      <div id="process-card">
+        <div id="process-s1" class="process-stage">
+          <div class="process-photo"><img src="assets/img/st1-projecto.jpg" alt="Projecto em CAD no escritório METASP" /></div>
+          <div class="process-fade"></div>
+          <div class="process-label"><div class="process-num">01</div><div class="process-title">Projecto</div><div class="process-line">A sua visão, desenhada.</div></div>
+        </div>
+        <div id="process-s2" class="process-stage">
+          <div class="process-photo"><img src="assets/img/st2-estrutura.jpg" alt="Equipa METASP em obra" /></div>
+          <div class="process-fade"></div>
+          <div class="process-label"><div class="process-num">02</div><div class="process-title">Estrutura</div><div class="process-line">Qualidade e rigor técnico.</div></div>
+        </div>
+        <div id="process-s3" class="process-stage">
+          <div class="process-photo"><img src="assets/img/st3-instalacoes.jpg" alt="Canalização em execução" /></div>
+          <div class="process-fade"></div>
+          <div class="process-label"><div class="process-num">03</div><div class="process-title">Instalações</div><div class="process-line">Eléctrica e canalização.</div></div>
+        </div>
+        <div id="process-s4" class="process-stage">
+          <div class="process-photo"><img src="assets/img/st4-acabamentos.jpg" alt="Tecto em gesso com iluminação" /></div>
+          <div class="process-fade"></div>
+          <div class="process-label"><div class="process-num">04</div><div class="process-title">Acabamentos</div><div class="process-line">Gesso, pintura, carpintaria.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const B = 0.49588, BAR = 4 * B;            // local 0 = bar 2 of the music
+    const tl = gsap.timeline({ paused: true });
+    // Entry mid-flight with the current (UP), continuing the hook's exit velocity.
+    tl.fromTo("#process-world", { y: 230, opacity: 0.35 }, { y: 0, opacity: 1, duration: 0.5, ease: "power4.out" }, 0);
+    // The track extends like a tape measure (sound: tape extend), then each node lights on its bar.
+    tl.fromTo("#process-base", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.42, ease: "power3.out" }, 0.1);
+    for (let i = 0; i < 4; i++) {
+      const t = i * BAR;
+      tl.fromTo(`#process-d${i + 1}`, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.32, ease: "back.out(2.4)" }, t + 0.12);
+      tl.fromTo(`#process-r${i + 1}`, { stroke: "#2c3f5f" }, { stroke: "#64baed", duration: 0.2, ease: "none" }, t + 0.12);
+      if (i > 0) tl.fromTo(`#process-a${i}`, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.36, ease: "power3.out" }, t);
+      // Stage card: enters mid-flight from below; previous leaves up (cut-the-curve inside the card window).
+      const s = `#process-s${i + 1}`;
+      if (i === 0) tl.fromTo(s, { opacity: 1, y: 0 }, { opacity: 1, y: 0, duration: 0.01 }, 0);
+      else tl.fromTo(s, { y: 230, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: "power4.out" }, t);
+      if (i < 3) {
+        tl.fromTo(s, { y: 0 }, { y: -230, duration: 0.34, ease: "power4.in", immediateRender: false }, t + BAR - 0.34);
+        tl.fromTo(s, { opacity: 1 }, { opacity: 0, duration: 0.16, ease: "none", immediateRender: false }, t + BAR - 0.16);
+      }
+      // Each photo drifts the same way the film travels (slow, single direction).
+      tl.fromTo(`${s} .process-photo`, { scale: 1.0, y: 18 }, { scale: 1.04, y: -18, duration: BAR + 0.2, ease: "none" }, t);
+      tl.fromTo(`${s} .process-label`, { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: "power3.out" }, t + 0.08);
+    }
+    // Stage 04: the ceiling lights come on (sound: light switch at local 6.433).
+    tl.fromTo("#process-s4 .process-photo img", { filter: "brightness(0.42) saturate(0.7)" }, { filter: "brightness(1) saturate(1)", duration: 0.1, ease: "power1.out" }, 6.433);
+    // Exit with the current (UP) into the works montage.
+    tl.fromTo("#process-world", { y: 0 }, { y: -230, duration: 0.34, ease: "power4.in", immediateRender: false }, 7.93408 - 0.34);
+    tl.fromTo("#process-world", { opacity: 1 }, { opacity: 0, duration: 0.18, ease: "none", immediateRender: false }, 7.93408 - 0.18);
+    window.__timelines["process"] = tl;
+  </script>
+</template>

@@ -3,6 +3,22 @@
 Format: **date — technique** · Context · What worked (numbers) · Evidence (file/render). Newest first.
 A lesson that holds 3 times gets promoted into a `video-*` skill.
 
+## 2026-12-15 — Real-recording sound design pipeline (metasp-reels-001) — fixes "audio not high quality"
+- Training 001 audio sounded cheap because every sound was synthesised (earshot) over a synthetic bed.
+- Pipeline that worked: one licensed music track as the clock → beat grid from a low-band kick envelope
+  (librosa beat tracker drifted 124 ms) → cue sheet where every sound has a visible cause → real SFX
+  recordings (Mixkit) placed by onset/peak sync → audibility check (30 ms energy vs. music, raise masked cues)
+  → AAC-safe master (−3 dBTP oversampled) → measure the MP4. Result −14.1 LUFS, −2.1 dBTP, sync ±2 ms.
+- Files: projects/metasp-reels-001/hf/assets/audio/ (sources.json, cues.json, mix.py, MASTER.md, build_audio.sh).
+
+## 2026-12-15 — Cut picture to the music's structure, not just its beats
+- Drop (bar 8) = logo lights; breakdown (kick out) = stillness, mark inhales; one stage per bar; one photo
+  per beat; music ends on the button. The film feels "edited" because each section changes on a bar line.
+
+## 2026-12-15 — End-card holds need a slow push
+- qc.py flagged 1–1.7 s freezes on the end card; a 1.04 push (sine.inOut, origin at the left text edge so
+  copy stays inside the safe zone) over the hold removed them without visible motion noise.
+
 ## 2026-12-15 — AAC-safe master: band-limit, oversample, -3 dBTP ceiling (Training 001)
 - Chain: `acompressor(-22dB,3:1,8/120ms) → volume → lowpass 16k → aresample 192k → alimiter limit=0.708 → soxr 48k`.
 - Numbers: −14.6 LUFS master / −2.97 dBTP; AAC 96–320k all ≤ −1.7 dBTP; delivered −14.7 LUFS / −1.2 dBTP.

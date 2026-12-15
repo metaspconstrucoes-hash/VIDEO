@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #050911; overflow: hidden; }
+    #hook-world { position: absolute; inset: 0; }
+    #hook-bg { position: absolute; left: -54px; top: -96px; width: 1188px; height: 2112px; transform-origin: 50% 40%; }
+    #hook-bg img { width: 100%; height: 100%; display: block; }
+    #hook-shade { position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(5,9,17,0.92) 0%, rgba(5,9,17,0.78) 30%, rgba(5,9,17,0.25) 58%, rgba(5,9,17,0.10) 72%, rgba(5,9,17,0.70) 100%); }
+    #hook-copy { position: absolute; left: 120px; top: 352px; transform-origin: 0% 50%; }
+    .hook-big { display: block; font-family: "Sora", sans-serif; font-weight: 800; color: #f2f6fb; letter-spacing: -0.035em; line-height: 0.94; }
+    #hook-l1 { font-size: 196px; }
+    #hook-l2 { font-size: 104px; margin-top: 6px; }
+    #hook-sub { position: absolute; left: 122px; top: 674px; font-family: "Manrope", sans-serif; font-weight: 800; font-size: 60px; color: #6cc4f5; letter-spacing: -0.01em; }
+    #hook-rule { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #hook-rule line { stroke: #64baed; stroke-width: 6; stroke-linecap: round; }
+    #hook-node { fill: #64baed; }
+    #hook-node-ring { fill: none; stroke: #64baed; stroke-width: 4; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-world" class="clip" data-start="0" data-duration="4.03371">
+      <div id="hook-bg"><img src="assets/img/hook-obra.jpg" alt="Obra METASP em estrutura de tijolo" /></div>
+      <div id="hook-shade"></div>
+      <div id="hook-copy">
+        <span id="hook-l1" class="hook-big">VAI</span>
+        <span id="hook-l2" class="hook-big">CONSTRUIR?</span>
+      </div>
+      <div id="hook-sub">Faça bem à primeira.</div>
+      <svg id="hook-rule" viewBox="0 0 1080 1920">
+        <line id="hook-rule-line" x1="124" y1="776" x2="700" y2="776" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" />
+        <circle id="hook-node-ring" cx="712" cy="776" r="18" />
+        <circle id="hook-node" cx="712" cy="776" r="11" />
+      </svg>
+    </div>
+  </div>
+  <script>
+    const T0 = 2 / 30;          // audio pre-roll (frames 0-1 hold the hook, fully readable)
+    const B = 0.49588;          // beat at 121.0 BPM
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0: the claim is already on screen. On T0 (the music's first downbeat + the deep hit) it slams home.
+    tl.fromTo("#hook-copy", { scale: 1.14 }, { scale: 1, duration: 0.42, ease: "expo.out" }, T0);
+    tl.fromTo("#hook-world", { y: 0 }, { keyframes: [{ y: 14, duration: 0.04 }, { y: -7, duration: 0.05 }, { y: 3, duration: 0.05 }, { y: 0, duration: 0.06 }], ease: "none" }, T0);
+    tl.fromTo("#hook-bg", { filter: "brightness(1.45)" }, { filter: "brightness(1)", duration: 0.5, ease: "power2.out" }, T0);
+    // Camera with intent: one slow push across the whole hook (never idle).
+    tl.fromTo("#hook-bg", { scale: 1 }, { scale: 1.06, duration: 4.03, ease: "sine.inOut" }, 0);
+    // Bar 1: the answer. Text rises (current = UP), the rule draws like a chalk line and is nailed by its node.
+    tl.fromTo("#hook-sub", { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, T0 + 4 * B - 0.03);
+    tl.fromTo("#hook-rule-line", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.3, ease: "power3.out" }, T0 + 4 * B - 0.03);
+    tl.fromTo(["#hook-node", "#hook-node-ring"], { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.3, ease: "back.out(2.2)" }, T0 + 2.017 - 0.02);
+    // Exit with the current (UP): accelerate out, cut mid-motion on bar 2.
+    tl.fromTo("#hook-world", { y: 0 }, { y: -230, duration: 0.34, ease: "power4.in", immediateRender: false }, 4.03371 - 0.34);
+    tl.fromTo("#hook-world", { opacity: 1 }, { opacity: 0, duration: 0.18, ease: "none", immediateRender: false }, 4.03371 - 0.18);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

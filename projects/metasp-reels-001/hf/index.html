@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-AO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* METASP Construções — Reels 001 (PT-AO). Brand: the owner's logo (assets/img/logo-*.png, keyed from the
+         original they supplied). Accent gradient sampled from the mark: #64BAED -> #4B86DE -> #3644BB.
+         Type: Sora (display) + Manrope (text), the brand site's fonts, served locally (OFL).
+         CLOCK: music 474 at 121.0 BPM, beat B = 0.49588 s; T0 = 2 frames of audio pre-roll (see assets/audio/cues.json).
+         Scene hosts start on bar lines: video time = T0 + k*B. */
+      @font-face { font-family: 'Manrope'; font-style: normal; font-weight: 500 800; font-display: block; src: url('assets/fonts/manrope-var-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+      @font-face { font-family: 'Manrope'; font-style: normal; font-weight: 500 800; font-display: block; src: url('assets/fonts/manrope-var-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Sora'; font-style: normal; font-weight: 600 800; font-display: block; src: url('assets/fonts/sora-var-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+      @font-face { font-family: 'Sora'; font-style: normal; font-weight: 600 800; font-display: block; src: url('assets/fonts/sora-var-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #050911; }
+      #root { width: 100%; height: 100%; background: #050911; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="23.1" data-width="1080" data-height="1920">
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html"
+           data-start="0" data-duration="4.03371" data-track-index="1" data-track-kind="graphics"
+           data-width="1080" data-height="1920"></div>
+      <div id="process" data-composition-id="process" data-composition-src="compositions/process.html"
+           data-start="4.03371" data-duration="7.93408" data-track-index="1" data-track-kind="graphics"
+           data-width="1080" data-height="1920"></div>
+      <div id="works" data-composition-id="works" data-composition-src="compositions/works.html"
+           data-start="11.96779" data-duration="2.97528" data-track-index="1" data-track-kind="graphics"
+           data-width="1080" data-height="1920"></div>
+      <div id="endcard" data-composition-id="endcard" data-composition-src="compositions/endcard.html"
+           data-start="14.94307" data-duration="8.15693" data-track-index="1" data-track-kind="graphics"
+           data-width="1080" data-height="1920"></div>
+      <audio id="soundtrack" class="clip" src="assets/audio/soundtrack.wav" data-start="0" data-duration="23.1"
+             data-track-index="2" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

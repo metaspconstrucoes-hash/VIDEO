@@ -2,6 +2,13 @@
 
 Newest first. Record the owner's words where possible.
 
+## 2026-12-15 — autonomy, audio, logo
+- "Act completely autonomously… I trust you. Just go… Don't ask me none." → run approval gates myself, log them.
+- Audio quality matters: Training 001 audio was "not high quality enough". Use real recordings + licensed music.
+- **Use the logo the owner sent (Drive). Never the logo on the website.**
+- The agent will make all kinds of videos, not only construction; owner will feed examples and assets later.
+- Liked Training 001 visuals: "not bad… really impressive".
+
 ## 2026-12-15 — founding brief
 - Goal: "master video creation" — every discipline connected to video, at premium/ad-agency level.
 - Wants the agent to behave as a professional premium video maker, ad specialist, 50+ years of experience.

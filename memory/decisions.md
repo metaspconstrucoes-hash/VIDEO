@@ -2,6 +2,18 @@
 
 Format: **date — decision** · Options · Chosen · Why · Revisit when.
 
+## 2026-12-15 — Licensed audio is never committed (metasp-reels-001)
+- Options: commit raw Mixkit files / commit the mixed soundtrack / commit only manifest + scripts.
+- Chosen: manifest (`sources.json`, URLs + licence read date) + `fetch.py` + `mix.py` + `build_audio.sh`; src/, raw
+  and master WAVs gitignored. Why: Mixkit licences forbid standalone redistribution; the film is the licensed use.
+
+## 2026-12-15 — Music for METASP 001: Mixkit 474 "What About Action?" (Diego Nava)
+- Compared with 471: 474 has a drop on bar 8 and a breakdown at beat 30 that fit a 23 s arc, darker timbre (centroid 2.57 kHz).
+- Licence limit: online/social only — re-license before any TV/radio use.
+
+## 2026-12-15 — METASP motion direction = UP ("building rises")
+- Every seam exits up and enters from below; photos drift up. One current for the whole film.
+
 ## 2026-12-15 — HyperFrames usage telemetry left OFF
 - The HyperFrames CLI offers an anonymous usage beacon (`events`). Not enabled: no owner consent yet.
 - Revisit when: the owner says yes/no (record it in preferences.md).
