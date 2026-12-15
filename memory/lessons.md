@@ -3,6 +3,14 @@
 Format: **date — technique** · Context · What worked (numbers) · Evidence (file/render). Newest first.
 A lesson that holds 3 times gets promoted into a `video-*` skill.
 
+## 2026-12-15 — Light delivery encode (4.9 MB for 23 s, no visible loss)
+- HyperFrames "delivery" render came out 21.5 MB. Re-encode: `ffmpeg -i in.mp4 -c:v libx264 -preset slow -crf 23
+  -profile:v high -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a copy
+  -movflags +faststart out_small.mp4` → 4.9 MB, audio copied bit-exact, qc.py identical (−14.1 LUFS, −2.1 dBTP).
+- Always run this step and send the light file first; keep the big render locally as the master. Re-check
+  the light file with qc.py (and look at a frame) before sending; raise quality (crf 20) only if banding shows
+  on dark gradients.
+
 ## 2026-12-15 — Real-recording sound design pipeline (metasp-reels-001) — fixes "audio not high quality"
 - Training 001 audio sounded cheap because every sound was synthesised (earshot) over a synthetic bed.
 - Pipeline that worked: one licensed music track as the clock → beat grid from a low-band kick envelope

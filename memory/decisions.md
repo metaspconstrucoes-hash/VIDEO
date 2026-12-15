@@ -2,6 +2,10 @@
 
 Format: **date — decision** · Options · Chosen · Why · Revisit when.
 
+## 2026-12-15 — Delivery size policy
+- Chosen: after every render, make `<name>_small.mp4` (crf 23, slow, audio copy) and deliver that; master stays local.
+- Why: owner could not download 21.5 MB; the light file downloaded fine. Revisit if banding appears.
+
 ## 2026-12-15 — Licensed audio is never committed (metasp-reels-001)
 - Options: commit raw Mixkit files / commit the mixed soundtrack / commit only manifest + scripts.
 - Chosen: manifest (`sources.json`, URLs + licence read date) + `fetch.py` + `mix.py` + `build_audio.sh`; src/, raw

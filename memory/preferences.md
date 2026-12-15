@@ -2,6 +2,10 @@
 
 Newest first. Record the owner's words where possible.
 
+## 2026-12-15 — deliver LIGHT files, same quality
+- The 21.5 MB render would not download; the 4.9 MB re-encode did. Owner: "Lighter videos without editing quality.
+  We want things that have lots of qualities but are lighter." → ship the light file as the primary delivery.
+
 ## 2026-12-15 — autonomy, audio, logo
 - "Act completely autonomously… I trust you. Just go… Don't ask me none." → run approval gates myself, log them.
 - Audio quality matters: Training 001 audio was "not high quality enough". Use real recordings + licensed music.
