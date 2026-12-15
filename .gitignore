@@ -1,0 +1,23 @@
+# Media and renders stay out of git (commit sources, briefs, credits, QC reports, small previews only)
+projects/*/assets/footage/*
+projects/*/assets/audio/**/*.wav
+projects/*/build/*
+projects/*/out/*.mp4
+projects/*/out/*.mov
+projects/*/out/*.webm
+!**/.gitkeep
+*.mov
+*.mxf
+*.braw
+*.r3d
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.key
+*.pem
+.DS_Store
+renders/
+tmp/

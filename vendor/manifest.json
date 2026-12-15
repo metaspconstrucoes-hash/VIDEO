@@ -1,0 +1,429 @@
+{
+  "$comment": "Upstream sources for the Video Agent. tools/vendor_sync.py copies each `skills` entry into .claude/skills/<dest> (with SOURCE.md + LICENSE) so Claude Code loads it. Edit here, then run: python3 tools/vendor_sync.py",
+  "repos": [
+    {
+      "id": "cinematic-skill",
+      "repo": "Moh4696/cinematic-skill",
+      "license": "MIT",
+      "link": "go.nicksaraev.com/cinematic-skill",
+      "skills": [
+        {
+          "src": "skills/cinematic-film",
+          "dest": "cinematic-film"
+        }
+      ],
+      "copy": [
+        {
+          "src": "PROMPT.md",
+          "dest": "library/cinematic-skill/PROMPT.md"
+        }
+      ]
+    },
+    {
+      "id": "openmontage",
+      "repo": "OpenMontageInc/OpenMontage",
+      "license": "AGPL-3.0 (OpenMontage code). Individual third-party skills carry their own licence (ElevenLabs/Vercel/BFL = MIT).",
+      "link": "go.nicksaraev.com/openmontage",
+      "skills": [
+        {
+          "src": ".claude/skills/video-understand",
+          "dest": "video-understand"
+        },
+        {
+          "src": ".claude/skills/video-download",
+          "dest": "video-download"
+        },
+        {
+          "src": ".claude/skills/ai-video-gen",
+          "dest": "ai-video-gen"
+        },
+        {
+          "src": ".claude/skills/ltx2",
+          "dest": "ltx2"
+        },
+        {
+          "src": ".claude/skills/acestep",
+          "dest": "acestep"
+        },
+        {
+          "src": ".claude/skills/playwright-recording",
+          "dest": "playwright-recording"
+        },
+        {
+          "src": ".claude/skills/manim-composer",
+          "dest": "manim-composer"
+        },
+        {
+          "src": ".claude/skills/manimce-best-practices",
+          "dest": "manimce-best-practices"
+        },
+        {
+          "src": ".claude/skills/visual-style",
+          "dest": "visual-style"
+        },
+        {
+          "src": ".claude/skills/elevenlabs",
+          "dest": "elevenlabs"
+        },
+        {
+          "src": ".claude/skills/video-translate",
+          "dest": "video-translate"
+        },
+        {
+          "src": ".claude/skills/avatar-video",
+          "dest": "avatar-video"
+        },
+        {
+          "src": ".claude/skills/create-video",
+          "dest": "create-video"
+        },
+        {
+          "src": ".claude/skills/lottie-bodymovin",
+          "dest": "lottie-bodymovin"
+        },
+        {
+          "src": ".claude/skills/framer-motion",
+          "dest": "framer-motion"
+        },
+        {
+          "src": ".claude/skills/flux-best-practices",
+          "dest": "flux-best-practices"
+        },
+        {
+          "src": ".agents/skills/gsap-react",
+          "dest": "gsap-react"
+        }
+      ],
+      "copy": [
+        {
+          "src": "skills",
+          "dest": "library/openmontage/skills"
+        },
+        {
+          "src": "pipeline_defs",
+          "dest": "library/openmontage/pipeline_defs"
+        },
+        {
+          "src": "AGENT_GUIDE.md",
+          "dest": "library/openmontage/AGENT_GUIDE.md"
+        },
+        {
+          "src": "PROJECT_CONTEXT.md",
+          "dest": "library/openmontage/PROJECT_CONTEXT.md"
+        },
+        {
+          "src": "PROMPT_GALLERY.md",
+          "dest": "library/openmontage/PROMPT_GALLERY.md"
+        },
+        {
+          "src": "LICENSE",
+          "dest": "library/openmontage/LICENSE"
+        }
+      ]
+    },
+    {
+      "id": "remotion",
+      "repo": "remotion-dev/remotion",
+      "license": "Remotion License: free for individuals, for-profits with <=3 employees, non-profits; a Company License is required above that.",
+      "link": "go.nicksaraev.com/remotion",
+      "sparse": [
+        "packages/skills"
+      ],
+      "skills": [
+        {
+          "src": "packages/skills/skills/remotion-best-practices",
+          "dest": "remotion-best-practices"
+        },
+        {
+          "src": "packages/skills/skills/remotion-create",
+          "dest": "remotion-create"
+        },
+        {
+          "src": "packages/skills/skills/remotion-markup",
+          "dest": "remotion-markup"
+        },
+        {
+          "src": "packages/skills/skills/remotion-elements",
+          "dest": "remotion-elements"
+        },
+        {
+          "src": "packages/skills/skills/remotion-captions",
+          "dest": "remotion-captions"
+        },
+        {
+          "src": "packages/skills/skills/remotion-render",
+          "dest": "remotion-render"
+        },
+        {
+          "src": "packages/skills/skills/remotion-studio",
+          "dest": "remotion-studio"
+        },
+        {
+          "src": "packages/skills/skills/remotion-interactivity",
+          "dest": "remotion-interactivity"
+        },
+        {
+          "src": "packages/skills/skills/remotion-maps",
+          "dest": "remotion-maps"
+        },
+        {
+          "src": "packages/skills/skills/remotion-multimedia",
+          "dest": "remotion-multimedia"
+        },
+        {
+          "src": "packages/skills/skills/remotion-docs",
+          "dest": "remotion-docs"
+        },
+        {
+          "src": "packages/skills/skills/remotion-upgrade",
+          "dest": "remotion-upgrade"
+        },
+        {
+          "src": "packages/skills/skills/remotion-saas",
+          "dest": "remotion-saas"
+        },
+        {
+          "src": "packages/skills/skills/remotion-license",
+          "dest": "remotion-license"
+        }
+      ]
+    },
+    {
+      "id": "earshot",
+      "repo": "Leonxlnx/earshot",
+      "license": "MIT",
+      "link": "go.nicksaraev.com/earshot-video-editor (also /earshot-edit-video, /ig-earshot)",
+      "skills": [
+        {
+          "src": "skills/earshot",
+          "dest": "earshot"
+        },
+        {
+          "src": "skills/real-sound",
+          "dest": "real-sound"
+        }
+      ]
+    },
+    {
+      "id": "videolingo",
+      "repo": "Huanshere/VideoLingo",
+      "license": "Apache-2.0",
+      "link": "go.nicksaraev.com/videolingo",
+      "skills": [],
+      "copy": [
+        {
+          "src": "docs/api.md",
+          "dest": "library/videolingo/api.md"
+        },
+        {
+          "src": "config.yaml",
+          "dest": "library/videolingo/config.yaml"
+        },
+        {
+          "src": "LICENSE",
+          "dest": "library/videolingo/LICENSE"
+        }
+      ]
+    },
+    {
+      "id": "hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "license": "Apache-2.0",
+      "link": "go.nicksaraev.com/hyperframes-edit-video",
+      "skills": [
+        {
+          "src": "skills/hyperframes",
+          "dest": "hyperframes"
+        },
+        {
+          "src": "skills/hyperframes-cli",
+          "dest": "hyperframes-cli"
+        },
+        {
+          "src": "skills/hyperframes-registry",
+          "dest": "hyperframes-registry"
+        },
+        {
+          "src": "skills/reverse-any-video",
+          "dest": "reverse-any-video"
+        },
+        {
+          "src": "skills/media-use",
+          "dest": "media-use"
+        },
+        {
+          "src": "skills/style-sampling",
+          "dest": "style-sampling"
+        },
+        {
+          "src": "skills/slideshow",
+          "dest": "slideshow"
+        },
+        {
+          "src": "skills/figma",
+          "dest": "figma"
+        },
+        {
+          "src": "skills/remotion-to-hyperframes",
+          "dest": "remotion-to-hyperframes"
+        },
+        {
+          "src": ".claude/skills/motion-doctrine",
+          "dest": "motion-doctrine"
+        },
+        {
+          "src": ".claude/skills/cut-the-curve",
+          "dest": "cut-the-curve"
+        },
+        {
+          "src": ".claude/skills/seam-craft",
+          "dest": "seam-craft"
+        },
+        {
+          "src": ".claude/skills/oversized-cursor",
+          "dest": "oversized-cursor"
+        },
+        {
+          "src": ".claude/skills/captions-overlay",
+          "dest": "captions-overlay"
+        },
+        {
+          "src": ".claude/skills/changelog-video",
+          "dest": "changelog-video"
+        }
+      ]
+    },
+    {
+      "id": "ffmpeg-skill",
+      "repo": "kajisho5/ffmpeg-skill",
+      "license": "MIT",
+      "link": "go.nicksaraev.com/ffmpeg-skill",
+      "skills": [
+        {
+          "src": ".",
+          "dest": "ffmpeg-skill",
+          "only": [
+            "SKILL.md",
+            "LICENSE",
+            "scripts",
+            "references",
+            "templates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "autoclip",
+      "repo": "zhouxiaoka/autoclip",
+      "license": "MIT",
+      "link": "go.nicksaraev.com/autoclip-edit-video",
+      "skills": [
+        {
+          "src": "skills/autoclip",
+          "dest": "autoclip"
+        },
+        {
+          "src": "skills/template-cloner",
+          "dest": "template-cloner"
+        }
+      ]
+    },
+    {
+      "id": "motion-skills",
+      "repo": "iart-ai/motion-skills",
+      "license": "MIT",
+      "link": "go.nicksaraev.com/motion-skills",
+      "skills": [
+        {
+          "src": "skills/animation-principles",
+          "dest": "animation-principles"
+        },
+        {
+          "src": "skills/motion-art-direction",
+          "dest": "motion-art-direction"
+        },
+        {
+          "src": "skills/explainer-video",
+          "dest": "explainer-video"
+        },
+        {
+          "src": "skills/repo-launch-video",
+          "dest": "repo-launch-video"
+        },
+        {
+          "src": "skills/remotion-video",
+          "dest": "remotion-video"
+        },
+        {
+          "src": "skills/javascript-animation",
+          "dest": "javascript-animation"
+        },
+        {
+          "src": "skills/chart-animation",
+          "dest": "chart-animation"
+        },
+        {
+          "src": "skills/animated-infographic",
+          "dest": "animated-infographic"
+        },
+        {
+          "src": "skills/talking-head-b-roll",
+          "dest": "talking-head-b-roll"
+        },
+        {
+          "src": "skills/lower-thirds",
+          "dest": "lower-thirds"
+        }
+      ]
+    },
+    {
+      "id": "clipwing-skills",
+      "repo": "Clipwing/skills",
+      "license": "No LICENSE file upstream. README invites copying skill folders into .claude/skills. Personal/private use only; do not redistribute.",
+      "link": "go.nicksaraev.com/ig-3-sfx-skills",
+      "skills": [
+        {
+          "src": "skills/real-sfx",
+          "dest": "real-sfx"
+        },
+        {
+          "src": "skills/hyperframes-to-after-effects",
+          "dest": "hyperframes-to-after-effects"
+        }
+      ]
+    },
+    {
+      "id": "reanimate",
+      "repo": "NiazMorshed2007/reanimate",
+      "license": "MIT",
+      "link": "github.com/NiazMorshed2007/reanimate",
+      "skills": [
+        {
+          "src": "skills/reanimate",
+          "dest": "reanimate"
+        }
+      ]
+    },
+    {
+      "id": "awesome-opus5-5-videos",
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "license": "MIT",
+      "link": "go.nicksaraev.com/ig-prompt-motion-awesome-opus5",
+      "skills": [],
+      "copy": [
+        {
+          "src": "prompts",
+          "dest": "prompts/awesome-opus5-5/prompts"
+        },
+        {
+          "src": "data/videos.json",
+          "dest": "prompts/awesome-opus5-5/videos.json"
+        },
+        {
+          "src": "LICENSE",
+          "dest": "prompts/awesome-opus5-5/LICENSE"
+        }
+      ]
+    }
+  ]
+}

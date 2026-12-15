@@ -1,0 +1,164 @@
+{
+  "cinematic-skill": {
+    "repo": "Moh4696/cinematic-skill",
+    "commit": "bf435561c6203f90f971300efe952b68b5ec3417",
+    "synced": "2026-12-15",
+    "items": [
+      "cinematic-film",
+      "library/cinematic-skill/PROMPT.md"
+    ]
+  },
+  "openmontage": {
+    "repo": "OpenMontageInc/OpenMontage",
+    "commit": "f8caaff1a75e4ebd231748890d311dd7bed89e41",
+    "synced": "2026-12-15",
+    "items": [
+      "video-understand",
+      "video-download",
+      "ai-video-gen",
+      "ltx2",
+      "acestep",
+      "playwright-recording",
+      "manim-composer",
+      "manimce-best-practices",
+      "visual-style",
+      "elevenlabs",
+      "video-translate",
+      "avatar-video",
+      "create-video",
+      "lottie-bodymovin",
+      "framer-motion",
+      "flux-best-practices",
+      "gsap-react",
+      "library/openmontage/skills",
+      "library/openmontage/pipeline_defs",
+      "library/openmontage/AGENT_GUIDE.md",
+      "library/openmontage/PROJECT_CONTEXT.md",
+      "library/openmontage/PROMPT_GALLERY.md",
+      "library/openmontage/LICENSE"
+    ]
+  },
+  "remotion": {
+    "repo": "remotion-dev/remotion",
+    "commit": "bf1db459f1b36f3c6751fcee9c19939bfe92f0fb",
+    "synced": "2026-12-15",
+    "items": [
+      "remotion-best-practices",
+      "remotion-create",
+      "remotion-markup",
+      "remotion-elements",
+      "remotion-captions",
+      "remotion-render",
+      "remotion-studio",
+      "remotion-interactivity",
+      "remotion-maps",
+      "remotion-multimedia",
+      "remotion-docs",
+      "remotion-upgrade",
+      "remotion-saas",
+      "remotion-license"
+    ]
+  },
+  "earshot": {
+    "repo": "Leonxlnx/earshot",
+    "commit": "7a7f7c5c70d4a763a1eca4b3666af7c77e313f97",
+    "synced": "2026-12-15",
+    "items": [
+      "earshot",
+      "real-sound"
+    ]
+  },
+  "videolingo": {
+    "repo": "Huanshere/VideoLingo",
+    "commit": "d2d5a046d97526ae4950294cc5663ad520b22f52",
+    "synced": "2026-12-15",
+    "items": [
+      "library/videolingo/api.md",
+      "library/videolingo/config.yaml",
+      "library/videolingo/LICENSE"
+    ]
+  },
+  "hyperframes": {
+    "repo": "heygen-com/hyperframes",
+    "commit": "dab28373e11d4f0ceec5d9009ca32d21c765be8c",
+    "synced": "2026-12-15",
+    "items": [
+      "hyperframes",
+      "hyperframes-cli",
+      "hyperframes-registry",
+      "reverse-any-video",
+      "media-use",
+      "style-sampling",
+      "slideshow",
+      "figma",
+      "remotion-to-hyperframes",
+      "motion-doctrine",
+      "cut-the-curve",
+      "seam-craft",
+      "oversized-cursor",
+      "captions-overlay",
+      "changelog-video"
+    ]
+  },
+  "ffmpeg-skill": {
+    "repo": "kajisho5/ffmpeg-skill",
+    "commit": "041d3f3a8ef97c76a248ea68db72eff2271f3cf9",
+    "synced": "2026-12-15",
+    "items": [
+      "ffmpeg-skill"
+    ]
+  },
+  "autoclip": {
+    "repo": "zhouxiaoka/autoclip",
+    "commit": "4ae48501eca068688b137ca140689bfc1d62e9e9",
+    "synced": "2026-12-15",
+    "items": [
+      "autoclip",
+      "template-cloner"
+    ]
+  },
+  "motion-skills": {
+    "repo": "iart-ai/motion-skills",
+    "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+    "synced": "2026-12-15",
+    "items": [
+      "animation-principles",
+      "motion-art-direction",
+      "explainer-video",
+      "repo-launch-video",
+      "remotion-video",
+      "javascript-animation",
+      "chart-animation",
+      "animated-infographic",
+      "talking-head-b-roll",
+      "lower-thirds"
+    ]
+  },
+  "clipwing-skills": {
+    "repo": "Clipwing/skills",
+    "commit": "edbefcbc3474869e6cc1e8a7ca583b0efd0dab7e",
+    "synced": "2026-12-15",
+    "items": [
+      "real-sfx",
+      "hyperframes-to-after-effects"
+    ]
+  },
+  "reanimate": {
+    "repo": "NiazMorshed2007/reanimate",
+    "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+    "synced": "2026-12-15",
+    "items": [
+      "reanimate"
+    ]
+  },
+  "awesome-opus5-5-videos": {
+    "repo": "yihui-dev/awesome-opus5-5-videos",
+    "commit": "92aee2f586ac0715cb3cbcb6384834f98a33383d",
+    "synced": "2026-12-15",
+    "items": [
+      "prompts/awesome-opus5-5/prompts",
+      "prompts/awesome-opus5-5/videos.json",
+      "prompts/awesome-opus5-5/LICENSE"
+    ]
+  }
+}

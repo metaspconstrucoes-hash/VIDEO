@@ -1,0 +1,22 @@
+# Decisions
+
+Format: **date — decision** · Options · Chosen · Why · Revisit when.
+
+## 2026-12-15 — How to bring upstream tools into the repo
+- Options: git submodules; full copies of every repo; curated skill copies + manifest.
+- Chosen: curated copies of each skill folder into `.claude/skills/` (so Claude Code loads them),
+  pinned by commit in `vendor/lock.json`, reproducible with `tools/vendor_sync.py`. Full apps
+  (OpenMontage, VideoLingo, AutoClip, HyperFrames CLI, Remotion) are installed on demand by
+  `tools/setup.sh` and documented in `toolbox/`.
+- Why: submodules don't load as skills and are often not initialised in cloud sessions; full copies
+  would be >1 GB. Curated copies are 17 MB and always present.
+- Revisit when: a vendored skill needs files outside its folder (then add them to the manifest `only` list).
+
+## 2026-12-15 — MotionVideo content
+- Stored: free gallery prompts (with creator credit) and public Move descriptions.
+- Not stored: Move/Template prompts (Pro; terms forbid bulk redistribution). Never invent them.
+
+## 2026-12-15 — Remotion vs HyperFrames as the default code renderer
+- Default: HyperFrames (Apache-2.0, HTML/GSAP, no licence threshold, strongest motion doctrine).
+- Remotion when the project is already React, or needs its Elements/maps/captions ecosystem — and
+  only after checking the Remotion licence threshold (company > 3 employees needs a paid licence).

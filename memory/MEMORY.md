@@ -1,0 +1,15 @@
+# Memory index
+
+The Video Agent's long-term memory. Read this file first every session; open the others as the task needs.
+Protocol: CLAUDE.md §5. Dated entries, newest first, no secrets.
+
+| File | Holds |
+| --- | --- |
+| [preferences.md](preferences.md) | How the owner wants things: taste, language, approvals, do/don't |
+| [errors.md](errors.md) | Every failure: symptom → cause → fix → prevention. Check before repeating a risky step |
+| [lessons.md](lessons.md) | Techniques/settings proven to work, with the evidence |
+| [contacts.md](contacts.md) | People, clients, vendors, accounts (never credentials) |
+| [brands/](brands/) | One file per brand: palette, type, logo rules, tone, mandatories |
+| [decisions.md](decisions.md) | Choices with trade-offs (tools, pipelines, licences) and why |
+| [training-log.md](training-log.md) | Tests of the agent's limits: what was attempted, result, score, next step |
+| [sources.md](sources.md) | Every link/resource the owner provided, resolved, and where it lives in the repo |
