@@ -57,7 +57,8 @@ def _open_ended(starts: list[str], durs: list[str], total: float) -> list[tuple[
 
 
 def detect(path: Path, has_audio: bool, total: float) -> dict:
-    vf = "blackdetect=d=0.1:pix_th=0.10,freezedetect=n=-60dB:d=0.5"
+    # pix_th 0.05 = true video black only. 0.10 flagged dark brand grounds (#15171b, luma ~36/235) as black.
+    vf = "blackdetect=d=0.1:pix_th=0.05,freezedetect=n=-60dB:d=0.5"
     cmd = ["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-vf", vf]
     cmd += ["-af", "silencedetect=n=-50dB:d=1"] if has_audio else ["-an"]
     cmd += ["-f", "null", "-"]

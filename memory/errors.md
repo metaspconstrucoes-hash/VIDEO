@@ -3,6 +3,23 @@
 Format: **date — short title** · Symptom · Cause · Fix · Prevention. Newest first.
 Before any risky step (new tool, new API, long render), grep this file for the tool name.
 
+## 2026-12-15 — Delivered MP4 at -22.5 LUFS although the WAV master measured -15.0 LUFS / -1.5 dBTP
+- Symptom: HyperFrames render printed `audio_lowered: Audio lowered 7.0 dB across the whole mix`; qc.py → FAIL -22.5 LUFS.
+- Cause: AAC encoding adds inter-sample overshoot (measured: WAV -1.5 dBTP → AAC 192k -0.2 dBTP, up to +3 dBTP
+  at 128k on another master). The renderer's delivery guard (ceiling -1 dBTP) then cuts the WHOLE mix.
+  My limiter was a sample-peak limiter at 48 kHz with HF transients left in — exactly what AAC rings on.
+- Fix: master chain v2: lowpass 16 kHz → upsample 192 kHz → alimiter ceiling 0.708 (-3 dBTP) → soxr back to 48 kHz.
+  Result -14.6 LUFS master, ≤ -1.7 dBTP after AAC at 96–320k; delivered MP4 -14.7 LUFS / -1.2 dBTP.
+- Prevention: (1) always measure loudness on the DELIVERED file, never trust the WAV; (2) read the render log
+  for `audio_lowered`; (3) for any AAC deliverable, master to -3 dBTP oversampled (chain in
+  projects/training-001-alicerce/hf/assets/MASTER.md).
+
+## 2026-12-15 — qc.py flagged a dark brand ground as "black frames"
+- Symptom: WARN black frames 2.50–4.53 s on a scene with ground #15171b and small text.
+- Cause: blackdetect pix_th=0.10 → luma threshold ≈ 38/235; #15171b is ≈ 36. Text covered < 2 % of the frame.
+- Fix: pix_th=0.05 (≈ 27). Tested on a synthetic file (2 s #15171b + 1 s black): only the real black is flagged.
+- Prevention: test every detector against the brand palette, not only against pure defects.
+
 ## 2026-12-15 — cinematic-film deps: skia ImportError and espeak-ng "Unable to locate package"
 - Symptom: `pip install skia-python` succeeds but `import skia` → `ImportError: libEGL.so.1`; `apt-get install espeak-ng` → "Unable to locate package".
 - Cause: skia-python needs system EGL/GL libs; a fresh container has empty apt lists.

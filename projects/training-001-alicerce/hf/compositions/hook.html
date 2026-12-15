@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #15171b; overflow: hidden; }
+    #hook-world { position: absolute; inset: 0; }
+    #hook-copy { position: absolute; left: 120px; top: 520px; font-family: "Archivo Black", sans-serif; line-height: 0.92; letter-spacing: -0.02em; }
+    .hook-line { display: block; color: #ece8e1; font-size: 196px; }
+    #hook-l3 { color: #ff6a13; font-size: 104px; margin-top: 18px; }
+    #hook-crack { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #hook-crack path { fill: none; stroke: #ff6a13; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+    #hook-crack .hook-branch { stroke-width: 5; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920">
+    <div id="hook-world" class="clip" data-start="0" data-duration="2.5">
+      <div id="hook-copy">
+        <span id="hook-l1" class="hook-line">SUA</span>
+        <span id="hook-l2" class="hook-line">OBRA</span>
+        <span id="hook-l3" class="hook-line">ATRASOU?</span>
+      </div>
+      <svg id="hook-crack" viewBox="0 0 1080 1920">
+        <path id="hook-crack-path" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"
+              d="M 96 470 L 300 610 L 262 700 L 470 820 L 430 905 L 650 1010 L 620 1090 L 900 1240" />
+        <path id="hook-crack-b1" class="hook-branch" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"
+              d="M 430 905 L 352 1004 L 392 1072 L 296 1186" />
+        <path id="hook-crack-b2" class="hook-branch" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"
+              d="M 650 1010 L 706 1104 L 664 1168 L 724 1236" />
+      </svg>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0 is the hook: copy already on screen, settling from a slight push (no fade from black).
+    tl.fromTo("#hook-copy", { scale: 1.06, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.45, ease: "expo.out" }, 0);
+    // 0.5 s (beat 1): the crack tears through the headline; the copy takes the hit (cause -> reaction, same frame).
+    tl.fromTo("#hook-crack-path", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.22, ease: "power4.out" }, 0.5);
+    tl.fromTo("#hook-copy", { x: 0 }, { keyframes: [{ x: -12, duration: 0.04 }, { x: 9, duration: 0.04 }, { x: -4, duration: 0.04 }, { x: 0, duration: 0.05 }], ease: "none" }, 0.5);
+    // Read hold (0.8 -> 2.1) is not dead air: the damage keeps spreading (motivated motion, the delay gets worse)
+    // while the camera leans in. Slow, single-direction, no wobble.
+    tl.fromTo("#hook-crack-b1", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.3, ease: "power1.inOut" }, 0.8);
+    tl.fromTo("#hook-crack-b2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.1, ease: "power1.inOut" }, 1.0);
+    tl.fromTo("#hook-world", { scale: 1 }, { scale: 1.035, transformOrigin: "11% 40%", duration: 1.44, ease: "sine.inOut" }, 0.72);
+    // Exit with the current (LEFT): accelerate, cut mid-motion; fade dies on the cut.
+    tl.fromTo("#hook-world", { x: 0 }, { x: -230, duration: 0.34, ease: "power4.in" }, 2.16);
+    tl.fromTo("#hook-world", { opacity: 1 }, { opacity: 0, duration: 0.18, ease: "none" }, 2.32);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

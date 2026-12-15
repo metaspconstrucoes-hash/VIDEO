@@ -3,6 +3,27 @@
 Format: **date — technique** · Context · What worked (numbers) · Evidence (file/render). Newest first.
 A lesson that holds 3 times gets promoted into a `video-*` skill.
 
+## 2026-12-15 — AAC-safe master: band-limit, oversample, -3 dBTP ceiling (Training 001)
+- Chain: `acompressor(-22dB,3:1,8/120ms) → volume → lowpass 16k → aresample 192k → alimiter limit=0.708 → soxr 48k`.
+- Numbers: −14.6 LUFS master / −2.97 dBTP; AAC 96–320k all ≤ −1.7 dBTP; delivered −14.7 LUFS / −1.2 dBTP.
+  Louder than the v1 sample-limited master (−15.0) AND safe through the codec.
+- Evidence: projects/training-001-alicerce/hf/assets/MASTER.md, out/*.qc.md.
+
+## 2026-12-15 — A read hold is not dead air if the story keeps moving (Training 001 hook)
+- freezedetect showed 0.67–2.30 s of total stillness in the hook (the most valuable 1.6 s of the ad).
+- Fix that kept the doctrine (no idle wobble): motivated motion — the crack keeps branching slowly
+  (power1.inOut, 1.1–1.3 s) + a 1.0→1.035 lean-in; two quiet low-pitched creaks (−21/−23 dB) on the branches.
+- Rule: freezes ≤ 0.8 s between beats are fine; > 1 s inside the first 3 s must carry motivated motion.
+
+## 2026-12-15 — HyperFrames practicals (confirmed on Training 001, hyperframes@0.10.46)
+- GSAP from cdn.jsdelivr.net works offline: HyperFrames serves its vendored copy.
+- 9:16 safe band used by `check`: x 120–888 (right edge 780 below y 840), y 288–1248. Big display type
+  starting at x=120 must stay ≤ ~620 px wide → Archivo Black 104 px for 8 letters, 196 px for 4.
+- A camera scale on a scene pushes left-anchored text out of the safe band; anchor transform-origin on
+  the copy's top-left (e.g. `130px 310px`) and keep pushes ≤ 1.06.
+- `line_unread` needs ≥ 0.5 s + 0.3 s/word AND ≥ 2 s for the closing lines → bring CTA in with the end card.
+- Render 15 s 1080×1920 @30 fps, delivery quality: ~40 s in this container.
+
 ## 2026-12-15 — Prompt length of viral code-made videos (measured)
 - Context: 1,532 full prompts across awesome-opus5 + MotionVideo gallery.
 - Finding: median 35 and 22 words; 57–72% are ≤ 40 words. Intent + constraints ("15-second", "showreel",

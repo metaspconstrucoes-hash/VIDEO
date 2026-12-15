@@ -2,6 +2,10 @@
 
 Format: **date — decision** · Options · Chosen · Why · Revisit when.
 
+## 2026-12-15 — HyperFrames usage telemetry left OFF
+- The HyperFrames CLI offers an anonymous usage beacon (`events`). Not enabled: no owner consent yet.
+- Revisit when: the owner says yes/no (record it in preferences.md).
+
 ## 2026-12-15 — How to bring upstream tools into the repo
 - Options: git submodules; full copies of every repo; curated skill copies + manifest.
 - Chosen: curated copies of each skill folder into `.claude/skills/` (so Claude Code loads them),

@@ -10,6 +10,7 @@ Protocol: CLAUDE.md §5. Dated entries, newest first, no secrets.
 | [lessons.md](lessons.md) | Techniques/settings proven to work, with the evidence |
 | [contacts.md](contacts.md) | People, clients, vendors, accounts (never credentials) |
 | [brands/](brands/) | One file per brand: palette, type, logo rules, tone, mandatories |
+| [brands/alicerce-ficticia.md](brands/alicerce-ficticia.md) | Fictional training brand (Training 001): orange/navy, Archivo Black + Inter |
 | [decisions.md](decisions.md) | Choices with trade-offs (tools, pipelines, licences) and why |
 | [training-log.md](training-log.md) | Tests of the agent's limits: what was attempted, result, score, next step |
 | [sources.md](sources.md) | Every link/resource the owner provided, resolved, and where it lives in the repo |

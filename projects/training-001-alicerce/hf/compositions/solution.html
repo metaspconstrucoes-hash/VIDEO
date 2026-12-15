@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0e2742; overflow: hidden; font-family: "Inter", sans-serif; }
+    #solution-grid { position: absolute; inset: 0;
+      background-image: linear-gradient(rgba(111,168,255,0.13) 2px, transparent 2px), linear-gradient(90deg, rgba(111,168,255,0.13) 2px, transparent 2px);
+      background-size: 60px 60px; }
+    #solution-world { position: absolute; inset: 0; }
+    #solution-camera { position: absolute; inset: 0; transform-origin: 130px 310px; }
+    .solution-h { position: absolute; left: 132px; font-weight: 900; font-size: 82px; line-height: 1; color: #ece8e1; letter-spacing: -0.03em; }
+    #solution-h1 { top: 300px; }
+    #solution-h2 { top: 388px; }
+    #solution-h3 { top: 476px; color: #ff6a13; }
+    #solution-house { position: absolute; left: 150px; top: 600px; width: 620px; height: 430px; }
+    #solution-house path, #solution-house line, #solution-house rect { fill: none; stroke: #9cc3ff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    #solution-chips { position: absolute; left: 132px; top: 1080px; display: flex; gap: 14px; }
+    .solution-chip { font-size: 30px; font-weight: 700; color: #0e2742; background: #ece8e1; padding: 14px 22px; border-radius: 999px; }
+  </style>
+  <div id="root" data-composition-id="solution" data-width="1080" data-height="1920">
+    <div id="solution-world" class="clip" data-start="0" data-duration="4.5">
+      <div id="solution-grid"></div>
+      <div id="solution-camera">
+        <div id="solution-h1" class="solution-h">Planejado do</div>
+        <div id="solution-h2" class="solution-h">primeiro traço</div>
+        <div id="solution-h3" class="solution-h">à entrega.</div>
+        <svg id="solution-house" viewBox="0 0 620 430">
+          <line class="solution-d" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" x1="10" y1="420" x2="610" y2="420" />
+          <path class="solution-d" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M 80 420 L 80 190 L 310 40 L 540 190 L 540 420" />
+          <path class="solution-d" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M 40 215 L 310 30 L 580 215" />
+          <rect class="solution-d" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" x="260" y="290" width="100" height="130" />
+          <rect class="solution-d" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" x="120" y="240" width="100" height="80" />
+          <rect class="solution-d" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" x="400" y="240" width="100" height="80" />
+        </svg>
+        <div id="solution-chips">
+          <div id="solution-c1" class="solution-chip">Projeto</div>
+          <div id="solution-c2" class="solution-chip">Cronograma</div>
+          <div id="solution-c3" class="solution-chip">Execução</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Entry mid-flight with the current (LEFT); headline lines cascade 0.06 s apart.
+    tl.fromTo("#solution-world", { x: 230, opacity: 0.35 }, { x: 0, opacity: 1, duration: 0.5, ease: "power4.out" }, 0);
+    tl.fromTo(["#solution-h1", "#solution-h2", "#solution-h3"], { x: 90 }, { x: 0, duration: 0.55, ease: "expo.out", stagger: 0.06 }, 0);
+    // The plan draws itself (the blueprint IS the proof of planning).
+    tl.fromTo(".solution-d", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut", stagger: 0.2 }, 0.25);
+    // Chips land on 7.6 / 7.75 / 7.9 global (2.1 / 2.25 / 2.4 local).
+    tl.fromTo(["#solution-c1", "#solution-c2", "#solution-c3"], { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)", stagger: 0.15 }, 2.1);
+    // Camera with intent: a slow push the whole scene (1.0 -> 1.06), anchored top-left so copy stays in the safe area.
+    tl.fromTo("#solution-camera", { scale: 1 }, { scale: 1.06, duration: 3.8, ease: "power2.inOut" }, 0.3);
+    // Exit with the current.
+    tl.fromTo("#solution-world", { x: 0 }, { x: -230, duration: 0.34, ease: "power4.in", immediateRender: false }, 4.16);
+    tl.fromTo("#solution-world", { opacity: 1 }, { opacity: 0, duration: 0.18, ease: "none", immediateRender: false }, 4.32);
+    window.__timelines["solution"] = tl;
+  </script>
+</template>

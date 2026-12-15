@@ -21,3 +21,6 @@ __pycache__/
 .DS_Store
 renders/
 tmp/
+# HyperFrames scratch (snapshots, check artifacts) and reproducible intermediates
+projects/*/hf/.hyperframes/
+projects/*/hf/assets/soundtrack_raw.wav

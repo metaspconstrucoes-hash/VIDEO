@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #15171b; overflow: hidden; font-family: "Inter", sans-serif; }
+    #endcard-world { position: absolute; inset: 0; transform-origin: 50% 40%; }
+    #endcard-mark { position: absolute; left: 130px; top: 470px; width: 120px; height: 120px; background: #ff6a13; border-radius: 16px; }
+    #endcard-mark svg { position: absolute; inset: 0; }
+    #endcard-brand { position: absolute; left: 126px; top: 620px; font-family: "Archivo Black", sans-serif; font-size: 124px; line-height: 1; color: #ece8e1; letter-spacing: -0.02em; }
+    #endcard-sub { position: absolute; left: 132px; top: 760px; font-size: 34px; font-weight: 700; color: #8b8f97; letter-spacing: 0.32em; }
+    #endcard-cta { position: absolute; left: 130px; top: 900px; padding: 30px 48px; border-radius: 999px; background: #ff6a13; color: #15171b; font-size: 46px; font-weight: 900; }
+    #endcard-note { position: absolute; left: 132px; top: 1160px; font-size: 28px; font-weight: 400; color: #8b8f97; }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1080" data-height="1920">
+    <div id="endcard-world" class="clip" data-start="0" data-duration="2.1">
+      <div id="endcard-mark">
+        <svg viewBox="0 0 120 120"><path d="M 24 92 L 60 30 L 96 92 Z" fill="#15171b" /><rect x="22" y="96" width="76" height="8" fill="#15171b" /></svg>
+      </div>
+      <div id="endcard-brand" data-var-text="brand">ALICERCE</div>
+      <div id="endcard-sub">CONSTRUTORA</div>
+      <div id="endcard-cta"><span data-var-text="cta">Peça seu orçamento</span> →</div>
+      <div id="endcard-note">Marca fictícia · peça de treino</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // ARRIVAL: inverse zoom — arrives oversized and retracts (scale sign matches the proof's pull-back).
+    tl.fromTo("#endcard-world", { scale: 1.25, filter: "blur(10px)", opacity: 0.15 }, { scale: 1, filter: "blur(0px)", opacity: 1, duration: 0.5, ease: "expo.out" }, 0);
+    // CTA arrives with the card (it must read for >= 2 s); the pill settles with a small overshoot.
+    tl.fromTo("#endcard-cta", { scale: 0.92 }, { scale: 1, duration: 0.45, ease: "back.out(1.5)" }, 0.1);
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>
