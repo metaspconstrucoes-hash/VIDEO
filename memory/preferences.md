@@ -2,6 +2,9 @@
 
 Newest first. Record the owner's words where possible.
 
+## 2026-12-16 — wants references reverse-engineered with measurements
+- "Reverse engineer professionally, meticulously" a reference video (frame split + measuring movement), to reuse the language later for other info.
+
 ## 2026-12-15 — deliver LIGHT files, same quality
 - The 21.5 MB render would not download; the 4.9 MB re-encode did. Owner: "Lighter videos without editing quality.
   We want things that have lots of qualities but are lighter." → ship the light file as the primary delivery.

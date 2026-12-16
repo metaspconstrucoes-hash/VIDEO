@@ -23,3 +23,5 @@ Short links on go.nicksaraev.com carry UTM tags; the destinations below are the 
 Notes
 - Earshot was listed three times (three short links, same repo).
 - "Openverse API" and "Real SFX" are the two halves of the "3 SFX" set: free search + real recordings.
+
+| 2026-12-16 | Owner's brain repo `metaspconstrucoes-hash/METASP_0` (branch claude/relaxed-feynman-tsdcbp) + reference video (owner upload, 41.8 s promo) + its transcript | read; rules noted in contacts.md; study in projects/ref-highlevel-events-001/ (video not stored). Skill "reverse engineer flyer" NOT found in any reachable repo (errors.md). |

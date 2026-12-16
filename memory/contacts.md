@@ -3,6 +3,9 @@
 People, clients, vendors, talent, platform accounts. **Never store passwords, API keys or tokens.**
 Format: Name · role · how to reach (as given by the owner) · notes · last contact.
 
+## METASP_0 — the owner's "brain" repo
+- `metaspconstrucoes-hash/METASP_0`, branch `claude/relaxed-feynman-tsdcbp` (BRAIN.md, OWNER_ORDERS.md, STANDING_ORDERS.md, skills/). Rules relevant here: route before acting, never write a second renderer, look at output full size, no spending/sending without the owner's yes, update memory each session. Also `metasp-autoposter` (Next.js poster, main).
+
 ## METASP Construções (owner's company / client)
 - Lubango, Huíla, Angola · WhatsApp +244 947 923 813 · site metaspbuild-tsztse8v.manus.space · brand file brands/metasp.md.
 

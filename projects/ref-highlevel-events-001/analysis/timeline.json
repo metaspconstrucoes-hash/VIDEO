@@ -1,0 +1,272 @@
+{
+ "source": {
+  "file": "owner upload 3bf8cf07-video.mp4 (third-party commercial; study only, not committed)",
+  "w": 720,
+  "h": 1280,
+  "fps": 30,
+  "cfr": true,
+  "frames": 1255,
+  "duration_s": 41.8333,
+  "video": "h264 yuv420p ~633 kb/s",
+  "audio": "AAC 48 kHz stereo (container audio 41.94 s)",
+  "loudness": {
+   "integrated_lufs": -14.3,
+   "lra_lu": 3.1,
+   "true_peak_dbfs": -0.4
+  }
+ },
+ "method": [
+  "every frame extracted (1255 PNG)",
+  "frame-difference + histogram cut detection",
+  "contact sheets every 0.5 s and dense sheets at every cut (frames viewed by eye)",
+  "SIFT+RANSAC homography camera tracks (frame-to-frame, accumulated)",
+  "object quads tracked from anchor frame both directions",
+  "easing fitted against GSAP-style library + free cubic-bezier",
+  "colour-key cursor tracker",
+  "pixel-statistics word/wave timing",
+  "audio: kick-envelope beat-grid fit, mel spectrogram, HF transient list",
+  "validation: overlays on frames, CSS matrix3d vs OpenCV warp, blurred-PSNR reconstruction"
+ ],
+ "music": {
+  "bpm": 125.0,
+  "beat_s": 0.48,
+  "grid_phase_s": 0.042,
+  "notes": "Pad/arp only 0-6.7 s; kick+bass enter at 6.76 s (on grid); chord-stab section from ~21.7 s; texture change again ~29 s. Visual cuts are driven by the narration, not locked to the beat: 2.033s: beat 4.15, off-grid by +0.071s; 6.700s: beat 13.87, off-grid by -0.062s; 8.000s: beat 16.58, off-grid by -0.202s; 11.033s: beat 22.90, off-grid by -0.049s; 16.067s: beat 33.39, off-grid by +0.185s; 17.667s: beat 36.72, off-grid by -0.135s; 19.200s: beat 39.91, off-grid by -0.042s; 21.667s: beat 45.05, off-grid by +0.025s; 28.933s: beat 60.19, off-grid by +0.091s; 34.033s: beat 70.81, off-grid by -0.089s; 39.000s: beat 81.16, off-grid by +0.078s. The cuts nearest the grid are 21.667 (+0.025), 19.200 (-0.042), 11.033 (-0.049), 6.700 (-0.062) - within 2 frames - and the 6.7 and 21.667 cuts coincide with music section changes (kick enters / chord stabs enter)."
+ },
+ "scenes": [
+  {
+   "id": "S1a",
+   "t0": 0.0,
+   "t1": 2.033,
+   "f0": 0,
+   "f1": 61,
+   "name": "Subscription stack, close camera",
+   "cut_out": "whip: cards fade to near-empty at f61 then re-appear from a far camera at f62"
+  },
+  {
+   "id": "S1b",
+   "t0": 2.067,
+   "t1": 6.7,
+   "f0": 62,
+   "f1": 200,
+   "name": "Stack pulled back, cascade, 'Events' card isolated",
+   "cut_out": "hard cut (diff 66) to logo"
+  },
+  {
+   "id": "S2",
+   "t0": 6.7,
+   "t1": 8.0,
+   "f0": 201,
+   "f1": 239,
+   "name": "Brand logo on dark gradient, background lights up to white",
+   "cut_out": "white-out frame f240 then hard cut to app"
+  },
+  {
+   "id": "S3",
+   "t0": 8.0,
+   "t1": 11.033,
+   "f0": 240,
+   "f1": 330,
+   "name": "Product screen as 3D plane, push-in 1.0->1.8x",
+   "cut_out": "hard cut (diff 27) to white ground"
+  },
+  {
+   "id": "S4",
+   "t0": 11.033,
+   "t1": 13.633,
+   "f0": 331,
+   "f1": 408,
+   "name": "Two option tiles (Ticketed / RSVP) + cursor",
+   "cut_out": "tiles vanish in 1 frame (f409->410), 4 empty frames"
+  },
+  {
+   "id": "S5",
+   "t0": 13.8,
+   "t1": 16.033,
+   "f0": 414,
+   "f1": 480,
+   "name": "Glass container, Online / In Person radio rows",
+   "cut_out": "vertical motion-blur whip f481"
+  },
+  {
+   "id": "S6a",
+   "t0": 16.067,
+   "t1": 17.633,
+   "f0": 482,
+   "f1": 529,
+   "name": "'Create Your Event' form rises, cursor clicks button",
+   "cut_out": "horizontal blur flick f529-f533"
+  },
+  {
+   "id": "S6b",
+   "t0": 17.667,
+   "t1": 19.2,
+   "f0": 530,
+   "f1": 575,
+   "name": "'Build the Schedule' title + schedule card from the right",
+   "cut_out": "hard cut f576/577 (diff 41)"
+  },
+  {
+   "id": "S6c",
+   "t0": 19.2,
+   "t1": 21.667,
+   "f0": 576,
+   "f1": 650,
+   "name": "Event page card (banner, QR) rises and drifts",
+   "cut_out": "hard cut to dark (diff 113)"
+  },
+  {
+   "id": "S7",
+   "t0": 21.667,
+   "t1": 23.333,
+   "f0": 650,
+   "f1": 699,
+   "name": "'Sell the tickets' + ticket unfolds on dark ground",
+   "cut_out": "match-move: ticket -> phone"
+  },
+  {
+   "id": "S8a",
+   "t0": 23.333,
+   "t1": 26.667,
+   "f0": 700,
+   "f1": 799,
+   "name": "Phone scans QR (green scan bar)",
+   "cut_out": "QR greys, UI cross-fades"
+  },
+  {
+   "id": "S8b",
+   "t0": 26.667,
+   "t1": 28.933,
+   "f0": 800,
+   "f1": 868,
+   "name": "Two product logos + 'Check-in live' phone UI",
+   "cut_out": "dissolve to dark f869"
+  },
+  {
+   "id": "S9",
+   "t0": 28.933,
+   "t1": 34.033,
+   "f0": 868,
+   "f1": 1021,
+   "name": "Three struck-off claims (red X) over product screen; green word-wave highlight",
+   "cut_out": "hard cut (diff 86) f1021->1022"
+  },
+  {
+   "id": "S10",
+   "t0": 34.033,
+   "t1": 39.0,
+   "f0": 1022,
+   "f1": 1170,
+   "name": "Fly-up + push-in on product screen, 3D tilt, then slow drift",
+   "cut_out": "hard cut (diff 71)"
+  },
+  {
+   "id": "S11",
+   "t0": 39.0,
+   "t1": 41.833,
+   "f0": 1170,
+   "f1": 1254,
+   "name": "Brand logo: zoom-out settle 1.9x->1.0 with unblur, hold, fade to black",
+   "cut_out": "end"
+  }
+ ],
+ "narration_alignment": [
+  {
+   "phrase": "The list of software subscriptions ... even longer.",
+   "say": [
+    0.5,
+    5.3
+   ],
+   "visual": "S1a/S1b stack, X marks"
+  },
+  {
+   "phrase": "Meet Events in HighLevel ...",
+   "say": [
+    5.3,
+    11.1
+   ],
+   "visual": "logo 6.700 (HF transient 6.595 = 105 ms lead), app 8.000"
+  },
+  {
+   "phrase": "Ticketed or RSVP, online or in person.",
+   "say": [
+    11.1,
+    15.6
+   ],
+   "visual": "tiles 11.033 (click transient 11.060), choice 13.8-16.0"
+  },
+  {
+   "phrase": "Create the event",
+   "say": [
+    15.6,
+    17.0
+   ],
+   "visual": "form card 16.067"
+  },
+  {
+   "phrase": "build the schedule",
+   "say": [
+    17.0,
+    19.0
+   ],
+   "visual": "S6b 17.667 (hit at 17.665)"
+  },
+  {
+   "phrase": "promote the event page",
+   "say": [
+    19.0,
+    21.0
+   ],
+   "visual": "S6c 19.200"
+  },
+  {
+   "phrase": "sell the tickets",
+   "say": [
+    21.0,
+    23.0
+   ],
+   "visual": "S7 21.667 (biggest HF transient +50 dB at 21.655)"
+  },
+  {
+   "phrase": "check people in ... scanning their QR codes",
+   "say": [
+    23.0,
+    26.9
+   ],
+   "visual": "S8a 23.33 phone rise"
+  },
+  {
+   "phrase": "HighLevel or Lead Connector mobile apps",
+   "say": [
+    25.7,
+    28.4
+   ],
+   "visual": "S8b logos 26.7"
+  },
+  {
+   "phrase": "No more third-party event tools / no duct tape / no juggling five tabs",
+   "say": [
+    28.4,
+    34.0
+   ],
+   "visual": "S9 lines 28.933; wave on line1 ~29.7-31.0, line2 ~31.9-32.6, line3 ~32.9-33.9"
+  },
+  {
+   "phrase": "All the tools you need ... under one roof.",
+   "say": [
+    34.0,
+    38.4
+   ],
+   "visual": "S10 34.033"
+  },
+  {
+   "phrase": "Try Events in HighLevel today.",
+   "say": [
+    38.4,
+    40.6
+   ],
+   "visual": "S11 logo 39.000"
+  }
+ ],
+ "note_say_times": "'say' times for sub-phrases inside 15.6-25.7 are my even split of the supplied phrase boundaries (no word-level ASR was available offline); only the visual times are measured."
+}

@@ -3,6 +3,15 @@
 Format: **date — short title** · Symptom · Cause · Fix · Prevention. Newest first.
 Before any risky step (new tool, new API, long render), grep this file for the tool name.
 
+## 2026-12-16 — Looked for the owner's skill "reverse engineer flyer" and did not find it
+- Symptom: not in VIDEO (any branch) nor METASP_0 (main + 2 claude/* branches) nor metasp-autoposter; the only `flyer` hits are the Wright Flyer demo in cinematic-film.
+- Cause: the skill is not on GitHub in the repos the session can reach (maybe a claude.ai skill / local file / another account). `gh search`/user-repo listing is blocked ("sessions are bound to their configured repositories").
+- Fix: used the owner's brain rules (METASP_0 `claude/relaxed-feynman-tsdcbp`: BRAIN.md, OWNER_ORDERS.md) + the vendored `reverse-any-video` method, measured by hand. Told the owner plainly.
+- Prevention: when a named skill is missing, say so in the first report line and ask for the file/link next time; do not pretend it was used.
+
+## 2026-12-16 — Colour-key cursor detector hit logos; HF-transient SFX detector hit speech
+- Cursor key (cyan) also matched product-logo arrows → restrict by time windows. Speech sibilants swamp 6–15 kHz rise detection → trust only huge transients on cut frames; stem separation needs an offline model (not available).
+
 ## 2026-12-15 — Process stage cards ghosted on top of each other (metasp-reels-001)
 - Symptom: snapshot at 4.6 s showed stage 1 with stage 3's pipes and dim labels showing through.
 - Cause: later stage entries were `fromTo({opacity:0.35}…)` at t>0 with default `immediateRender:true` — their

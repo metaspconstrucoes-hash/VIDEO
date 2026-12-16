@@ -3,6 +3,10 @@
 Format: **date — technique** · Context · What worked (numbers) · Evidence (file/render). Newest first.
 A lesson that holds 3 times gets promoted into a `video-*` skill.
 
+## 2026-12-16 — Reverse 001: measure motion with homography chains + anchor ROI tracks, fit easing families
+- SIFT+RANSAC chain tracks 3D-tilted product screens at 30 fps; object quads from an anchor frame both ways; validation by overlay, blurred-PSNR (30.5 vs 13.9 dB) and CSS matrix3d round-trip (≤0.5/255). Easing: entrances power2/3.out 0.33–0.65 s; camera push power2.inOut 0.9 s.
+- Dossier + tools: projects/ref-highlevel-events-001/REVERSE.md, tools/reverse/, knowledge/13-reverse-engineering-video.md.
+
 ## 2026-12-15 — Light delivery encode (4.9 MB for 23 s, no visible loss)
 - HyperFrames "delivery" render came out 21.5 MB. Re-encode: `ffmpeg -i in.mp4 -c:v libx264 -preset slow -crf 23
   -profile:v high -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a copy

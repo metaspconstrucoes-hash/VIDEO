@@ -3,6 +3,12 @@
 Format: **date — test** · Goal · What was built · Result (numbers, QC) · Score /10 with reasons · Next.
 Scores are honest. A failure written down is worth more than a success claimed.
 
+## 2026-12-16 — Training 003 · Reverse-engineer a 41.8 s software promo (owner reference)
+- **Goal:** measure, not guess, every motion/visual/audio decision so the language can be rebuilt for other content.
+- **Done:** 1255 frames extracted; 11 cuts frame-exact; ~250 frames viewed; camera tracks (6 segments), 8 object tracks, 10 easing fits, cursor path, palette, rotating-gradient behaviour, word-wave timing, 125 BPM music grid + section changes, SFX sync points; validations (overlay, PSNR, CSS round-trip).
+- **Gaps (honest):** owner's "reverse engineer flyer" skill not found; no word-level ASR offline; per-SFX onsets only at 4 big transients; S6b/S1b/S9 tracks lower confidence; no replica rendered yet.
+- **Score: 7/10** (method + data strong, replica/diff not done).
+
 ## 2026-12-15 — Training 002 · METASP Construções 23 s Reels (real brand, PT-AO)
 - **Goal:** answer the owner's audio complaint and make a real ad with the owner's logo and company photos.
 - **Built:** hook / 4-stage process / 6-photo portfolio / logo end card; direction UP; music-structure edit
