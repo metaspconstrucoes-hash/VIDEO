@@ -22,7 +22,7 @@ check() {
   echo "Binaries:"
   for b in ffmpeg ffprobe node npm npx bun python3 uv espeak-ng yt-dlp; do have "$b" && ok "$b $(command -v "$b")" || no "$b"; done
   echo "Python modules:"
-  for m in skia numpy PIL scipy earshot; do python3 -c "import $m" 2>/dev/null && ok "$m" || no "$m"; done
+  for m in skia numpy PIL scipy earshot pyloudnorm; do python3 -c "import $m" 2>/dev/null && ok "$m" || no "$m"; done
   echo "Apps:"
   [ -d "$HOME/OpenMontage" ] && ok "OpenMontage ~/OpenMontage" || no "OpenMontage (bash tools/setup.sh openmontage)"
   [ -d "$HOME/VideoLingo" ] && ok "VideoLingo ~/VideoLingo" || no "VideoLingo (bash tools/setup.sh videolingo)"

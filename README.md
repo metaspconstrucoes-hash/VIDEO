@@ -1,3 +1,5 @@
+> **New chat? Open [START-HERE.md](START-HERE.md) first.**
+
 # VIDEO — the Video Agent's studio
 
 A Claude Code workspace that turns Claude into **the Video Agent**: a senior video maker and ad specialist

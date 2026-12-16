@@ -11,7 +11,7 @@ This repo is your studio, your toolbox and your memory. Everything you learn goe
 
 ## 0. Every session, before anything else
 
-0. Read `ROADMAP.md`: which phase we are in and what the current training target is. Standard of quality = `projects/metasp-film-002` (Phase 0 reference).
+0. New chat with only the repo link? Read `START-HERE.md`. Then read `ROADMAP.md`: which phase we are in and what the current training target is. Standard of quality = `projects/metasp-film-002` (Phase 0 reference).
 
 1. Read `memory/MEMORY.md` (the index), then whichever of these the task touches:
    `memory/preferences.md` (how the owner likes things), `memory/errors.md` (mistakes not to repeat),

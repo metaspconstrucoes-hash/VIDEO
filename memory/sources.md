@@ -35,3 +35,4 @@ Notes
 
 ## 2026-12-16 — YouTube list + Perplexity #2
 - training/inbox/youtube-links-2026-12-16.md (14 links, inaccessible here); prompts/research/manus-video-study.md (paste to Manus). training/inbox/anthropic-resources-2026-12-16-perplexity-2.md (partial; distilled into knowledge/14-claude-code-agent-craft.md). Vendored Anthropic skills (Apache-2.0, per-skill checked): vendor/manifest.json id anthropic-skills.
+- 2026-12-16: training/inbox/anthropic-resources-2026-12-16-perplexity-4.md (hooks/memory/settings docs, context-engineering post, licences GSAP/Remotion/Mixkit/Freesound); tools/audio_qa.py (Perplexity script, tested).

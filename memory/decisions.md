@@ -52,3 +52,4 @@ Format: **date — decision** · Options · Chosen · Why · Revisit when.
 ## 2026-12-16
 - Added .claude/settings.json hooks (SessionStart context, PreToolUse commit guard); vendored 7 Anthropic skills; YouTube study delegated to Manus; research prompts delivered as pasteable text (owner is out of uploads).
 - 2026-12-16: YouTube study route = (1) owner's browser agent extracts transcripts/chapters as text (cheap, carries spoken settings); (2) owner downloads files locally with own cookies → Drive; agent MEASURES audio (numbers) and views contact sheets. Browser screenshots give no audio — not the route for sound.
+- 2026-12-16: Fast-forwarded `main` to the working branch so a new chat opening the repo link gets the agent; continue developing on `claude/video-agent-foundation` and keep main in sync at the end of every session (owner: "do whatever is needed").
