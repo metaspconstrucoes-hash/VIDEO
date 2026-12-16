@@ -17,7 +17,7 @@ project proves a number wrong, log it in memory/lessons.md and update the page.
 | 10 | [AI generation](10-ai-video-generation.md) | Generate vs code vs shoot, video prompt formula, image/voice/music, prompt libraries |
 | 11 | [QC & delivery](11-qc-delivery.md) | Automated checks, creative checklist, delivery package |
 | 12 | [Rights & ethics](12-legal-rights.md) | Licences, music, image rights (Brazil), CONAR/CDC, software licences |
-| [13-reverse-engineering-video.md](13-reverse-engineering-video.md) | Measuring a reference video: method, validation, the motion language learned (Reverse 001) |
+| 13 | [Reverse-engineering a reference video](13-reverse-engineering-video.md) | Measuring a reference video: method, validation, the motion language learned (Reverse 001) |
 | — | [Glossary](glossary.md) | EN ⇄ PT-BR production terms |
 
 Deeper vendored craft guides: `library/openmontage/skills/creative/*.md` and `meta/*.md`;
