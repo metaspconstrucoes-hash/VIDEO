@@ -28,3 +28,7 @@ Notes
 
 ## 2026-12-16 — research prompt
 - prompts/research/perplexity-sound-design-pro.md: ready-to-paste prompt; the owner will bring back the answer to training/inbox/.
+
+## 2026-12-16 — Perplexity answer #1 (sound design) + reference script
+- training/inbox/sound-research-2026-12-16-perplexity-1.md (answer, partial; marked V/D/U in knowledge/06 §10), training/inbox/perplexity_sound_ref_mix.py (re-run by the agent, numbers reproduced), tools/sound/synth_lib.py (extracted library). Binaries on Drive: see training/DRIVE.md.
+- Research prompt #2 (Anthropic/Claude Code resources): prompts/research/perplexity-anthropic-resources.md.

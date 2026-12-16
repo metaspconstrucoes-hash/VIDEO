@@ -74,3 +74,14 @@ Film 002 sound = functional, not premium (owner agrees). What exists: ducked lic
 audibility rule, AAC-safe master. What is missing (Phase 1 targets): layered impacts, designed risers/reverse tails, tonal consistency (SFX in the track's key),
 band-wise ducking/dynamic EQ, room/ambience glue and stereo design, a sonic logo, non-repeating variations, objective masking/repetition QC.
 Research prompt: `prompts/research/perplexity-sound-design-pro.md`. Write findings here as numbered rules with sources.
+
+## 10. Phase 1 findings so far (source: Perplexity #1, `training/inbox/sound-research-2026-12-16-perplexity-1.md`)
+Confidence labels: **V** = verified against a primary standard or re-run by us; **D** = engineering default, test it; **U** = unverified.
+1. Loudness: EBU R128 = −23 LUFS, ≤ −1 dBTP (V). Social −14 LUFS ±1 is convention, not a published platform standard (V: no official TikTok/IG figure). Master: measure → **two-pass loudnorm** (feed measured_I/TP/LRA/thresh/offset) → limiter → re-measure AFTER the AAC encode (D). Our measured rule stays: renderer rejects AAC true peak > −1 dBTP.
+2. A/V sync: EBU R37 sound ≤ 40 ms early / ≤ 60 ms late (V); ITU-R BT.1359 detectable +45 ms early … −125 ms late (V, secondary). **Audio lag is more forgiving than lead** → hits/clicks 0 to −10…−20 ms, anticipatory whooshes may lead 2–6 frames (D). Our film 002 was within 2 ms (reels) — keep it.
+3. Material: hero sounds infrequent + consistent; routine UI sounds short and repetition-tolerant (V). Apple HIG: levels adapt, system volume governs; custom UI elements get custom sounds (V).
+4. Band-split ducking (150 Hz/1.2 k/4 kHz splits; −2/−7/−9/−3 dB; VO envelope 5 ms/250 ms, 30 Hz smoothing) replaces our broadband −9 dB (D, reproduced in `tools/sound/synth_lib.py`).
+5. Mask rule: SFX ≥ +6 dB over the bed in the 1–4 kHz band, else move into a speech gap or EQ-carve (D/U). Our current rule (+3 dB RMS) is weaker.
+6. Layered impact (sub+body+click+tail), reverse tails/risers before key hits, one key for all tones (≤ ±3 semitones shift), variation ±2 st/±5 % time/±1.5 dB round-robin ≥ 3, room tone ≈ −35 LUFS, 200–800 ms silence before reveals, 1.5–2.5 s sonic logo from partial ratios (1,1.5,2,3), L/R correlation > 0.9 (D/U).
+7. Measured weaknesses of the reference synths (V, ours): riser centroid 10.5 kHz too bright; logo 333 Hz too low for phone speakers (add ≥ 800 Hz harmonic).
+8. Not yet researched: studio case studies (Apple/Google), library licences, 12 synthesis recipes, deep QC. Research prompt #2 for Anthropic/Claude Code resources: `prompts/research/perplexity-anthropic-resources.md`.

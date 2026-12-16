@@ -75,3 +75,7 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 ## 2026-12-16 — expressive voices pause inside clauses
 - A voice with dramatic pauses gives more silence runs than clauses (Raquel: 27 vs 18). Greedy "merge smallest gap" mis-grouped; the DP in timing.py (duration vs syllable-weight prediction, minus a reward for long gaps) groups correctly. Always eyeball the printed clause table against the script.
 - Background renders die if the launching shell call ends: run render with run_in_background (not `&` inside a call).
+
+## 2026-12-16 — verifying an LLM's "tested" claim
+- Re-run supplied scripts before trusting them: the Perplexity reference reproduced exactly (−16.1 LUFS, LRA 7.5, −2.9 dBTP, correlation 0.977) — but its VO was synthetic noise, so masking behaviour is untested. Label results V/D/U.
+- Drive uploads: ≈ 7.5 MB per call; copy files out of /root/.claude/uploads to the scratchpad before referencing; secrets in pasted source URLs (pre-signed S3 tokens) must be stripped before committing.

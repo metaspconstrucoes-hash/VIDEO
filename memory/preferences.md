@@ -32,3 +32,7 @@ Newest first. Record the owner's words where possible.
 - Layout rule now in film_template.html: cards 720 wide at x=180, hero top ≈ 330-340, captions bottom-anchored at y 1250 (centred, 60 px Sora 800), end card centred.
 
 ## 2026-12-16 — owner approved film 002 ("I like it"); says sound is still bad and must improve (Phase 1). Wants the repo to be self-sufficient: brain + skills so anyone with the repo gets the same quality.
+
+## 2026-12-16 — nothing lives only in chat (owner rule)
+- Everything the agent needs later must live in the repo or on the owner's Drive folder (`training/DRIVE.md`): text/scripts → git; binaries → Drive + a row in DRIVE.md; every external resource → `memory/sources.md`. Update the agent (skills, knowledge, playbooks, memory) in the same session as the work.
+- Perplexity is the owner's research channel: prepare complete prompts under `prompts/research/`; the answers come back into `training/inbox/` and get distilled.

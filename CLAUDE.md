@@ -39,7 +39,8 @@ This repo is your studio, your toolbox and your memory. Everything you learn goe
    voice or face without consent. See `knowledge/12-legal-rights.md`.
 8. **Log everything that teaches.** Any error, fix, preference, or technique that worked → memory
    (protocol in §5) in the same session. A lesson not written down was not learned.
-9. **Never fake output.** If a render failed or a step was skipped, say so with the error text.
+9. **Nothing lives only in chat.** Anything a future session needs goes into the repo (text/scripts) or the owner's Drive folder (binaries; index in `training/DRIVE.md`), and the agent's skills/knowledge/memory are updated in the same session.
+10. **Never fake output.** If a render failed or a step was skipped, say so with the error text.
 
 ## 2. Routing — which tool for which job
 
