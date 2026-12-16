@@ -30,3 +30,5 @@ Newest first. Record the owner's words where possible.
 ## 2026-12-16 — film 002 feedback (owner, with annotated screenshots)
 - Centre everything on the 1080 axis (not a left column); make logo/cards/text noticeably bigger so people can see them on a phone; captions centred and a little lower; no decorative blue blocks (the plain blue "brick" rectangle was rejected: use real photos instead). Screenshots are tips, not literal instructions: produce the best result.
 - Layout rule now in film_template.html: cards 720 wide at x=180, hero top ≈ 330-340, captions bottom-anchored at y 1250 (centred, 60 px Sora 800), end card centred.
+
+## 2026-12-16 — owner approved film 002 ("I like it"); says sound is still bad and must improve (Phase 1). Wants the repo to be self-sufficient: brain + skills so anyone with the repo gets the same quality.

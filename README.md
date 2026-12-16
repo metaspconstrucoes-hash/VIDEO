@@ -15,19 +15,26 @@ the `video-director` skill runs the job.
 "Make it move like the hero on https://…"
 ```
 
+## Start here (any person or agent)
+1. Read `CLAUDE.md`, `ROADMAP.md`, `memory/MEMORY.md`.
+2. `bash tools/setup.sh check`, then open `projects/metasp-film-002/` (reference film) and `playbooks/voiceover-led-film.md`.
+3. Run the parity test in `ROADMAP.md` before trusting yourself on a new job.
+
 ## Map
 
 | Path | What |
 | --- | --- |
+| `ROADMAP.md` | Phases, current training target, the parity test a new agent must pass |
+| `training/` | Owner's training inbox + the rules for ingesting it |
 | `CLAUDE.md` | Who the agent is, directives, routing table, pipeline, quality bar, memory protocol |
 | `memory/` | Long-term memory: preferences, errors, lessons, contacts, brands, decisions, training log, sources |
 | `knowledge/` | The craft: ad strategy, scripting, cinematography, editing, motion, sound, colour, type, platforms, AI, QC, legal, glossary |
 | `playbooks/` | Step-by-step routes per job type (performance ad, UGC, launch, explainer, documentary, real estate, repurpose, dubbing, clone, sound) |
 | `toolbox/` | One page per provided tool + the decision matrix (`toolbox/INDEX.md`) |
-| `.claude/skills/` | 65 vendored skills (HyperFrames, Remotion, ffmpeg-skill, Cinematic, earshot, Real SFX, reanimate, iArt motion, AutoClip, OpenMontage set) + 4 of our own (`video-*`) |
+| `.claude/skills/` | 65 vendored skills (HyperFrames, Remotion, ffmpeg-skill, Cinematic, earshot, Real SFX, reanimate, iArt motion, AutoClip, OpenMontage set) + 5 of our own (`video-*`, `voiceover-film`) |
 | `library/` | Vendored reference material (OpenMontage craft guides and pipelines, VideoLingo API, Cinematic prompt) |
-| `prompts/` | awesome-opus5 (703) + MotionVideo gallery (1,061) + 120 Moves; `tools/prompt_search.py` |
-| `templates/` | Brief, script, shot list, credits, brand kit |
+| `prompts/` | `research/` (ready-to-paste research prompts for the owner), awesome-opus5 (703) + MotionVideo gallery (1,061) + 120 Moves; `tools/prompt_search.py` |
+| `templates/` | Brief, script, shot list, credits, brand kit, `voiceover-film/` (scripts that turn a voice take into a finished film) |
 | `tools/` | `new_project.py`, `qc.py`, `openverse_sfx.py`, `prompt_search.py`, `fetch_motionvideo.py`, `vendor_sync.py`, `setup.sh` |
 | `projects/` | One folder per job (brief, script, credits, log, sources; renders are git-ignored) |
 | `vendor/` | `manifest.json` (what is vendored from where) and `lock.json` (pinned commits) |

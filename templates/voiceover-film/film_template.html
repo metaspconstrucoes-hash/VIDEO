@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+/* METASP Construções — Film 002 (PT-AO, voice-over %%VOICE%%). Picture is cut to the measured voice-over (timelines/%%VOICE%%.json).
+   Brand: owner's logo (assets/img/logo-*.png). Accent #64BAED -> #4B86DE -> #3644BB. Type: Sora + Manrope (OFL, local).
+   Motion language (tools/reverse, knowledge/13): one hero object per beat, entering from BELOW (power2/3.out, 0.4-0.6 s),
+   cursor arcs + dwell then the object reacts, 3D push-in with stillness first, word-wave captions, cuts hidden by directional blur. */
+%%FONTS%%
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #050911; }
+#root { position: relative; width: 1080px; height: 1920px; background: #050911; overflow: hidden; font-family: "Manrope", sans-serif; color: #f2f6fb; }
+#bgl { position: absolute; left: -360px; top: 60px; width: 1800px; height: 1800px; background: radial-gradient(closest-side at 50% 88%, rgba(54,68,187,0.55), rgba(40,70,160,0.16) 55%, rgba(5,9,17,0) 100%); }
+.scene { position: absolute; inset: 0; overflow: hidden; }
+.abs { position: absolute; }
+/* S1 */
+#s1bg { position: absolute; left: -54px; top: -96px; width: 1188px; height: 2112px; transform-origin: 50% 40%; }
+#s1bg img { width: 100%; height: 100%; display: block; }
+#s1shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,9,17,0.78) 0%, rgba(5,9,17,0.66) 45%, rgba(5,9,17,0.82) 100%); }
+.tile { position: absolute; left: 180px; width: 720px; height: 150px; border-radius: 32px; background: rgba(10,18,36,0.80); border: 2px solid rgba(120,170,255,0.28);
+  box-shadow: 0 18px 50px rgba(0,0,0,0.45); display: flex; align-items: center; padding: 0 40px; gap: 28px; overflow: hidden; }
+.tile i { width: 26px; height: 26px; border-radius: 50%; background: linear-gradient(135deg, #64baed, #3644bb); flex: none; position: relative; z-index: 1; }
+.tile b { font-family: "Sora", sans-serif; font-weight: 700; font-size: 62px; letter-spacing: -0.02em; position: relative; z-index: 1; }
+#tile0 { top: 330px; } #tile1 { top: 508px; } #tile2 { top: 686px; } #tile3 { top: 864px; }
+#tile3fill { position: absolute; inset: 0; background: linear-gradient(90deg, #4b86de, #3644bb); opacity: 0; }
+/* S2 */
+#lock { position: absolute; left: 0; top: 480px; width: 1080px; height: 520px; }
+#lock .m { position: absolute; left: 400px; top: 0; width: 280px; height: 309px; }
+#lock .wm { position: absolute; left: 240px; top: 350px; width: 600px; height: 142px; }
+#lock img { width: 100%; height: 100%; display: block; }
+#stage2 { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; perspective: 1500px; }
+#frame { position: absolute; left: 180px; top: 340px; width: 720px; height: 580px; border-radius: 34px; overflow: hidden; background: #0a1226;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 0 0 2px rgba(255,255,255,0.10); transform-origin: 50% 100%; }
+#frameimg { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 34% 58%; }
+#frameimg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%; display: block; filter: grayscale(1) contrast(1.25) brightness(0.85) sepia(0.35) hue-rotate(185deg); }
+#frameimg img.clean { position: absolute; inset: 0; filter: none; opacity: 0; }
+#framesvg { position: absolute; inset: 0; width: 720px; height: 580px; }
+#framesvg path, #framesvg line, #framesvg rect { fill: none; stroke: #64baed; stroke-width: 4; stroke-linecap: round; }
+#chips { position: absolute; left: 0; width: 1080px; top: 936px; display: flex; gap: 16px; justify-content: center; }
+.chip { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 36px; padding: 16px 32px; border-radius: 999px; background: rgba(12,20,40,0.85); color: #9fb2cc; border: 2px solid rgba(120,170,255,0.25); position: relative; overflow: hidden; }
+.chip u { position: absolute; inset: 0; background: linear-gradient(90deg, #4b86de, #3644bb); opacity: 0; }
+.chip span { position: relative; z-index: 1; }
+#brick { position: absolute; left: 180px; top: 340px; width: 720px; height: 580px; border-radius: 34px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 0 0 2px rgba(255,255,255,0.10); }
+#brick img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* S3 */
+.vcard { position: absolute; left: 180px; top: 330px; width: 720px; height: 680px; border-radius: 38px; overflow: hidden; background: #0a1226;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 0 0 2px rgba(255,255,255,0.10); }
+.vcard img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vcard .top { position: absolute; inset: 0; }
+.vtag { position: absolute; left: 28px; bottom: 28px; font-family: "Sora", sans-serif; font-weight: 700; font-size: 40px; padding: 16px 32px; border-radius: 999px;
+  background: linear-gradient(90deg, #4b86de, #3644bb); color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
+#plansvg { position: absolute; inset: 0; width: 720px; height: 680px; }
+#plansvg path, #plansvg line, #plansvg rect { fill: none; stroke: #8fd6ff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+#plansvg .gr { stroke: rgba(120,170,255,0.16); stroke-width: 2; }
+#plancard { background: #0a1a3a; }
+#stamp { position: absolute; right: 36px; top: 40px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 50px; letter-spacing: 0.06em; color: #8fd6ff; border: 7px solid #8fd6ff;
+  border-radius: 14px; padding: 8px 20px; background: rgba(5,9,17,0.55); transform: rotate(-8deg); }
+#keyicon { position: absolute; right: 30px; top: 30px; width: 110px; height: 110px; border-radius: 50%; background: rgba(5,9,17,0.7); border: 3px solid #8fd6ff; display: flex; align-items: center; justify-content: center; }
+#track { position: absolute; left: 180px; top: 1042px; width: 720px; height: 28px; }
+#trackline { position: absolute; left: 14px; top: 12px; width: 692px; height: 4px; background: rgba(255,255,255,0.14); }
+#trackfill { position: absolute; left: 14px; top: 12px; width: 692px; height: 4px; background: linear-gradient(90deg, #64baed, #3644bb); transform-origin: 0 50%; }
+.dot { position: absolute; top: 0; width: 28px; height: 28px; border-radius: 50%; background: #16213d; border: 3px solid rgba(255,255,255,0.22); }
+/* S4 */
+.pill { position: absolute; top: 600px; height: 124px; border-radius: 999px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 46px; letter-spacing: 0.01em; display: flex; align-items: center; justify-content: center;
+  background: rgba(12,20,40,0.9); border: 2px solid rgba(120,170,255,0.35); }
+#pp { left: 180px; width: 300px; } #po { left: 600px; width: 300px; } #plus { position: absolute; left: 480px; top: 600px; width: 120px; height: 124px; display: flex; align-items: center; justify-content: center; font-family: "Sora"; font-weight: 800; font-size: 64px; color: #64baed; }
+#team { position: absolute; left: 180px; top: 600px; width: 720px; height: 124px; border-radius: 999px; background: linear-gradient(90deg, #4b86de, #3644bb); font-family: "Sora", sans-serif; font-weight: 800; font-size: 50px;
+  display: flex; align-items: center; justify-content: center; box-shadow: 0 20px 60px rgba(54,68,187,0.5); }
+#gridwrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 600px; }
+.g { position: absolute; width: 226px; height: 226px; border-radius: 28px; overflow: hidden; box-shadow: 0 18px 44px rgba(0,0,0,0.5), inset 0 0 0 2px rgba(255,255,255,0.1); }
+.g img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* S5 */
+#partner { position: absolute; left: 250px; top: 350px; height: 108px; width: 580px; border-radius: 999px; background: linear-gradient(90deg, #4b86de, #3644bb); font-family: "Sora", sans-serif; font-weight: 800; font-size: 44px; display: flex; align-items: center; justify-content: center; box-shadow: 0 16px 50px rgba(54,68,187,0.5); letter-spacing: 0.02em; }
+#pathsvg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#pathbase { fill: none; stroke: rgba(255,255,255,0.10); stroke-width: 8; stroke-linecap: round; }
+#pathline { fill: none; stroke: url(#pg); stroke-width: 9; stroke-linecap: round; }
+.nd { fill: #0a1226; stroke: #64baed; stroke-width: 6; }
+.ndf { fill: #64baed; }
+.nlab { position: absolute; font-family: "Manrope", sans-serif; font-weight: 800; font-size: 36px; color: #cfe3f7; }
+#keysvg { position: absolute; width: 190px; height: 190px; }
+/* S6 */
+#eglow { position: absolute; left: -320px; top: -60px; width: 1400px; height: 1200px; opacity: 0; background: radial-gradient(closest-side, rgba(75,134,222,0.55), rgba(54,68,187,0.18) 55%, rgba(5,9,17,0) 100%); }
+#emark { position: absolute; left: 370px; top: 330px; width: 340px; height: 375px; transform-origin: 50% 50%; }
+#emark img { width: 100%; height: 100%; display: block; }
+#eglint { position: absolute; inset: 0; -webkit-mask-image: url(assets/img/logo-mark.png); -webkit-mask-size: 100% 100%; mask-image: url(assets/img/logo-mark.png); mask-size: 100% 100%;
+  background: linear-gradient(105deg, rgba(255,255,255,0) 38%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 62%); background-size: 320% 100%; background-repeat: no-repeat; background-position: 110% 0; }
+#eword { position: absolute; left: 230px; top: 746px; width: 620px; height: 147px; }
+#eword img { width: 100%; height: 100%; display: block; }
+#etag { position: absolute; left: 140px; top: 935px; font-family: "Sora", sans-serif; font-weight: 600; font-size: 58px; letter-spacing: -0.02em; width: 800px; line-height: 1.12; text-align: center; }
+#etag span { display: inline-block; opacity: 0.3; margin-right: 0.26em; }
+#ectaw { position: absolute; left: 0; top: 1060px; width: 1080px; display: flex; justify-content: center; }
+#ecta { position: relative; font-family: "Manrope", sans-serif; font-weight: 800; font-size: 46px; white-space: nowrap; color: #fff; padding: 24px 52px; border-radius: 999px;
+  background: linear-gradient(90deg, #4b86de 0%, #3644bb 100%); box-shadow: 0 16px 44px rgba(54,68,187,0.45), inset 0 0 0 2px rgba(255,255,255,0.12); transform-origin: 50% 50%; }
+#ering { position: absolute; left: 540px; top: 1120px; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-radius: 50%; border: 4px solid #8fd6ff; opacity: 0; }
+#ewa { position: absolute; left: 0; width: 1080px; text-align: center; top: 1198px; font-family: "Manrope", sans-serif; font-weight: 700; font-size: 42px; color: #c9d3e0; letter-spacing: 0.01em; }
+#ewa b { color: #6cc4f5; font-weight: 800; }
+/* captions (word-wave) */
+#capshade { position: absolute; left: 0; top: 1010px; width: 1080px; height: 400px; background: linear-gradient(180deg, rgba(5,9,17,0) 0%, rgba(5,9,17,0.78) 38%, rgba(5,9,17,0.88) 100%); }
+.cap { position: absolute; left: 180px; bottom: 670px; width: 720px; text-align: center; font-family: "Sora", sans-serif; font-weight: 800; font-size: 60px; line-height: 1.12; letter-spacing: -0.015em; opacity: 0; }
+.cap span { color: #f2f6fb; opacity: 0.34; }
+/* cursor */
+#cursor, #cursor2 { position: absolute; left: 0; top: 0; width: 54px; height: 54px; opacity: 0; transform-origin: 6px 4px; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.5)); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="%%DUR%%" data-width="1080" data-height="1920">
+  <div id="bgl"></div>
+
+  <div id="s1" class="scene clip" data-start="0" data-duration="%%S1D%%" data-track-index="1">
+    <div id="s1bg"><img src="assets/img/hook-obra.jpg" alt="Obra METASP" /></div><div id="s1shade"></div>
+    %%TILES%%
+  </div>
+
+  <div id="s2" class="scene clip" data-start="%%B1%%" data-duration="%%S2D%%" data-track-index="1">
+    <div id="lock"><div class="m"><img src="assets/img/logo-mark.png" alt="" /></div><div class="wm"><img src="assets/img/logo-wordmark-light.png" alt="METASP Construções" /></div></div>
+    <div id="stage2">
+      <div id="frame"><div id="frameimg"><img src="assets/img/v-cad.jpg" alt="" /><img class="clean" src="assets/img/v-cad.jpg" alt="" /></div>
+        <svg id="framesvg" viewBox="0 0 720 580"><rect id="fr1" x="80" y="80" width="560" height="400" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="display:none"/>
+          <line id="fr2" x1="80" y1="526" x2="640" y2="526" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <line id="fr3" x1="80" y1="514" x2="80" y2="538" /><line id="fr4" x1="640" y1="514" x2="640" y2="538" />
+          <path id="fr5" d="M650 270 L676 296 L712 240" /></svg></div>
+    </div>
+    <div id="chips"><div class="chip" id="chip0"><u></u><span>Esboço</span></div><div class="chip" id="chip1"><u></u><span>Desenho técnico</span></div><div class="chip" id="chip2"><u></u><span>Rigor</span></div></div>
+    <div id="brick"><img src="assets/img/v-estrutura.jpg" alt="" /></div>
+  </div>
+
+  <div id="s3" class="scene clip" data-start="%%B2%%" data-duration="%%S3D%%" data-track-index="1">
+    <div class="vcard" id="vc0"><div id="plancard" class="top"><svg id="plansvg" viewBox="0 0 660 600" preserveAspectRatio="xMidYMid slice">
+        <g class="gr"><line x1="0" y1="100" x2="660" y2="100"/><line x1="0" y1="200" x2="660" y2="200"/><line x1="0" y1="300" x2="660" y2="300"/><line x1="0" y1="400" x2="660" y2="400"/><line x1="0" y1="500" x2="660" y2="500"/>
+          <line x1="110" y1="0" x2="110" y2="600"/><line x1="220" y1="0" x2="220" y2="600"/><line x1="330" y1="0" x2="330" y2="600"/><line x1="440" y1="0" x2="440" y2="600"/><line x1="550" y1="0" x2="550" y2="600"/></g>
+        <path class="pl" d="M90 110 H570 V500 H90 Z" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="pl" d="M90 300 H300 V500" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="pl" d="M300 110 V230 M300 230 H430 V110" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="pl" d="M430 330 H570 M430 330 V500" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <path class="pl" d="M150 470 A60 60 0 0 1 210 410 M510 110 A50 50 0 0 0 460 160" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      </svg></div><div class="vtag">Projecto</div></div>
+    <div class="vcard" id="vc1"><img src="assets/img/v-terreno.jpg" alt="" /><div id="stamp">LEGALIZADO</div><div class="vtag">Legalização</div></div>
+    <div class="vcard" id="vc2"><img id="vc2img" src="assets/img/v-estrutura.jpg" alt="" /><div class="vtag">Construção</div></div>
+    <div class="vcard" id="vc3"><img src="assets/img/v-ampliacao.jpg" alt="" /><div id="vc3b" class="top"><img src="assets/img/v-reforma.jpg" alt="" /></div><div class="vtag" id="vt3a">Ampliação</div><div class="vtag" id="vt3b">Reforma</div></div>
+    <div class="vcard" id="vc4"><img src="assets/img/v-eletrica.jpg" alt="" /><div id="vc4b" class="top"><img src="assets/img/v-canal.jpg" alt="" /></div><div class="vtag" id="vt4a">Eléctrica</div><div class="vtag" id="vt4b">Canalização</div></div>
+    <div class="vcard" id="vc5"><img src="assets/img/v-pronta.jpg" alt="" /><div id="keyicon"><svg width="62" height="62" viewBox="0 0 64 64"><circle cx="20" cy="32" r="12" fill="none" stroke="#8fd6ff" stroke-width="6"/><path d="M32 32 H58 M48 32 V44 M56 32 V40" fill="none" stroke="#8fd6ff" stroke-width="6" stroke-linecap="round"/></svg></div><div class="vtag">Obra pronta ✓</div></div>
+    <div id="track"><div id="trackline"></div><div id="trackfill"></div>%%DOTS%%</div>
+  </div>
+
+  <div id="s4" class="scene clip" data-start="%%B3%%" data-duration="%%S4D%%" data-track-index="1">
+    <div id="pp" class="pill">PROJECTO</div><div id="plus">+</div><div id="po" class="pill">OBRA</div><div id="team">UMA SÓ EQUIPA</div>
+    <div id="gridwrap">%%GRID%%</div>
+  </div>
+
+  <div id="s5" class="scene clip" data-start="%%B4%%" data-duration="%%S5D%%" data-track-index="1">
+    <div id="partner">UM SÓ PARCEIRO</div>
+    <svg id="pathsvg" viewBox="0 0 1080 1920"><defs><linearGradient id="pg" gradientUnits="userSpaceOnUse" x1="%%STARTX%%" y1="%%STARTY%%" x2="%%ENDX%%" y2="%%ENDY%%"><stop offset="0" stop-color="#64baed"/><stop offset="1" stop-color="#4b86de"/></linearGradient></defs>
+      <path id="pathbase" d="%%PATH%%"/><path id="pathline" d="%%PATH%%" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+      <circle class="nd" id="nd0" cx="%%STARTX%%" cy="%%STARTY%%" r="20"/><circle class="ndf" id="nf0" cx="%%STARTX%%" cy="%%STARTY%%" r="9"/>
+      <circle class="nd" id="nd1" cx="%%N1X%%" cy="%%N1Y%%" r="18"/><circle class="ndf" id="nf1" cx="%%N1X%%" cy="%%N1Y%%" r="8"/>
+      <circle class="nd" id="nd2" cx="%%N2X%%" cy="%%N2Y%%" r="18"/><circle class="ndf" id="nf2" cx="%%N2X%%" cy="%%N2Y%%" r="8"/></svg>
+    <div class="nlab" id="nl0" style="left:%%LABX%%px;top:%%STARTY%%px;margin-top:-22px">Primeiro traço</div>
+    <div class="nlab" id="nl1" style="left:%%N1X%%px;top:%%N1Y%%px;margin:30px 0 0 -30px">Projecto</div>
+    <div class="nlab" id="nl2" style="left:%%N2X%%px;top:%%N2Y%%px;margin:30px 0 0 -40px">Obra</div>
+    <svg id="keysvg" viewBox="0 0 150 150" style="left:calc(%%ENDX%%px - 95px);top:calc(%%ENDY%%px - 95px)"><circle cx="75" cy="75" r="68" fill="rgba(10,18,38,0.92)" stroke="#8fd6ff" stroke-width="5"/>
+      <circle cx="52" cy="75" r="19" fill="none" stroke="#8fd6ff" stroke-width="8"/><path d="M71 75 H108 M96 75 V93 M106 75 V88" fill="none" stroke="#8fd6ff" stroke-width="8" stroke-linecap="round"/></svg>
+  </div>
+
+  <div id="s6" class="scene clip" data-start="%%B5%%" data-duration="%%S6D%%" data-track-index="1">
+    <div id="eworld" data-layout-allow-overflow class="abs" style="inset:0">
+      <div id="eglow"></div>
+      <div id="emark"><img src="assets/img/logo-mark.png" alt="METASP" /><div id="eglint"></div></div>
+      <div id="eword"><img src="assets/img/logo-wordmark-light.png" alt="METASP Construções" /></div>
+      <div id="etag"></div>
+      <div id="ectaw"><div id="ecta">Agende uma reunião →</div></div><div id="ering"></div>
+      <div id="ewa">WhatsApp <b>+244 947 923 813</b></div>
+    </div>
+  </div>
+
+  <div id="caps" class="clip" data-start="0" data-duration="%%B5%%" data-track-index="2" style="position:absolute;inset:0"><div id="capshade"></div>
+%%CAPS%%  </div>
+
+  <svg id="cursor" viewBox="0 0 54 54"><path d="M6 4 L6 40 L15 32 L21 46 L28 43 L22 30 L34 30 Z" fill="#ffffff" stroke="#0a1226" stroke-width="3" stroke-linejoin="round"/></svg>
+  <svg id="cursor2" viewBox="0 0 54 54"><path d="M6 4 L6 40 L15 32 L21 46 L28 43 L22 30 L34 30 Z" fill="#ffffff" stroke="#0a1226" stroke-width="3" stroke-linejoin="round"/></svg>
+
+  <audio id="soundtrack" class="clip" src="assets/audio/soundtrack.wav" data-start="0" data-duration="%%DUR%%" data-track-index="5" data-volume="1"></audio>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const C = %%TLJSON%%;
+const E = %%EVJSON%%;
+const D = E.D, B = E.B;
+const tl = gsap.timeline({ paused: true });
+const up = (el, t, o = {}) => tl.fromTo(el, { y: o.y ?? 120, opacity: 0, scale: o.s ?? 1 }, { y: 0, opacity: 1, scale: 1, duration: o.d ?? 0.5, ease: o.e ?? "power3.out" }, t);
+const wave = (sel, t) => tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.01 }, t);
+// scene exit: accelerate UP + directional blur, hidden cut on the boundary (all hosts end on B[k])
+const exitScene = (id, b, d = 0.3) => { tl.fromTo(id, { y: 0, filter: "blur(0px)" }, { y: -150, filter: "blur(10px)", duration: d, ease: "power3.in", immediateRender: false }, b - d); };
+
+// ground: light from the bottom rotating ~1 turn / 10 s (reverse study)
+tl.fromTo("#bgl", { rotation: 0 }, { rotation: 360 * D / 10, duration: D, ease: "none" }, 0);
+
+// ---------- S1 hook: three options rise on their words, the cursor picks "Projecto" ----------
+tl.fromTo("#s1bg", { scale: 1 }, { scale: 1.07, duration: B[0], ease: "sine.inOut" }, 0);
+E.hk.forEach((t, i) => up("#tile" + i, Math.max(0, t - 0.05), { y: 130, d: 0.45, e: "power2.out" }));
+up("#tile3", E.hk_p - 0.02, { y: 130, d: 0.45, e: "power2.out" });
+// cursor: from the right edge, arcing in (x and y on different eases), dwell, press, tile reacts
+const cx0 = 960, cy0 = 1080, cx1 = 620, cy1 = 945;
+const ct0 = E.hk_p + 0.12, ct1 = E.hk_click - 0.04;
+tl.fromTo("#cursor", { x: cx0, y: cy0, opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, ct0);
+tl.fromTo("#cursor", { x: cx0 }, { x: cx1, duration: ct1 - ct0, ease: "power2.inOut", immediateRender: false }, ct0);
+tl.fromTo("#cursor", { y: cy0 }, { y: cy1, duration: ct1 - ct0, ease: "power1.out", immediateRender: false }, ct0);
+tl.fromTo("#cursor", { scale: 1 }, { keyframes: [{ scale: 0.82, duration: 0.07 }, { scale: 1, duration: 0.12 }], ease: "power2.out", immediateRender: false }, E.hk_click);
+tl.fromTo("#tile3", { scale: 1 }, { keyframes: [{ scale: 0.97, duration: 0.08 }, { scale: 1.0, duration: 0.18 }], ease: "power2.out", immediateRender: false }, E.hk_click);
+tl.fromTo("#tile3fill", { opacity: 0 }, { opacity: 1, duration: 0.16, ease: "power2.out" }, E.hk_click + 0.02);
+tl.fromTo(["#tile0", "#tile1", "#tile2"], { opacity: 1 }, { opacity: 0.22, duration: 0.3, ease: "power2.out", immediateRender: false }, E.hk_click + 0.04);
+tl.fromTo("#cursor", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "none", immediateRender: false }, E.hk_click + 0.32);
+exitScene("#s1", B[0]);
+
+// ---------- S2 projecto arquitectónico ----------
+up("#lock", E.logo - 0.03, { y: 70, d: 0.5 });
+tl.fromTo("#lock", { y: 0, opacity: 1 }, { y: -90, opacity: 0, duration: 0.26, ease: "power3.in", immediateRender: false }, E.frame - 0.28);
+tl.fromTo("#frame", { y: 170, rotationX: 16, opacity: 0 }, { y: 0, rotationX: 0, opacity: 1, duration: 0.65, ease: "power3.out" }, E.frame - 0.03);
+// stillness, then the 3D push-in "dive" into the drawing
+tl.fromTo("#frameimg", { scale: 1 }, { scale: 1.55, duration: 0.9, ease: "power2.inOut" }, E.dive);
+tl.fromTo("#frameimg", { scale: 1.55 }, { scale: 1.66, duration: E.chips[0] - E.dive - 0.9 + 1.6, ease: "sine.inOut", immediateRender: false }, E.dive + 0.9);
+E.chips.forEach((t, i) => {
+  up("#chip" + i, E.chips[0] - 0.2 + i * 0.08, { y: 60, d: 0.4 });
+  tl.fromTo("#chip" + i + " u", { opacity: 0 }, { opacity: 1, duration: 0.18, ease: "power2.out" }, t);
+  tl.fromTo("#chip" + i, { color: "#9fb2cc" }, { color: "#ffffff", duration: 0.18, ease: "power2.out" }, t);
+});
+// sketch -> technical drawing on "desenho técnico", rigor = dimension ticks
+tl.fromTo("#frameimg img.clean", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut" }, E.chips[1]);
+tl.fromTo("#fr2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, E.chips[2] - 0.2);
+tl.fromTo(["#fr3", "#fr4"], { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, E.chips[2] + 0.1);
+tl.fromTo("#fr5", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.25, ease: "power3.out" }, E.chips[2] + 0.1);
+// "antes do primeiro tijolo": the scene goes still, one brick is the only thing that moves
+tl.fromTo(["#frame", "#chips"], { opacity: 1 }, { opacity: 0.0, duration: 0.5, ease: "power2.inOut", immediateRender: false }, E.brick - 0.05);
+tl.fromTo("#brick", { opacity: 0, scale: 1.0 }, { opacity: 1, scale: 1.0, duration: 0.5, ease: "power2.out" }, E.brick - 0.08);
+tl.fromTo("#brick img", { scale: 1.0 }, { scale: 1.12, duration: B[1] - E.brick, ease: "sine.inOut" }, E.brick - 0.08);
+exitScene("#s2", B[1]);
+
+// ---------- S3 verbs: one card per clause rising from below, progress track below ----------
+const vc = ["#vc0", "#vc1", "#vc2", "#vc3", "#vc4", "#vc5"];
+E.v.forEach((t, i) => {
+  up(vc[i], t - 0.05, { y: 150, d: 0.55 });
+  if (i > 0) tl.fromTo(vc[i - 1], { y: 0, opacity: 1 }, { y: -130, opacity: 0, duration: 0.3, ease: "power3.in", immediateRender: false }, t - 0.05);
+  tl.fromTo("#dot" + i, { backgroundColor: "#16213d", borderColor: "rgba(255,255,255,0.22)" }, { backgroundColor: "#64baed", borderColor: "#cfe9fb", duration: 0.2, ease: "power2.out" }, t);
+  tl.fromTo("#dot" + i, { scale: 1 }, { keyframes: [{ scale: 1.5, duration: 0.1 }, { scale: 1, duration: 0.3 }], ease: "power2.out", immediateRender: false }, t);
+});
+const dx = [0, 1, 2, 3, 4, 5].map(i => i * 138.4);
+document.querySelectorAll(".dot").forEach((d, i) => { d.style.left = dx[i] + "px"; });
+tl.fromTo("#trackfill", { scaleX: 0 }, { scaleX: 1, duration: E.v[5] - E.v[0], ease: "none" }, E.v[0]);
+tl.fromTo(".pl", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.55, stagger: 0.12, ease: "power2.inOut" }, E.v[0] + 0.15);
+tl.fromTo("#stamp", { scale: 2.4, opacity: 0, rotation: -8 }, { scale: 1, opacity: 1, rotation: -8, duration: 0.16, ease: "power4.in" }, E.stamp - 0.16);
+tl.fromTo("#vc1", { x: 0 }, { keyframes: [{ x: 7, duration: 0.04 }, { x: -4, duration: 0.05 }, { x: 0, duration: 0.06 }], ease: "none", immediateRender: false }, E.stamp);
+tl.fromTo("#vc2img", { scale: 1.0 }, { scale: 1.1, duration: E.v[3] - E.v[2] + 0.3, ease: "sine.inOut" }, E.v[2]);
+tl.fromTo("#vt3a", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "none", immediateRender: false }, E.refo + 0.08);
+tl.fromTo("#vc3b", { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: 0.55, ease: "power2.inOut" }, E.refo);
+tl.fromTo("#vt3b", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, E.refo + 0.25);
+tl.fromTo("#vt4a", { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "none", immediateRender: false }, E.canal + 0.08);
+tl.fromTo("#vc4b", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0% 0 0 0)", duration: 0.55, ease: "power2.inOut" }, E.canal);
+tl.fromTo("#vt4b", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, E.canal + 0.25);
+tl.fromTo("#keyicon", { y: 90, opacity: 0, rotation: -25 }, { y: 0, opacity: 1, rotation: 0, duration: 0.45, ease: "back.out(1.7)" }, E.key);
+tl.fromTo("#vc5 .vtag", { scale: 1 }, { keyframes: [{ scale: 1.12, duration: 0.1 }, { scale: 1, duration: 0.3 }], ease: "power2.out" }, E.pronta);
+exitScene("#s3", B[2]);
+
+// ---------- S4 proof: Projecto + Obra = one team, then the real work ----------
+up("#pp", E.p1 - 0.05, { y: 130, d: 0.5 });
+tl.fromTo("#plus", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, E.plus);
+up("#po", E.p2 - 0.05, { y: 130, d: 0.5 });
+tl.fromTo(["#pp", "#po", "#plus"], { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.9, duration: 0.18, ease: "power2.in", immediateRender: false }, E.merge - 0.02);
+tl.fromTo("#team", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, E.merge);
+tl.fromTo("#team", { y: 0, opacity: 1 }, { y: -140, opacity: 0, duration: 0.24, ease: "power3.in", immediateRender: false }, E.grid - 0.18);
+const gx = [180, 427, 674], gy = [390, 647];
+for (let i = 0; i < 6; i++) {
+  const g = document.getElementById("g" + i); g.style.left = gx[i % 3] + "px"; g.style.top = gy[Math.floor(i / 3)] + "px";
+  tl.fromTo("#g" + i, { y: 110, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.42, ease: "power2.out" }, E.grid + 0.04 + i * 0.13);
+}
+tl.fromTo("#gridwrap", { scale: 1 }, { scale: 1.05, duration: B[3] - E.grid - 0.4, ease: "sine.inOut" }, E.grid + 0.7);
+exitScene("#s4", B[3]);
+
+// ---------- S5 one partner: the line from the first stroke to the keys ----------
+up("#partner", E.partner - 0.05, { y: 100, d: 0.5 });
+tl.fromTo(["#nd0", "#nf0"], { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.3, ease: "back.out(2.2)" }, E.start);
+up("#nl0", E.start + 0.1, { y: 30, d: 0.35 });
+const dl = E.chaves + 0.1 - (E.trace);
+tl.fromTo("#pathline", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: dl, ease: "power1.inOut" }, E.trace);
+[1, 2].forEach(k => {
+  const tt = E.trace + dl * (k === 1 ? 0.36 : 0.68);
+  tl.fromTo(["#nd" + k, "#nf" + k], { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.28, ease: "back.out(2.2)" }, tt);
+  up("#nl" + k, tt + 0.05, { y: 24, d: 0.3 });
+});
+tl.fromTo("#keysvg", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.8)" }, E.chaves + 0.08);
+exitScene("#s5", B[4]);
+
+// ---------- S6 end card ----------
+const eD = D - B[4], eT = (t) => t - B[4];   // local-time helper not needed (absolute times used)
+tl.fromTo("#emark", { opacity: 0, scale: 1.14, filter: "blur(4px) brightness(1.9)" }, { opacity: 1, scale: 1, filter: "blur(0px) brightness(1)", duration: 0.62, ease: "expo.out" }, E.end_logo);
+tl.fromTo("#eglow", { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, E.end_logo);
+tl.fromTo("#eglow", { opacity: 1 }, { opacity: 0.42, duration: 0.9, ease: "power2.out", immediateRender: false }, E.end_logo + 0.06);
+tl.fromTo("#eglint", { backgroundPosition: "110% 0" }, { backgroundPosition: "-10% 0", duration: 0.7, ease: "power2.inOut" }, E.end_logo + 0.08);
+up("#eword", E.end_word - 0.05, { y: 44, d: 0.55 });
+const tagEl = document.getElementById("etag");
+C[16].words.forEach((x, i) => { const s = document.createElement("span"); s.id = "tw" + i; s.textContent = x.w; tagEl.appendChild(s); });
+up("#etag", E.tag - 0.05, { y: 34, d: 0.45 });
+C[16].words.forEach((x, i) => {
+  tl.fromTo("#tw" + i, { opacity: 0.3 }, { opacity: 1, duration: 0.14, ease: "power2.out" }, x.s);
+});
+up("#ecta", E.cta - 0.05, { y: 40, d: 0.5, e: "back.out(1.6)", s: 0.94 });
+// cursor clicks the button on "reunião"
+const px = 900, py = 1300, qx = 560, qy = 1130, a0 = E.cta + 0.4, a1 = E.click - 0.05;
+tl.fromTo("#cursor2", { x: px, y: py, opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a0);
+tl.fromTo("#cursor2", { x: px }, { x: qx, duration: a1 - a0, ease: "power2.inOut", immediateRender: false }, a0);
+tl.fromTo("#cursor2", { y: py }, { y: qy, duration: a1 - a0, ease: "power1.out", immediateRender: false }, a0);
+tl.fromTo("#cursor2", { scale: 1 }, { keyframes: [{ scale: 0.82, duration: 0.07 }, { scale: 1, duration: 0.12 }], ease: "power2.out", immediateRender: false }, E.click);
+tl.fromTo("#ecta", { scale: 1 }, { keyframes: [{ scale: 0.96, duration: 0.08 }, { scale: 1, duration: 0.2 }], ease: "power2.out", immediateRender: false }, E.click);
+tl.fromTo("#ering", { opacity: 0.9, scale: 0.4 }, { opacity: 0, scale: 3.2, duration: 0.5, ease: "power2.out", immediateRender: false }, E.click);
+tl.fromTo("#cursor2", { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "none", immediateRender: false }, E.click + 0.4);
+up("#ewa", E.wa - 0.05, { y: 30, d: 0.5 });
+// final button: the mark pulses once on the last hit, glow flares and settles (no frozen hold: slow push-in all along)
+tl.fromTo("#emark", { scale: 1 }, { keyframes: [{ scale: 1.06, duration: 0.08 }, { scale: 1, duration: 0.5 }], ease: "power2.out", immediateRender: false }, E.final);
+tl.fromTo("#eglow", { opacity: 0.42 }, { opacity: 0.95, duration: 0.06, ease: "none", immediateRender: false }, E.final);
+tl.fromTo("#eglow", { opacity: 0.95 }, { opacity: 0.32, duration: 0.9, ease: "power2.out", immediateRender: false }, E.final + 0.06);
+tl.fromTo("#eworld", { scale: 1 }, { scale: 1.04, transformOrigin: "540px 760px", duration: D - E.end_logo, ease: "sine.inOut" }, E.end_logo);
+
+// ---------- captions: word-wave through the spoken line (active word bright blue, spoken words white, upcoming words dim) ----------
+for (let i = 0; i <= 14; i++) {
+  const c = C[i], id = "#cap" + i;
+  tl.fromTo(id, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.22, ease: "power2.out" }, c.start - 0.03);
+  c.words.forEach((x, j) => {
+    const nxt = j + 1 < c.words.length ? Math.max(c.words[j + 1].s, x.s + 0.14) : Math.max(c.end, x.s + 0.14);
+    tl.fromTo("#cw" + i + "_" + j, { opacity: 0.34, color: "#f2f6fb" }, { opacity: 1, color: "#7fd0ff", duration: 0.09, ease: "power2.out" }, x.s);
+    tl.fromTo("#cw" + i + "_" + j, { color: "#7fd0ff" }, { color: "#f2f6fb", duration: 0.16, ease: "power1.out", immediateRender: false }, nxt);
+  });
+  const nextS = i + 1 < C.length ? C[i + 1].start : D;
+  const out = Math.max(c.end + 0.02, Math.min(c.end + 0.3, nextS - 0.14));
+  tl.fromTo(id, { opacity: 1 }, { opacity: 0, duration: 0.12, ease: "none", immediateRender: false }, out);
+}
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

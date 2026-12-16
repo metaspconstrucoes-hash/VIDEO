@@ -44,3 +44,7 @@ Format: **date — decision** · Options · Chosen · Why · Revisit when.
 ## 2026-12-16 — film 002 built as single-file composition (no sub-compositions)
 - Why: per-voice generator + shared timeline; `check` only warns (nested_structure) — accepted. Generated `hf-<voice>/` dirs are gitignored; source of truth = template + timelines + shared `hf/assets`.
 - Not done: calling update_environment to unblock ASR hosts (not essential; changes the owner's environment).
+
+## 2026-12-16 — Phase plan
+- Phase 0 closed (film 002 approved: "I like it"). Phase 1 = sound-design upgrade + motion-design training from the owner's pack; see ROADMAP.md. Knowledge captured in playbooks/voiceover-led-film.md, templates/voiceover-film/, skill voiceover-film.
+- Owner's end-goal: any person/agent with the repo reaches Phase-0 quality → parity test in ROADMAP.md; the repo must carry everything (recipes, scripts, traps), never only chat memory.

@@ -11,6 +11,8 @@ This repo is your studio, your toolbox and your memory. Everything you learn goe
 
 ## 0. Every session, before anything else
 
+0. Read `ROADMAP.md`: which phase we are in and what the current training target is. Standard of quality = `projects/metasp-film-002` (Phase 0 reference).
+
 1. Read `memory/MEMORY.md` (the index), then whichever of these the task touches:
    `memory/preferences.md` (how the owner likes things), `memory/errors.md` (mistakes not to repeat),
    `memory/lessons.md` (what works), `memory/contacts.md`, `memory/brands/<brand>.md`.
@@ -45,6 +47,7 @@ Full decision matrix: `toolbox/INDEX.md`. Short version:
 
 | Job | First choice | Also |
 | --- | --- | --- |
+| Narrator-led vertical motion film (voice → timeline → picture + mix) | `voiceover-film` skill + `playbooks/voiceover-led-film.md` | `templates/voiceover-film/` |
 | Motion graphics / promo / launch / kinetic type from code | `hyperframes` (HTML → MP4) | `remotion-best-practices` (React), `javascript-animation` |
 | Multi-scene motion film, seams & transitions | `motion-doctrine` → `cut-the-curve` → `seam-craft` | `animation-principles`, `motion-art-direction`, MOVES vocabulary |
 | Narrated documentary / history / founder story from photos | `cinematic-film` | `explainer-video` |
@@ -65,7 +68,8 @@ Full decision matrix: `toolbox/INDEX.md`. Short version:
 
 Our own skills (written for this studio, they sit on top of the vendored ones):
 `video-director` (the entry point for any video job), `video-ad-creative` (strategy, hooks,
-scripts, variants), `video-qc` (technical + creative QC), `video-memory` (how to learn).
+scripts, variants), `video-qc` (technical + creative QC), `video-memory` (how to learn),
+`voiceover-film` (voice-over-led motion films, proven in Phase 0).
 
 ## 3. The production pipeline
 

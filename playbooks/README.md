@@ -14,4 +14,5 @@ Start any job with the `video-director` skill; it picks the playbook.
 | [repurpose-long-to-short.md](repurpose-long-to-short.md) | Podcast / interview / lecture → many shorts |
 | [localization-dubbing.md](localization-dubbing.md) | Subtitles, translation, dubbing (PT-BR ⇄ EN ⇄ ES) |
 | [clone-a-reference.md](clone-a-reference.md) | "Make it like this one" — remake a style or animation |
+| [voiceover-led-film.md](voiceover-led-film.md) | Narrator-led vertical motion film, several voices from one design (Phase 0 recipe; `voiceover-film` skill) |
 | [sound-pass.md](sound-pass.md) | SFX, music, VO, mix, master for any picture-locked cut |

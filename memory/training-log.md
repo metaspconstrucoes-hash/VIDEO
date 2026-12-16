@@ -44,3 +44,8 @@ Scores are honest. A failure written down is worth more than a success claimed.
 - Brief: 38 s PT-AO Reels from the owner's ElevenLabs voice-over; reverse-engineered motion (rise-from-below, cursor click, 3D push-in, word-wave).
 - Result: check 0 errors; qc PASS −14.4 LUFS / −2.2 dBTP; 6.2 MB light file. Self-score 7.5/10 — weak spots: word-level timing is estimated (±0.1 s), SFX that coincide with speech are quiet, grid thumbnails small, no real footage (stills only).
 - Next: Raquel + Matheus (files missing), then owner A/B pick; try real footage and a face/presenter variant.
+
+## Phase 0 close — 2026-12-16
+- Outcome: owner approved the 3-voice film set after one feedback round (centre, bigger, no decorative block). Reusable pipeline extracted into templates/voiceover-film + skill.
+- Honest weak spot (owner confirmed): SOUND is still average → Phase 1 priority. Measured: repeated samples, masked cues, single-layer impacts, no risers/room/stereo, broadband ducking.
+- Research prompt for Perplexity prepared: prompts/research/perplexity-sound-design-pro.md.

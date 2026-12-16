@@ -38,7 +38,7 @@ vocabulary, ease family). **Stop for approval.**
 
 ## 5. Build
 
-- Lock audio first: VO (final or scratch) and music; get word timestamps; the cut follows them.
+- Lock audio first: VO (final or scratch) and music; get word timestamps; the cut follows them. A narrated vertical film → `voiceover-film` skill (`playbooks/voiceover-led-film.md`).
 - Motion: `motion-doctrine` → `cut-the-curve` → `seam-craft` (HyperFrames) or `remotion-best-practices`.
 - Footage: `video-understand` to log it, then `ffmpeg-skill` to cut; `talking-head-b-roll`, `lower-thirds`.
 - Narrative over images: `cinematic-film`. Clone a feel: `reverse-any-video` / `reanimate` / `style-sampling`.

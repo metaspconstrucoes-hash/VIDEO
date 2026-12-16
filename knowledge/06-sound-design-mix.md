@@ -68,3 +68,9 @@ touch VO level for one frame) · ambience −20 to −30 dB. Check the mix on ph
 
 Burned-in captions or kinetic text carry the message; the picture tells the story without audio;
 audio is the bonus layer, never the only carrier of the offer or CTA.
+
+## 9. Status of our own sound (read before promising "premium")
+Film 002 sound = functional, not premium (owner agrees). What exists: ducked licensed music with the drop on the first verb, real SFX on every visual cause,
+audibility rule, AAC-safe master. What is missing (Phase 1 targets): layered impacts, designed risers/reverse tails, tonal consistency (SFX in the track's key),
+band-wise ducking/dynamic EQ, room/ambience glue and stereo design, a sonic logo, non-repeating variations, objective masking/repetition QC.
+Research prompt: `prompts/research/perplexity-sound-design-pro.md`. Write findings here as numbered rules with sources.
