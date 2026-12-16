@@ -36,3 +36,4 @@ Newest first. Record the owner's words where possible.
 ## 2026-12-16 — nothing lives only in chat (owner rule)
 - Everything the agent needs later must live in the repo or on the owner's Drive folder (`training/DRIVE.md`): text/scripts → git; binaries → Drive + a row in DRIVE.md; every external resource → `memory/sources.md`. Update the agent (skills, knowledge, playbooks, memory) in the same session as the work.
 - Perplexity is the owner's research channel: prepare complete prompts under `prompts/research/`; the answers come back into `training/inbox/` and get distilled.
+- 2026-12-16: Owner works without a computer at times; keep going with what exists, store in memory, resume the file-based steps when the owner says the computer is back.

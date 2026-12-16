@@ -53,3 +53,4 @@ Scores are honest. A failure written down is worth more than a success claimed.
 ## 2026-12-16 — Phase 1 intake
 - Perplexity #2 ingested; 14 YouTube links queued for Manus frame-by-frame study (awaiting results). Next research prompts: audio QA patterns, Anthropic brand/sound assets, MCP servers.
 - 2026-12-16 (Opus): YouTube video download refused (bot check); titles + thumbnails read. Perplexity prompt #3 written: prompts/research/perplexity-apple-style-motion-files.md (asks for actual template/SFX code files). Waiting: answer, or owner puts the 14 videos in Drive.
+- 2026-12-16: Ingested Manus study (14 transcripts, analyses, synthesis) → training/inbox/youtube-study-2026-12-16/, distilled to knowledge/15. Owner has no computer now: video files / real audio measurement deferred until owner says so. Next: build motion templates + sound upgrades from what we have (V-labelled rules), test by render.

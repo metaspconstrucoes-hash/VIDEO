@@ -1,0 +1,57 @@
+{
+  "dir": "video_07",
+  "id": "Z9mzdyHwax4",
+  "title": "Everything I Wish I Knew Before Becoming an Editor",
+  "channel": "NaughtyyJuan",
+  "duration": "08:00 (480 s)",
+  "summary": "Career and mindset breakdown covering 10 lessons from 7 years of editing: daily practice, copying like an artist, consistency paired with quality, avoiding doomscrolling, standing out with 4K entertaining tutorials, reframing failure, and monetizing skills. Contains no After Effects plugin or keyframe walkthroughs in the spoken tutorial, though the intro uses 3D text, mind-map lines, and blue-tape list reveals.",
+  "tools": [
+    "No AE plugins/settings taught in transcript (career/mindset video)",
+    "Intro visuals (MEASURED in frames 00:00-00:09): 4-Color Gradient + S_Rays, 3D extruded 'START', mind-map stroke paths, blue-tape list reveal"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:09.000",
+      "type": "intro_montage",
+      "note": "MEASURED from frames: YEOOO rays -> grid wall -> 3D brain mind-map -> 3D START -> 7-item blue tape list"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v07_m1",
+      "role": "mindmap_branches",
+      "t_start": "3.00s (MEASURED)",
+      "t_end": "5.00s (MEASURED)",
+      "from": {
+        "strokeDashoffset": 100
+      },
+      "to": {
+        "strokeDashoffset": 0
+      },
+      "easing": "Ease-out",
+      "delay": "0s",
+      "stagger": "0.15s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Bold / Heavy Sans (MEASURED in frames 00:00-00:09)",
+    "weights": "Black ('YEOOO', 'START'), Bold ('7 years'), Regular (list)",
+    "size_pct_height": "MEASURED EST \u00b12%: 'YEOOO' ~18% height, '7 years' ~10% height",
+    "palette": [
+      "#FFFFFF (BG)",
+      "#F9D5E5 (pink brain BG)",
+      "#FF4D8D (mindmap pink)",
+      "#1E78FF (blue tape)",
+      "#111111 (black text)",
+      "#00E5FF (gradient cyan)"
+    ],
+    "shadows_glass_glow": "Sapphire S_Rays on YEOOO; 3D extrusion on START"
+  },
+  "audio": {
+    "note": "Audio not sampled for Video 07.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n0,yeooo_rays,impact,400,UNMEASURED,UNMEASURED,1,UNMEASURED"
+  },
+  "unmeasured": [
+    "Video 07 audio stream not sampled; ffmpeg contact sheets, LUFS, spectral centroid, PNG spectrograms unmeasured."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "dir": "video_10",
+  "id": "l4YUtf3aH54",
+  "title": "ULTIMATE Text Message Animation + 3D iPhone Tutorial",
+  "channel": "NaughtyyJuan",
+  "duration": "20:59 (1259 s)",
+  "summary": "Covers two high-demand Apple UI workflows: authentic iMessage bubble stacks and 3D iPhone 17 Pro renders in Element 3D and Blender Cycles. Shows an exact Flow curve `(0.85, 0.01, 0.15, 0.99)` in AE (`00:00-00:01`), specifies a `1350x2868` phone screen comp with `Arial Regular` (`100` in 4K / `51` in 1350x2868) and 1-2 frame staggers, and demonstrates iOS 26 glass 'slide to answer' pills. Details Element 3D glass reflections (Physical Glass, Add blend, 10% opacity, Glossiness 100) and Blender Cycles area-light setups (1000-2000 power + Track To constraint).",
+  "tools": [
+    "Flow Plugin: exact curve (0.85, 0.01, 0.15, 0.99) MEASURED in frame 00:00-00:01",
+    "Phone Screen Comp: 1350 x 2868, Arial Regular (100 in 4K / 51 in 1350x2868), 1-2f stagger",
+    "Element 3D: 35mm camera, Physical Glass (Add blend, Opacity 10%), Basic 2K env, Glossiness 100, 3D Null stacking",
+    "Blender Cycles GPU: Black world, Area lights (1000-2000 power) + Track To constraint, Shader Base Color + Emission, Auto Refresh, Frames 200"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:02.000",
+      "type": "flow_curve_and_imessage",
+      "note": "MEASURED from frames: Flow curve (0.85,0.01,0.15,0.99) + #007AFF iMessage bubble on #FFFFFF"
+    },
+    {
+      "t": "00:08.500-00:10.500",
+      "type": "glass_ui_pill",
+      "note": "MEASURED from frames: iOS 26 liquid glass 'slide to answer' pill"
+    },
+    {
+      "t": "00:11.000-00:14.500",
+      "type": "3d_render_showcase",
+      "note": "MEASURED from frames: Blender Cycles 3D iPhone 17 Pro in silver, cosmic orange, deep blue"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v10_m1",
+      "role": "imessage_bubble_pop",
+      "t_start": "0.00s (MEASURED)",
+      "t_end": "0.35s (EST \u00b10.08s)",
+      "from": {
+        "scale": 0.6,
+        "y": 30,
+        "opacity": 0
+      },
+      "to": {
+        "scale": 1.0,
+        "y": 0,
+        "opacity": 1
+      },
+      "easing": "cubic-bezier(0.85, 0.01, 0.15, 0.99)",
+      "delay": "0s",
+      "stagger": "0.033s (1-2f @ 60fps)"
+    },
+    {
+      "id": "v10_m2",
+      "role": "ios26_glass_pill_slide",
+      "t_start": "9.00s (MEASURED 00:09)",
+      "t_end": "9.65s (EST \u00b10.15s)",
+      "from": {
+        "x": -120,
+        "opacity": 0.4
+      },
+      "to": {
+        "x": 0,
+        "opacity": 1.0
+      },
+      "easing": "cubic-bezier(0.85, 0.01, 0.15, 0.99)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v10_m3",
+      "role": "iphone_3d_orbit",
+      "t_start": "11.00s (MEASURED 00:11)",
+      "t_end": "14.00s (MEASURED 00:14)",
+      "from": {
+        "rotateY": -28,
+        "rotateX": 8,
+        "scale": 0.92
+      },
+      "to": {
+        "rotateY": 12,
+        "rotateX": 0,
+        "scale": 1.0
+      },
+      "easing": "power3.out (3D Null stack)",
+      "delay": "0s",
+      "stagger": "0s"
+    }
+  ],
+  "typography": {
+    "font": "Arial Regular / SF Pro Text (MEASURED from transcript: Arial Regular 51px in 1350x2868 / 100px in 4K)",
+    "weights": "Regular (iMessage bubbles), Semibold (iOS 26 pill)",
+    "size_pct_height": "MEASURED: 51 / 2868 = 1.78% of phone comp height",
+    "palette": [
+      "#FFFFFF (60% iMessage BG)",
+      "#007AFF (14% iMessage blue)",
+      "#E5E5EA (8% gray bubble)",
+      "#0D0D10 (10% 3D studio BG)",
+      "#FF6B2C (4% cosmic orange iPhone)",
+      "#1D3557 (4% deep blue iPhone)"
+    ],
+    "shadows_glass_glow": "iOS 26 glass pill: backdrop-filter blur(18px), Add-blended specular border (rgba(255,255,255,0.28)), Element 3D Physical Glass Add 10%"
+  },
+  "audio": {
+    "note": "Audio stream not downloaded to sandbox; SFX timings estimated from visual events.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n500,imessage_bubble_pop,pop,85,EST -8dB,UNMEASURED,1,EST 0\n9000,ios26_glass_pill,swell,350,EST -10dB,UNMEASURED,1,EST -25\n11000,iphone_3d_reveal,whoosh+sub,500,EST -9dB,UNMEASURED,2,EST -40"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound internet disabled in sandbox VM)."
+  ]
+}

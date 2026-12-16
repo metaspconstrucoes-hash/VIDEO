@@ -1,0 +1,83 @@
+{
+  "dir": "video_03",
+  "id": "5j4HmfgPCDI",
+  "title": "The Ultimate Apple Style Animation Guide",
+  "channel": "NaughtyyJuan",
+  "duration": "06:36 (396 s)",
+  "summary": "Distills the Apple-style motion design formula into 5 pillars: minimal white/black/light-gray palette, SF Pro Display typography, rounded shape-layer morphs controlled by nulls, generous centered breathing room, and subtle quick easing. Includes a 30-second Range Selector word-reveal recipe (Position 100, Opacity 0%, Ramp Up, Ease High -50, Ease Low 100) and a two-layer Glassmorphism recipe. Emphasizes that smooth visuals require equally smooth sound effects.",
+  "tools": [
+    "Font: SF Pro Display (Bold for titles, Regular/Medium for body)",
+    "Text Animator 30s Recipe: Position 100, Opacity 0%, Range Selector -> Words, Shape = Ramp Up, Ease High = -50, Ease Low = 100, Offset -100 to 100",
+    "Glassmorphism: Shape Layer (Adjustment Layer ON + Fast Box Blur) + Duplicate (No Fill, White Stroke, Overlay blend, ~30% Opacity)",
+    "Bevel and Emboss (Layer Styles), Subtle Drop Shadow"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:05.500",
+      "type": "ui_bento_montage",
+      "note": "MEASURED from frames: YouTube player -> kinetic text -> 4-card Apple UI bento grid"
+    },
+    {
+      "t": "00:05.500-00:14.500",
+      "type": "vhs_rewind_cut",
+      "note": "MEASURED: CRT scanline -> VHS rewind icon -> 2007 Steve Jobs iPhone keynote"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v03_m1",
+      "role": "word_reveal_30s",
+      "t_start": "0.00s",
+      "t_end": "0.60s (EST \u00b10.15s)",
+      "from": {
+        "y": 100,
+        "opacity": 0
+      },
+      "to": {
+        "y": 0,
+        "opacity": 1
+      },
+      "easing": "Ramp Up (Ease High -50, Ease Low 100)",
+      "delay": "0s",
+      "stagger": "word-based via Offset -100->100"
+    },
+    {
+      "id": "v03_m2",
+      "role": "bento_card_click",
+      "t_start": "3.50s (MEASURED)",
+      "t_end": "4.50s (MEASURED)",
+      "from": {
+        "scale": 1,
+        "fill": "#0F1E3A"
+      },
+      "to": {
+        "scale": 0.96,
+        "fill": "#1C1C1E"
+      },
+      "easing": "Smooth fast-out slow-in",
+      "delay": "0s",
+      "stagger": "0.08s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Display (MEASURED in transcript & frames)",
+    "weights": "Bold (titles), Medium/Regular (subheadings)",
+    "size_pct_height": "MEASURED EST \u00b11%: Hero text ~6% height, Bento KPI ~5% height",
+    "palette": [
+      "#F2F2F7 (55% BG)",
+      "#FFFFFF (25% cards)",
+      "#1C1C1E (10% dark card/text)",
+      "#007AFF (4% blue pill/link)",
+      "#8A2BE2 (3% donut accent)",
+      "#FF3B30 (3% red underline)"
+    ],
+    "shadows_glass_glow": "Glassmorphism via Adjustment Layer Fast Box Blur + 30% Overlay white stroke; subtle Drop Shadow"
+  },
+  "audio": {
+    "note": "Audio not sampled for Video 03; tutor states smooth SFX are used throughout.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n4000,enter_button_click,click,80,UNMEASURED,UNMEASURED,1,UNMEASURED"
+  },
+  "unmeasured": [
+    "Video 03 audio stream not sampled; ffmpeg contact sheets, LUFS, spectral centroid, PNG spectrograms unmeasured."
+  ]
+}

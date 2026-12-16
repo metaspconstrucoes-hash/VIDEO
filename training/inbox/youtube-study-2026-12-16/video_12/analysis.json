@@ -1,0 +1,95 @@
+{
+  "dir": "video_12",
+  "id": "eTThmGkSWXU",
+  "title": "3D Text Tutorial In After Effects",
+  "channel": "NaughtyyJuan",
+  "duration": "09:50 (590 s)",
+  "summary": "Builds metallic chrome 3D typography in After Effects using Element 3D and Pro Shaders 2. Details exact bevel and render settings: Bevel Copies 2, Bevel Back Side ON, lower Bevel Segments, UV Repeat 2x2, 28mm camera, 360 lighting preset, Multi-Object Rotation + X Displace, Ray-Traced Ambient Occlusion (Multisample 4-8), and Output Multisampling 32 with Enhanced Multisampling ON. Captures Flow curve `(0.00, 0.75, 0.00, 0.99)` at `00:12` and finishes with a duplicated Deep Glow + Curves S-curve pass.",
+  "tools": [
+    "Flow Plugin: exact curve (0.00, 0.75, 0.00, 0.99) MEASURED in frame 00:12",
+    "Element 3D + Pro Shaders 2 (chrome/metallic)",
+    "Geometry: Extrude, Bevel Copies 2, Bevel Back Side ON, lower Bevel Segments, UV Repeat 2x2",
+    "Camera & Lighting: 28mm camera, 360 lighting preset",
+    "Particle Look -> Multi-Object (Rotation + X Displace)",
+    "Shadows + Ray-Traced Ambient Occlusion (Multisample 4-8)",
+    "Output: Multisampling 32, Supersampling 0, Enhanced Multisampling ON",
+    "Post-pass: Duplicate layer + Deep Glow + Curves S-curve"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:03.000",
+      "type": "3d_title_reveal",
+      "note": "MEASURED from frames: '3D TEXT' chrome bevel reveal at 00:02"
+    },
+    {
+      "t": "00:03.000-00:06.000",
+      "type": "3d_montage",
+      "note": "MEASURED from frames: '50' / 'MAD ASF' / 'DEAD BY DAWN' chrome 3D text"
+    },
+    {
+      "t": "00:11.500-00:13.500",
+      "type": "flow_panel_view",
+      "note": "MEASURED from frames: Flow curve (0.00,0.75,0.00,0.99) at 00:12"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v12_m1",
+      "role": "chrome_3d_text_snap",
+      "t_start": "0.00s (MEASURED)",
+      "t_end": "0.55s (EST \u00b10.1s)",
+      "from": {
+        "scale": 1.6,
+        "rotateX": -35,
+        "letterSpacing": 40,
+        "opacity": 0
+      },
+      "to": {
+        "scale": 1.0,
+        "rotateX": 0,
+        "letterSpacing": 4,
+        "opacity": 1
+      },
+      "easing": "cubic-bezier(0.00, 0.75, 0.00, 0.99)",
+      "delay": "0s",
+      "stagger": "0.04s"
+    },
+    {
+      "id": "v12_m2",
+      "role": "multi_object_x_displace",
+      "t_start": "3.00s (MEASURED 00:03)",
+      "t_end": "5.00s (MEASURED 00:05)",
+      "from": {
+        "xDisplace": 180,
+        "rotateY": 45
+      },
+      "to": {
+        "xDisplace": 0,
+        "rotateY": 0
+      },
+      "easing": "cubic-bezier(0.00, 0.75, 0.00, 0.99)",
+      "delay": "0s",
+      "stagger": "0.03s"
+    }
+  ],
+  "typography": {
+    "font": "Heavy Condensed / Bold Sans (EST from chrome 3D renders '3D TEXT', 'DEAD BY DAWN')",
+    "weights": "Black / Heavy (mandatory for thick 3D bevels)",
+    "size_pct_height": "EST \u00b11.5%: Hero 3D text ~18-24% frame height",
+    "palette": [
+      "#050507 (72% studio black)",
+      "#D8DCE2 (14% chrome highlight)",
+      "#6C727F (8% mid-metal)",
+      "#1F2229 (4% bevel shadow)",
+      "#FFFFFF (2% specular rim)"
+    ],
+    "shadows_glass_glow": "Ray-traced AO (Multisample 4-8) + Deep Glow + Curves S-curve contrast boost"
+  },
+  "audio": {
+    "note": "Audio stream not downloaded to sandbox; SFX timings estimated from visual reveals.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n0,chrome_3d_text_snap,sub_drop+whoosh,550,EST -7dB,UNMEASURED,2,EST -45\n3000,multi_object_reveal,impact,400,EST -8dB,UNMEASURED,2,EST -30"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound internet disabled in sandbox VM)."
+  ]
+}

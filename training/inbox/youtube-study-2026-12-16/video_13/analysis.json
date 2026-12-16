@@ -1,0 +1,129 @@
+{
+  "dir": "video_13",
+  "id": "mio5uSxh61o",
+  "title": "how to get disgustingly good at the apple style (in 5 minutes)",
+  "channel": "dnyxstudios",
+  "duration": "05:18 (318 s)",
+  "summary": "Condenses high-level Apple-style polish into fast 60fps micro-rules: spacing Card Intro Position/Scale/Opacity by ~5f with bounce, inner elements by ~4f with stagger, and Lock rotation by ~6f. Teaches Fast Box Blur (15) Track Matte wipes, Match Cuts at peak rotation speed, full-screen Dynamic Island bar morphs (Size + Roundness over 8-10f), and Text Exploder + 2-null scroll rigs. Finishes with an Apple Music Red Tint (6-8f) + Deep Glow pulse (Radius 0->1000->0, Exposure 0->0.2->0).",
+  "tools": [
+    "Card Intro: Position / Scale / Opacity spaced ~5f + bounce",
+    "Inner Elements: ~4f + stagger; Lock rotation: ~6f",
+    "Fast Box Blur (15) Track Matte wipe",
+    "Match Cut at peak rotation velocity",
+    "Dynamic Island / Black Bar: Size + Roundness over 8-10f",
+    "Text Exploder + 2-null scroll rig",
+    "Tint (Apple Music Red) 6-8f + Deep Glow (Radius 0->1000->0, Exposure 0->0.2->0)"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:02.500",
+      "type": "imessage_intro",
+      "note": "MEASURED from frames: Blue iMessage #007AFF on #E5E5EA"
+    },
+    {
+      "t": "00:02.500-00:04.000",
+      "type": "social_card_morph",
+      "note": "MEASURED from frames: X/Twitter @creatoroly post card at 00:03"
+    },
+    {
+      "t": "00:05.500-00:07.500",
+      "type": "dynamic_island_morph",
+      "note": "MEASURED from frames: Dynamic Island black pill morph at 00:06-00:07"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v13_m1",
+      "role": "card_intro_pso",
+      "t_start": "0.00s (MEASURED)",
+      "t_end": "0.25s (EST 15f @ 60fps)",
+      "from": {
+        "y": 40,
+        "scale": 0.9,
+        "opacity": 0
+      },
+      "to": {
+        "y": 0,
+        "scale": 1.0,
+        "opacity": 1
+      },
+      "easing": "power4.out + 5f spacing + bounce",
+      "delay": "0s",
+      "stagger": "0.067s (4f inner elements)"
+    },
+    {
+      "id": "v13_m2",
+      "role": "lock_icon_rotation",
+      "t_start": "0.20s (EST)",
+      "t_end": "0.30s (MEASURED 6f @ 60fps)",
+      "from": {
+        "rotation": -25
+      },
+      "to": {
+        "rotation": 0
+      },
+      "easing": "back.out(1.7)",
+      "delay": "0.05s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v13_m3",
+      "role": "dynamic_island_pill_morph",
+      "t_start": "6.00s (MEASURED 00:06)",
+      "t_end": "6.17s (MEASURED 8-10f @ 60fps)",
+      "from": {
+        "width": 126,
+        "height": 36,
+        "borderRadius": 18,
+        "background": "#000000"
+      },
+      "to": {
+        "width": 1920,
+        "height": 1080,
+        "borderRadius": 0,
+        "background": "#000000"
+      },
+      "easing": "expo.inOut",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v13_m4",
+      "role": "apple_music_red_glow",
+      "t_start": "6.20s (EST)",
+      "t_end": "6.33s (MEASURED 6-8f @ 60fps)",
+      "from": {
+        "glowRadius": 0,
+        "exposure": 0
+      },
+      "to": {
+        "glowRadius": 1000,
+        "exposure": 0.2
+      },
+      "easing": "sine.inOut (yoyo back to 0)",
+      "delay": "0s",
+      "stagger": "0s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Display / Inter (EST from iMessage & X/Twitter @creatoroly card frames)",
+    "weights": "Bold (headings/handles), Regular (post body & iMessage)",
+    "size_pct_height": "EST \u00b11%: Card body ~3% height, Dynamic Island label ~2.5% height",
+    "palette": [
+      "#E5E5EA (62% light gray BG)",
+      "#000000 (16% Dynamic Island pill)",
+      "#FFFFFF (10% X card)",
+      "#007AFF (6% iMessage blue)",
+      "#FA243C (4% Apple Music Red)",
+      "#1C1C1E (2% dark text)"
+    ],
+    "shadows_glass_glow": "Fast Box Blur 15 Track Matte wipe; Deep Glow Radius 0->1000->0, Exposure 0->0.2->0"
+  },
+  "audio": {
+    "note": "Audio stream not downloaded to sandbox; SFX timings estimated from 60fps frame-count rules.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n0,imessage_intro,pop,80,EST -8dB,UNMEASURED,1,EST 0\n3000,social_card_morph,whoosh,250,EST -10dB,UNMEASURED,1,EST -25\n6000,dynamic_island_morph,swell+impact,350,EST -8dB,UNMEASURED,2,EST -30"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound internet disabled in sandbox VM)."
+  ]
+}

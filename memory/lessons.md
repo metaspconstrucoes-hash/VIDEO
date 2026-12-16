@@ -83,3 +83,4 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 ## 2026-12-16
 - Rules without exceptions belong in hooks, not CLAUDE.md emphasis (tools/hooks/commit_guard.sh, tested). Keep CLAUDE.md short; procedures to skills.
 - Third-party skills: check each LICENSE before vendoring; brand-guidelines (Anthropic branding) and docx/pdf/pptx/xlsx NOT vendored.
+- 2026-12-16: Tutorial study — Manus delivered transcripts (valuable) + analysis without raw media (audio numbers are estimates). Always check provenance labels: a "MEASURED" in a third-party synthesis can mean "stated"/"seen in a screenshot". Verify against the transcript before promoting (V4 check found 3 unsupported dB/pitch claims).

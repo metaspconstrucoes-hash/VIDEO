@@ -1,0 +1,129 @@
+{
+  "dir": "video_08",
+  "id": "jjP9H4tbrMs",
+  "title": "Effect Ideas That Make Your Edits Look EXPENSIVE",
+  "channel": "NaughtyyJuan",
+  "duration": "15:25 (925 s)",
+  "summary": "Showcases high-perceived-value motion effects in After Effects: light rays (Sapphire S_Rays / CC Light Burst 2.5), 4-Color Gradient + Deep Glow typography, Circle Pop bursts, animated Grid overlays, Bouncer text, and 3D folder/number counters. Demonstrates an exact Flow easing curve `(1.00, 0.01, 1.00, 0.25)` in the PrimeTools UI and warns against Deep Glow banding on pure black backgrounds. Combines crisp UI micro-animations (iOS Notes checklists, 1,000,000 viewer counters) with atmospheric textures.",
+  "tools": [
+    "Flow Plugin: exact curve (1.00, 0.01, 1.00, 0.25) MEASURED in frame 00:10",
+    "Sapphire S_Rays / built-in CC Light Burst 2.5",
+    "4-Color Gradient + Fill + Deep Glow (warns of banding on pure #000000)",
+    "Circle Pop: Ellipse stroke, 4 keyframes Scale + Opacity, Motion Blur ON, Ctrl+Alt+T Time Remap reversed",
+    "Grid effect + Shift++ blend mode + Gaussian Blur (3) + low opacity",
+    "Bouncer (free plugin) for micro-overshoot",
+    "Wan Number Count Animation preset (max 1M, press UU for prefix '$' / suffix 'M')"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:02.500",
+      "type": "glow_title_intro",
+      "note": "MEASURED from frames: 'YEOOO' 4-Color Gradient + S_Rays light burst"
+    },
+    {
+      "t": "00:02.500-00:09.000",
+      "type": "ui_montage",
+      "note": "MEASURED from frames: 1,000,000 viewers blue folder counter at 00:07"
+    },
+    {
+      "t": "00:09.000-00:14.000",
+      "type": "ui_demo",
+      "note": "MEASURED from frames: PrimeTools Flow curve (1.00,0.01,1.00,0.25) at 00:10; iOS Notes checklist 00:11-00:13"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v08_m1",
+      "role": "yeooo_ray_burst",
+      "t_start": "0.00s (MEASURED)",
+      "t_end": "0.60s (EST \u00b10.15s)",
+      "from": {
+        "scale": 0.85,
+        "opacity": 0,
+        "rayLength": 0
+      },
+      "to": {
+        "scale": 1.0,
+        "opacity": 1,
+        "rayLength": 100
+      },
+      "easing": "cubic-bezier(1.00, 0.01, 1.00, 0.25)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v08_m2",
+      "role": "circle_pop_burst",
+      "t_start": "0.00s (EST)",
+      "t_end": "0.35s (EST \u00b10.1s)",
+      "from": {
+        "scale": 0,
+        "strokeWidth": 18,
+        "opacity": 1
+      },
+      "to": {
+        "scale": 1.4,
+        "strokeWidth": 0,
+        "opacity": 0
+      },
+      "easing": "power3.out (4 keyframes + Time Remap reverse)",
+      "delay": "0s",
+      "stagger": "0.05s"
+    },
+    {
+      "id": "v08_m3",
+      "role": "number_counter_1m",
+      "t_start": "7.00s (MEASURED 00:07)",
+      "t_end": "8.20s (EST \u00b10.2s)",
+      "from": {
+        "value": 0,
+        "y": 20
+      },
+      "to": {
+        "value": 1000000,
+        "y": 0
+      },
+      "easing": "power4.out (Wan Number Count preset)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v08_m4",
+      "role": "notes_checklist_reveal",
+      "t_start": "11.00s (MEASURED 00:11)",
+      "t_end": "13.00s (MEASURED 00:13)",
+      "from": {
+        "opacity": 0,
+        "y": 16
+      },
+      "to": {
+        "opacity": 1,
+        "y": 0
+      },
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "delay": "0.1s",
+      "stagger": "0.08s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Display / Impact-style heavy display for 'YEOOO' (EST from frames 00:00-00:13)",
+    "weights": "Black/Heavy (display titles), Semibold (counters), Regular (iOS Notes items)",
+    "size_pct_height": "EST \u00b11%: Display title ~14% height, UI list ~3.5% height",
+    "palette": [
+      "#0B0B0D (65% dark BG)",
+      "#007AFF (12% blue folder/accents)",
+      "#FFFFFF (10% UI cards/text)",
+      "#FFD60A (5% Notes yellow)",
+      "#34C759 (4% gradient accent)",
+      "#1C1C1E (4% dark card)"
+    ],
+    "shadows_glass_glow": "Deep Glow on gradient text (avoid pure #000000 BG to prevent 8-bit banding; use #0B0B0D or subtle grain); Gaussian Blur 3px on Grid overlay"
+  },
+  "audio": {
+    "note": "Audio stream not downloaded to sandbox; SFX timings estimated from visual cuts/transcript.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n0,yeooo_ray_burst,impact+riser,450,EST -8dB,UNMEASURED,2,EST -40\n7000,number_counter_1m,tick_roll,900,EST -12dB,UNMEASURED,1,EST 0\n11000,notes_checklist_check,click,55,EST -9dB,UNMEASURED,1,EST 0"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound internet disabled in sandbox VM)."
+  ]
+}

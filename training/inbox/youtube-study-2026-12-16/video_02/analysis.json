@@ -1,0 +1,130 @@
+{
+  "dir": "video_02",
+  "id": "cpQzSKuEAkM",
+  "title": "Learn Apple Style Motion Graphics in 20 minutes | After Effects",
+  "channel": "Bart_VFX",
+  "duration": "20:40 (1240 s)",
+  "summary": "Demonstrates 60fps Apple-style shape morphing using just expressions and timing: a white pill with a blue arrow button morphs into an expanded iPhone 17 Pro checkout card ($1099 Pay) and then into a blue 'Track Order' pill. Teaches copying a bounce expression onto Rectangle Path Size, Position, Scale, and Rotation, plus `.valueAtTime(time - 0.1)` for automatic stagger. Solves curved-path drift using a dedicated `circle controller` null and finishes with an `all one` master null adding subtle global rotation.",
+  "tools": [
+    "Composition: 1920x1080, 60 fps, 10s",
+    "Shape Layer Rectangle Path Size (uncheck Constrain Proportions) + Roundness",
+    "Bounce Expression (pasted on Size, Position, Scale, Rotation)",
+    "Offset Expression: .valueAtTime(time - 0.1)",
+    "Text Animator (Position Y=-100 / X=50..100, Opacity 0%, Expression Selector, Words/Characters)",
+    "Arrow Pen Tool: Stroke Width 6, Round Cap, Round Join",
+    "Nulls: circle controller (Shift-parent snap), all one (global rotation)",
+    "Motion Blur ON; Center X=960"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:15.000",
+      "type": "morph_montage",
+      "note": "MEASURED from frames: kinetic text -> Apple logo pill -> timer pill -> Notes zoom -> Search bar -> iMessage bubbles -> YouTube pill"
+    },
+    {
+      "t": "00:15.000-20:00.000",
+      "type": "screen_recording",
+      "note": "MEASURED: AE tutorial walkthrough"
+    },
+    {
+      "t": "20:00.000-20:15.000",
+      "type": "final_render_preview",
+      "note": "MEASURED from frames: iPhone 17 Pro $1099 Pay card morphing to blue Track Order pill"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v02_m1",
+      "role": "pill_intro",
+      "t_start": "0.00s",
+      "t_end": "0.35s (EST \u00b10.1s)",
+      "from": {
+        "width": 0,
+        "height": 0
+      },
+      "to": {
+        "width": 120,
+        "height": 120
+      },
+      "easing": "Bounce Expression (overshoot ~10%)",
+      "delay": "0s",
+      "stagger": "0.1s (.valueAtTime(time-0.1) on arrow)"
+    },
+    {
+      "id": "v02_m2",
+      "role": "pill_expand_horizontal",
+      "t_start": "0.50s (EST \u00b10.1s)",
+      "t_end": "0.90s (EST \u00b10.1s)",
+      "from": {
+        "width": 120,
+        "x": 960
+      },
+      "to": {
+        "width": 460,
+        "x": 1130
+      },
+      "easing": "Bounce Expression on Size & Position",
+      "delay": "0.017s (1 frame)",
+      "stagger": "0.05s"
+    },
+    {
+      "id": "v02_m3",
+      "role": "card_expand_checkout",
+      "t_start": "1.20s (EST \u00b10.2s)",
+      "t_end": "1.65s (EST \u00b10.2s)",
+      "from": {
+        "width": 460,
+        "height": 120,
+        "fill": "#007AFF"
+      },
+      "to": {
+        "width": 520,
+        "height": 420,
+        "fill": "#1C1C1E"
+      },
+      "easing": "Curved Bezier Position + Bounce Expression",
+      "delay": "0s",
+      "stagger": "0.05s"
+    },
+    {
+      "id": "v02_m4",
+      "role": "track_order_morph",
+      "t_start": "2.40s (EST \u00b10.2s)",
+      "t_end": "2.85s (EST \u00b10.2s)",
+      "from": {
+        "width": 420,
+        "height": 70,
+        "fill": "#1C1C1E"
+      },
+      "to": {
+        "width": 360,
+        "height": 90,
+        "fill": "#007AFF"
+      },
+      "easing": "Button press scale 100->88->100 + Bounce Expression",
+      "delay": "0s",
+      "stagger": "0s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Display / Inter (EST from clean geometric sans in frames 00:00-00:14 & 20:00)",
+    "weights": "Semibold/Bold (headings: 'iPhone 17 Pro', 'Pay', 'Track Order'), Regular ('$1099')",
+    "size_pct_height": "MEASURED EST \u00b11%: Heading ~4.5% height, Price ~3.5% height",
+    "palette": [
+      "#EAEAEA (70% BG)",
+      "#FFFFFF (15% card)",
+      "#007AFF (6% Apple Blue)",
+      "#1C1C1E (5% dark button/text)",
+      "#FF6B2C (2% orange iPhone)",
+      "#34C759 (2% iMessage green)"
+    ],
+    "shadows_glass_glow": "Subtle soft drop shadow on white frame against #EAEAEA BG; clean flat fills"
+  },
+  "audio": {
+    "note": "MEASURED from load_video audio [00:00-00:16]: Crisp electronic/trap-lite beat (~120 BPM EST \u00b15), clear voiceover with music ducking, soft UI swooshes and crisp pop/clicks synced to morphs.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n1500,apple_pill_morph,whoosh,300,EST -10dB,UNMEASURED,1,EST -30\n7200,search_bar_appear,click,70,EST -8dB,UNMEASURED,1,EST 0\n11500,imessage_bubbles,pop,120,EST -9dB,UNMEASURED,1,EST -15"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, PNG spectrograms (no direct video download in sandbox)."
+  ]
+}

@@ -36,3 +36,4 @@ owner feedback is a tip about taste, not a literal instruction: produce the best
 ## Phase 1 log — 2026-12-16
 - Done: hooks (`tools/hooks/`, `.claude/settings.json`, tested), 7 Anthropic skills vendored, `knowledge/14-claude-code-agent-craft.md`, Perplexity #1/#2 ingested.
 - Waiting on owner: Manus results for the 14 YouTube videos (`prompts/research/manus-video-study.md`) → `training/inbox/`. Then distil into knowledge/05 + 06 and upgrade `mix_film.py`.
+- 2026-12-16: Manus study ingested (training/inbox/youtube-study-2026-12-16, knowledge/15). Deferred until owner has computer: yt-dlp download → Drive → measure real audio/frames. Now: build templates/motion + sound upgrades from V-labelled rules.

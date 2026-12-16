@@ -1,0 +1,87 @@
+{
+  "dir": "video_05",
+  "id": "QmXThvJSwCY",
+  "title": "Master Camera Movements in After Effects 2026",
+  "channel": "NaughtyyJuan",
+  "duration": "11:45 (705 s)",
+  "summary": "Breaks down the two biggest camera movement mistakes\u2014stacking too many keyframes on one layer and using linear/bad graphs\u2014and teaches the 'Null Stacking' method. By placing 2 keyframes per null and starting each parented null's move before the previous null stops, camera motion stays continuous with zero dead spots. Also demonstrates Separate Dimensions for Value Graph control, why pre-composing degrades zoomed text, and why Motion Blur must be enabled on child layers rather than nulls.",
+  "tools": [
+    "Null Stacking (Ctrl+Alt+Shift+Y): Null 1 -> Null 2 -> Null 3, overlap before end",
+    "Flow / PrimeTools Curve: (0.85, 0.01, 0.15, 0.99) & (1.00, 0.01, 1.00, 0.25) MEASURED in UI",
+    "Separate Dimensions on Position (for Value Graph)",
+    "Proportional Grid + Motion Blur on child layers (not nulls)"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:14.000",
+      "type": "montage_intro",
+      "note": "MEASURED: desk monitor showcase -> YouTube card -> 592K counter -> lined paper"
+    },
+    {
+      "t": "01:45.000-02:12.000",
+      "type": "demo_edit",
+      "note": "MEASURED: 3-card UI camera pan/rotate demo"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v05_m1",
+      "role": "camera_null_1",
+      "t_start": "0.00s",
+      "t_end": "0.70s (EST \u00b10.15s)",
+      "from": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0
+      },
+      "to": {
+        "x": -400,
+        "y": 250,
+        "rotation": -6
+      },
+      "easing": "cubic-bezier(0.85, 0.01, 0.15, 0.99)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v05_m2",
+      "role": "camera_null_2_overlap",
+      "t_start": "0.45s (EST \u00b10.1s)",
+      "t_end": "1.15s (EST \u00b10.15s)",
+      "from": {
+        "x": 0,
+        "y": 0,
+        "rotation": 0
+      },
+      "to": {
+        "x": 500,
+        "y": -180,
+        "rotation": 5
+      },
+      "easing": "cubic-bezier(0.85, 0.01, 0.15, 0.99)",
+      "delay": "overlap -0.25s",
+      "stagger": "0s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Display / Helvetica Neue Bold (MEASURED in frames 00:08, 01:45-02:12)",
+    "weights": "Bold, Medium",
+    "size_pct_height": "MEASURED EST \u00b11%: Captions ~6% height, Counter ~14% height",
+    "palette": [
+      "#1E4D40 (dark teal)",
+      "#0A0A0A (black)",
+      "#FFFFFF (white)",
+      "#EAEAEA (light gray)",
+      "#FF2E63 (pink badge)",
+      "#007AFF (blue accent)"
+    ],
+    "shadows_glass_glow": "Subtle drop shadow on UI cards, deep glow on white captions over video"
+  },
+  "audio": {
+    "note": "Audio not sampled for Video 05; visual pace is fast-cut ~120 BPM.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n8000,counter_592k,click,60,UNMEASURED,UNMEASURED,1,UNMEASURED"
+  },
+  "unmeasured": [
+    "Video 05 audio stream not sampled; ffmpeg contact sheets, LUFS, spectral centroid, PNG spectrograms unmeasured."
+  ]
+}

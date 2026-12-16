@@ -1,0 +1,126 @@
+{
+  "dir": "video_14",
+  "id": "SB8JBPvtWvA",
+  "title": "Apple-Style UI Motion Graphics in After Effects | Recreate Creatoroly Project (FREE Project Files)",
+  "channel": "Mhd Labs",
+  "duration": "22:20 (1340 s)",
+  "summary": "Recreates the Creatoroly Apple-style UI sequence in a 1080x1080 59.94/60fps comp using SF Pro Display Bold, Motion 4 (50/50, 60/60, 65/65, 80/80 influence), and Flow. Covers an odometer 'Creatoroly 48k' counter, cursor click on '+ New', stacked UI cards, and a flight-boarding sequence ('Don't miss next flight' -> plane Auto-Orient Along Path -> clocks -> 'England -> Germany' -> 'Boarding 9:10PM' dark card). Specifies exact finishing polish: Fast Box Blur (3->0), Gaussian Blur (12), Deep Glow (Radius 300, Exposure 0.3-1.0), Roundness 60, and 5f/10f linear-keyframe bounce.",
+  "tools": [
+    "Composition: 1080x1080, 59.94 / 60 fps",
+    "Font: SF Pro Display Bold",
+    "Motion 4 influences: 50/50, 60/60, 65/65, 80/80 + 5f/10f Bounce (requires linear keyframes)",
+    "Flow Plugin, FX Console, Text Exploder (5f text stagger)",
+    "Effects: 4-Color Gradient, CC Toner, Fast Box Blur (3->0), CC Light Sweep, Gaussian Blur (12), Deep Glow (Radius 300, Exposure 0.3-1.0)",
+    "Path & Shape: Auto-Orient Along Path (plane), Roundness 60, Screen dots + Ctrl+Alt+T Time Remap"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:04.500",
+      "type": "odometer_counter",
+      "note": "MEASURED from frames: 'Creatoroly 48k' odometer counter rolling up"
+    },
+    {
+      "t": "00:04.500-00:09.500",
+      "type": "cursor_and_cards",
+      "note": "MEASURED from frames: Cursor click on '+ New' (00:05-00:06) -> stacked UI cards (00:08-00:09)"
+    },
+    {
+      "t": "00:13.000-00:17.500",
+      "type": "flight_boarding_sequence",
+      "note": "MEASURED from frames: 'Don't miss next flight' -> plane -> clocks -> 'England -> Germany' -> 'Boarding 9:10PM' dark card"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v14_m1",
+      "role": "creatoroly_48k_odometer",
+      "t_start": "1.00s (MEASURED 00:01)",
+      "t_end": "4.00s (MEASURED 00:04)",
+      "from": {
+        "y": 120,
+        "blur": 3
+      },
+      "to": {
+        "y": 0,
+        "blur": 0
+      },
+      "easing": "Motion 4 (80/80 influence) + Fast Box Blur 3->0",
+      "delay": "0s",
+      "stagger": "0.083s (5f @ 60fps)"
+    },
+    {
+      "id": "v14_m2",
+      "role": "plus_new_cursor_click",
+      "t_start": "5.00s (MEASURED 00:05)",
+      "t_end": "6.00s (MEASURED 00:06)",
+      "from": {
+        "scale": 1.0
+      },
+      "to": {
+        "scale": 0.85
+      },
+      "easing": "5f/10f Bounce (yoyo to 1.0)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v14_m3",
+      "role": "plane_auto_orient_path",
+      "t_start": "13.00s (MEASURED 00:13)",
+      "t_end": "15.00s (EST \u00b10.2s)",
+      "from": {
+        "progress": 0,
+        "scale": 0.8
+      },
+      "to": {
+        "progress": 1,
+        "scale": 1.0
+      },
+      "easing": "Motion 4 (65/65 influence) + Auto-Orient Along Path",
+      "delay": "0s",
+      "stagger": "0.083s (5f)"
+    },
+    {
+      "id": "v14_m4",
+      "role": "boarding_910pm_card",
+      "t_start": "15.50s (EST \u00b10.2s)",
+      "t_end": "17.00s (MEASURED 00:17)",
+      "from": {
+        "width": 240,
+        "height": 120,
+        "borderRadius": 60,
+        "opacity": 0
+      },
+      "to": {
+        "width": 680,
+        "height": 340,
+        "borderRadius": 60,
+        "opacity": 1
+      },
+      "easing": "Motion 4 (60/60 influence) + Deep Glow (Radius 300)",
+      "delay": "0s",
+      "stagger": "0.083s (5f)"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Display Bold (MEASURED in transcript & AE frames)",
+    "weights": "Bold ('Creatoroly', '48k', 'Boarding 9:10PM'), Medium (subtitles/routes)",
+    "size_pct_height": "EST \u00b11% (1080x1080): '48k' ~11% height, card headers ~5% height",
+    "palette": [
+      "#F5F5F7 (60% light BG)",
+      "#111113 (18% dark boarding card)",
+      "#FFFFFF (10% white cards/text)",
+      "#007AFF (6% Apple Blue)",
+      "#FF9500 (3% clock/flight accent)",
+      "#8E8E93 (3% muted route text)"
+    ],
+    "shadows_glass_glow": "Roundness 60px; Deep Glow (Radius 300, Exposure 0.3-1.0); CC Light Sweep; Gaussian Blur 12px; Fast Box Blur 3->0 during motion"
+  },
+  "audio": {
+    "note": "MEASURED from load_video audio [00:00-00:20]: Lo-fi/ambient beat (~90-95 BPM EST \u00b15), mechanical slot clicks on 48k counter, crisp mouse click on '+ New', soft card whooshes, plane whoosh + clock ticks.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n1200,48k_odometer_roll,click_roll,1100,EST -10dB,UNMEASURED,1,EST 0\n5200,plus_new_click,click,60,EST -7dB,UNMEASURED,1,EST 0\n8200,stacked_cards,whoosh,300,EST -10dB,UNMEASURED,1,EST -25\n13500,plane_flight_path,whoosh,480,EST -9dB,UNMEASURED,2,EST -40\n14800,clocks_tick,tick,120,EST -11dB,UNMEASURED,1,EST 0"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound internet disabled in sandbox VM)."
+  ]
+}

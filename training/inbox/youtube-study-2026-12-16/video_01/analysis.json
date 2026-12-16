@@ -1,0 +1,143 @@
+{
+  "dir": "video_01",
+  "id": "5qnyhO-oTew",
+  "title": "After Effects Tutorial: Learn Smooth Apple Style Animation - Trendy UI Animation",
+  "channel": "FLIMLION VisualFX",
+  "duration": "33:29 (2009 s)",
+  "summary": "Walks step-by-step through building a 1920x1080 60fps Apple-style notification card that morphs into a PayPal '$1K Received' card with flying dollar bills and a cursor tap. Uses Motion Tool's Elastic preset, Track Mattes (duplicated card masks), Bevel & Emboss, Deep Glow, and a Master Null for 90-degree rotation and exit scaling. Targets clean white/light-gray minimalism with Apple Blue (#007AFF) accents and SF Pro typography.",
+  "tools": [
+    "Composition: 1920x1080, 60 fps, 6s",
+    "Motion Tool (Elastic button, amplitude 10)",
+    "Drop Shadow (Softness 100, Opacity 10%)",
+    "Deep Glow (Exposure 2.00 / 200)",
+    "Native Glow (radius up, threshold down)",
+    "Bevel and Emboss (Size 3, Soften 3, Highlight Opacity 100%)",
+    "Fill effect, Linear Color Key (black key on flying dollar footage)",
+    "Shortcuts: S, P, T/D, R, U, F9, Ctrl+Shift+D"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:09.500",
+      "type": "kinetic_text_intro",
+      "note": "MEASURED from frames: dark bg (#111111) kinetic text 'Hey guys, this is Wasi'"
+    },
+    {
+      "t": "00:09.500-33:05.000",
+      "type": "screen_recording",
+      "note": "MEASURED: AE workspace walkthrough"
+    },
+    {
+      "t": "33:05.000-33:16.500",
+      "type": "final_render_preview",
+      "note": "MEASURED from frames: white BG (#FFFFFF), notification -> PayPal $1K card morph"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v01_m1",
+      "role": "main_shape_intro",
+      "t_start": "0.00s (EST \u00b10.1s)",
+      "t_end": "0.40s (EST \u00b10.1s)",
+      "from": {
+        "scale": 0
+      },
+      "to": {
+        "scale": 1
+      },
+      "easing": "F9 + Motion Tool Elastic",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v01_m2",
+      "role": "notif_text_items",
+      "t_start": "0.35s (EST \u00b10.1s)",
+      "t_end": "0.75s (EST \u00b10.1s)",
+      "from": {
+        "y": 40,
+        "opacity": 0
+      },
+      "to": {
+        "y": 0,
+        "opacity": 1
+      },
+      "easing": "F9 + Elastic",
+      "delay": "0.15s",
+      "stagger": "0.05s"
+    },
+    {
+      "id": "v01_m3",
+      "role": "cursor_tap",
+      "t_start": "1.20s (EST \u00b10.2s)",
+      "t_end": "1.60s (EST \u00b10.2s)",
+      "from": {
+        "scale": 1
+      },
+      "to": {
+        "scale": 0.8
+      },
+      "easing": "F9 Easy Ease (yoyo to 1.0)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v01_m4",
+      "role": "card_morph_paypal",
+      "t_start": "1.60s (EST \u00b10.2s)",
+      "t_end": "2.20s (EST \u00b10.2s)",
+      "from": {
+        "width": 420,
+        "height": 110,
+        "radius": 28,
+        "rotation": 0
+      },
+      "to": {
+        "width": 440,
+        "height": 440,
+        "radius": 150,
+        "rotation": 90
+      },
+      "easing": "F9 + Elastic (master_null scale 100->90->100)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v01_m5",
+      "role": "card_exit",
+      "t_start": "4.50s (MEASURED 4s30f)",
+      "t_end": "5.00s (EST \u00b10.15s)",
+      "from": {
+        "scale": 1,
+        "rotation": 90
+      },
+      "to": {
+        "scale": 0,
+        "rotation": 90
+      },
+      "easing": "scale 100->120->0, rot 90->80->90 (F9)",
+      "delay": "0s",
+      "stagger": "0s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro / SF Pro Display (MEASURED in AE Character panel at 33:05)",
+    "weights": "Medium (name), Regular (message), Bold ($1K amount)",
+    "size_pct_height": "EST \u00b11%: Title ~4-8% height, $1K ~14% height",
+    "palette": [
+      "#FFFFFF (75% BG)",
+      "#F2F2F7 (12% card)",
+      "#007AFF (5% Apple Blue)",
+      "#1C1C1E (4% dark text)",
+      "#8E8E93 (2% secondary)",
+      "#0055D4 (2% PayPal accent)"
+    ],
+    "shadows_glass_glow": "Drop Shadow softness 100, opacity 10%; Bevel & Emboss size/soften 3; Deep Glow exposure 2.0 on $1K"
+  },
+  "audio": {
+    "note": "Audio stream not downloaded to sandbox; intro speech verified via load_video audio [00:00-00:05].",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n0,intro_text_appear,whoosh,350,EST -12dB,UNMEASURED,1,EST -50\n1200,cursor_tap,click,80,EST -8dB,UNMEASURED,1,EST 0\n1600,card_morph,swell,450,EST -10dB,UNMEASURED,2,EST -40"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets (2s / 0.25s), integrated LUFS, LRA, true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound network disabled in sandbox VM; youtube videos cannot be downloaded to disk)."
+  ]
+}

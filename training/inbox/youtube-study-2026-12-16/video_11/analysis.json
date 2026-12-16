@@ -1,0 +1,106 @@
+{
+  "dir": "video_11",
+  "id": "3sxjU3tZl4M",
+  "title": "Smooth 3D Camera Movements | After Effects Tutorial",
+  "channel": "NaughtyyJuan",
+  "duration": "09:55 (595 s)",
+  "summary": "Teaches cinematic 3D camera choreography in After Effects using a 28mm wide-angle lens (vs 50mm standard) and Custom View 1 with Proportional Grid for spatial layout. Recommends Separate Dimensions on Position so Value Graph curves stay clean, and Null Stacking (Null 1 -> Null 2 -> Null 3) with mid-move overlap so the camera never comes to a dead stop. Demonstrates YouTube comment 3D pans, yellow highlighter sweeps, and radial speed-line transitions.",
+  "tools": [
+    "Camera: 28mm wide-angle preset (50mm = standard; smaller focal length = wider perspective)",
+    "Workspace: Custom View 1 + Proportional Grid",
+    "Separate Dimensions on Position (clean X/Y/Z Value Graph)",
+    "Null Stacking: Null 1 -> Null 2 -> Null 3 with overlapping keyframes (no complete stop)",
+    "Motion Blur ON"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:05.500",
+      "type": "3d_pan_highlight",
+      "note": "MEASURED from frames: YouTube comments 3D camera pan + yellow highlighter sweep"
+    },
+    {
+      "t": "00:05.500-00:07.500",
+      "type": "glow_text_cut",
+      "note": "MEASURED from frames: Glowing yellow typography transition"
+    },
+    {
+      "t": "00:08.000-00:11.500",
+      "type": "speed_line_title",
+      "note": "MEASURED from frames: 'SMOOTH CAMERA 3D MOVEMENTS' with radial speed lines"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v11_m1",
+      "role": "comment_3d_pan",
+      "t_start": "0.00s (MEASURED)",
+      "t_end": "2.40s (EST \u00b10.2s)",
+      "from": {
+        "z": -400,
+        "rotateY": 18,
+        "x": -180
+      },
+      "to": {
+        "z": 120,
+        "rotateY": -8,
+        "x": 60
+      },
+      "easing": "Null 1 + Null 2 overlapping easeInOut (no dead stop)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v11_m2",
+      "role": "yellow_highlighter_sweep",
+      "t_start": "2.40s (EST \u00b10.2s)",
+      "t_end": "3.10s (EST \u00b10.15s)",
+      "from": {
+        "scaleX": 0
+      },
+      "to": {
+        "scaleX": 1
+      },
+      "easing": "cubic-bezier(0.65, 0, 0.35, 1)",
+      "delay": "0.1s",
+      "stagger": "0.08s"
+    },
+    {
+      "id": "v11_m3",
+      "role": "radial_speed_title",
+      "t_start": "8.00s (MEASURED 00:08)",
+      "t_end": "11.00s (MEASURED 00:11)",
+      "from": {
+        "scale": 2.2,
+        "opacity": 0
+      },
+      "to": {
+        "scale": 1.0,
+        "opacity": 1
+      },
+      "easing": "power4.out (with overlapping Null 3 drift)",
+      "delay": "0s",
+      "stagger": "0s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro / Montserrat Bold (EST from frames 00:06-00:11)",
+    "weights": "Black/ExtraBold ('SMOOTH CAMERA 3D MOVEMENTS'), Regular (YouTube comments)",
+    "size_pct_height": "EST \u00b11%: Hero title ~11% height, comment text ~2.5% height",
+    "palette": [
+      "#0E0E10 (68% dark BG)",
+      "#FFD60A (14% highlighter/glow yellow)",
+      "#FFFFFF (10% text/UI)",
+      "#1F1F23 (4% comment card)",
+      "#FF3B30 (2% YT accent)",
+      "#8E8E93 (2% muted text)"
+    ],
+    "shadows_glass_glow": "Soft yellow Deep Glow on title (00:06); 28mm perspective foreshortening + Motion Blur"
+  },
+  "audio": {
+    "note": "Audio stream not downloaded to sandbox; SFX timings estimated from 3D camera sweeps.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n0,comment_3d_pan,whoosh,650,EST -10dB,UNMEASURED,2,EST -50\n2400,yellow_highlighter_sweep,swish,250,EST -11dB,UNMEASURED,1,EST -20\n8000,radial_speed_title,impact+riser,500,EST -7dB,UNMEASURED,2,EST -40"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound internet disabled in sandbox VM)."
+  ]
+}

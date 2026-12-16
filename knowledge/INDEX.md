@@ -19,6 +19,7 @@ project proves a number wrong, log it in memory/lessons.md and update the page.
 | 12 | [Rights & ethics](12-legal-rights.md) | Licences, music, image rights (Brazil), CONAR/CDC, software licences |
 | 13 | [Reverse-engineering a reference video](13-reverse-engineering-video.md) | Measuring a reference video: method, validation, the motion language learned (Reverse 001) |
 | 14 | [Agent craft](14-claude-code-agent-craft.md) | CLAUDE.md/skills/hooks best practice distilled from Anthropic's docs; senses the agent lacks |
+| 15 | [Apple-style motion + SFX](15-apple-style-motion-and-sfx-from-tutorials.md) | 14 tutorials distilled: look, motion rules, 11 sound rules (V/D/U labelled) |
 | — | [Glossary](glossary.md) | EN ⇄ PT-BR production terms |
 
 Deeper vendored craft guides: `library/openmontage/skills/creative/*.md` and `meta/*.md`;

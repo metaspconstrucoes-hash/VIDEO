@@ -1,0 +1,129 @@
+{
+  "dir": "video_09",
+  "id": "y5Q-AhxPh9A",
+  "title": "Apple Style UI Shape Morphing Tutorial in After Effects",
+  "channel": "NaughtyyJuan",
+  "duration": "16:41 (1001 s)",
+  "summary": "Teaches clean Apple-style UI shape morphing: transforming a Calendar icon ('Wed 10') into a dark 'Cure Audio' card, an iMessage bubble, a macOS Dock zoom, and an Apple Music player ('STAY HERE 4 LIFE - A$AP Rocky'). Explains the golden rule of shape morphing: never unlink Transform Scale (which distorts border-radius); instead animate Rectangle Path Size (with Constrain Proportions unchecked), Roundness, and Fill Color. Uses a Stencil Alpha track matte on album artwork so its corner radius dynamically tracks the morphing container.",
+  "tools": [
+    "Rectangle Path 1 -> Size (uncheck Constrain Proportions) + Roundness + Fill Color",
+    "Track Matte: Stencil Alpha on album art for dynamic corner roundness",
+    "Flaticon (source for crisp high-res UI PNG icons)",
+    "Motion Blur ON",
+    "Shortcuts: U (keyframes), F9 (Easy Ease)"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:03.500",
+      "type": "shape_morph",
+      "note": "MEASURED from frames: Calendar 'Wed 10' -> dark 'Cure Audio' card -> blue iMessage bubble"
+    },
+    {
+      "t": "00:08.000-00:10.000",
+      "type": "dock_zoom",
+      "note": "MEASURED from frames: macOS Dock magnification zooming into After Effects icon"
+    },
+    {
+      "t": "16:08.000-16:12.000",
+      "type": "final_render_preview",
+      "note": "MEASURED from frames: Apple Music dark card (#000000) on #EAEAEA/#F2F2F7 BG ('STAY HERE 4 LIFE - A$AP Rocky')"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v09_m1",
+      "role": "calendar_to_card_morph",
+      "t_start": "0.00s (MEASURED)",
+      "t_end": "0.55s (EST \u00b10.1s)",
+      "from": {
+        "width": 140,
+        "height": 140,
+        "borderRadius": 32,
+        "background": "#FFFFFF"
+      },
+      "to": {
+        "width": 460,
+        "height": 220,
+        "borderRadius": 28,
+        "background": "#1C1C1E"
+      },
+      "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v09_m2",
+      "role": "card_to_imessage",
+      "t_start": "2.20s (EST \u00b10.2s)",
+      "t_end": "2.75s (EST \u00b10.2s)",
+      "from": {
+        "width": 460,
+        "height": 220,
+        "background": "#1C1C1E"
+      },
+      "to": {
+        "width": 380,
+        "height": 90,
+        "background": "#007AFF"
+      },
+      "easing": "cubic-bezier(0.76, 0, 0.24, 1)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v09_m3",
+      "role": "macos_dock_zoom",
+      "t_start": "8.00s (MEASURED 00:08)",
+      "t_end": "9.00s (MEASURED 00:09)",
+      "from": {
+        "scale": 1.0
+      },
+      "to": {
+        "scale": 1.85
+      },
+      "easing": "power2.inOut",
+      "delay": "0s",
+      "stagger": "0.04s"
+    },
+    {
+      "id": "v09_m4",
+      "role": "apple_music_card_morph",
+      "t_start": "968.00s (MEASURED 16:08)",
+      "t_end": "972.00s (MEASURED 16:12)",
+      "from": {
+        "width": 160,
+        "height": 160,
+        "borderRadius": 36
+      },
+      "to": {
+        "width": 560,
+        "height": 210,
+        "borderRadius": 32
+      },
+      "easing": "cubic-bezier(0.76, 0, 0.24, 1) + Stencil Alpha matte",
+      "delay": "0s",
+      "stagger": "0.06s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro Display / Inter (EST from Apple Music & Calendar UI in frames)",
+    "weights": "Bold ('Wed 10', track title), Medium (artist name)",
+    "size_pct_height": "EST \u00b11%: Track title ~4% height, Artist ~2.8% height",
+    "palette": [
+      "#EAEAEA (68% BG)",
+      "#000000 (14% Apple Music card)",
+      "#FFFFFF (8% Calendar/text)",
+      "#007AFF (5% iMessage blue)",
+      "#FF3B30 (3% Calendar red)",
+      "#8E8E93 (2% secondary text)"
+    ],
+    "shadows_glass_glow": "Clean flat Apple surfaces with soft ambient drop shadow (opacity ~10%, blur ~40px) and Stencil Alpha clipped artwork"
+  },
+  "audio": {
+    "note": "Audio stream not downloaded to sandbox; SFX timings estimated from visual morphs.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n0,calendar_to_card_morph,whoosh,320,EST -10dB,UNMEASURED,1,EST -35\n2200,card_to_imessage,pop,95,EST -8dB,UNMEASURED,1,EST 0\n8000,macos_dock_zoom,swell,400,EST -11dB,UNMEASURED,1,EST -30"
+  },
+  "unmeasured": [
+    "Raw ffmpeg contact sheets, LUFS/LRA/true peak, stereo width, spectral centroid Hz, and PNG spectrograms (outbound internet disabled in sandbox VM)."
+  ]
+}

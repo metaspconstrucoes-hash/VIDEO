@@ -1,0 +1,93 @@
+{
+  "dir": "video_06",
+  "id": "ITc6ynMsW7w",
+  "title": "10 After Effects Transitions You NEED to Know (Easy to Advanced)",
+  "channel": "NaughtyyJuan",
+  "duration": "16:39 (999 s)",
+  "summary": "Teaches 10 After Effects transitions across 3 tiers: Slide Whip, Zoom In/Out, and Spin (using Motion Tile 500 + Mirror Edges + Motion Blur); Light Leak, Match Cut, and One-Framers (1\u20133 single-frame Fill/Mosaic/Invert flashes); and Mask Through-Hole (15mm 3D camera + null), Screen Shatter (Glass pattern + Force Motion Blur), Whip/Shake End, and Fisheye Warp 'Suck In'. Emphasizes symmetric opposing curves across the cut point and Motion Blur on every fast move.",
+  "tools": [
+    "Motion Tile (Mirror Edges ON, Output Width/Height 500)",
+    "Light Leak (Screen / Lighten blend mode)",
+    "One-Framers (1-3 frames max: Fill White, Stretch, Mosaic, Invert)",
+    "3D Mask Transition: 15mm Camera + 3D Null + Z-space separation",
+    "Shatter (View=Rendered, Pattern=Glass) + Force Motion Blur + Drop Shadow",
+    "Warp (Style=Fisheye) 'Suck In' transition"
+  ],
+  "cuts": [
+    {
+      "t": "00:00.000-00:14.000",
+      "type": "tier_slider_intro",
+      "note": "MEASURED from frames: desk monitor -> timeline slider (simple/medium/advanced) -> mosaic lock"
+    }
+  ],
+  "motions": [
+    {
+      "id": "v06_m1",
+      "role": "slide_whip_out",
+      "t_start": "0.00s",
+      "t_end": "0.25s (EST \u00b10.05s)",
+      "from": {
+        "x": 0
+      },
+      "to": {
+        "x": -1920
+      },
+      "easing": "Exponential ease-in (Speed Graph peak at cut)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v06_m2",
+      "role": "slide_whip_in",
+      "t_start": "0.25s",
+      "t_end": "0.50s (EST \u00b10.05s)",
+      "from": {
+        "x": 1920
+      },
+      "to": {
+        "x": 0
+      },
+      "easing": "Exponential ease-out (Speed Graph peak at cut)",
+      "delay": "0s",
+      "stagger": "0s"
+    },
+    {
+      "id": "v06_m3",
+      "role": "fisheye_suck_in",
+      "t_start": "0.00s",
+      "t_end": "0.20s (EST \u00b10.05s)",
+      "from": {
+        "bend": 0,
+        "scale": 1
+      },
+      "to": {
+        "bend": -100,
+        "scale": 0.4
+      },
+      "easing": "Fast ease-in to cut",
+      "delay": "0s",
+      "stagger": "0s"
+    }
+  ],
+  "typography": {
+    "font": "SF Pro / Clean Sans (MEASURED in slider & handle frames 00:07-00:14)",
+    "weights": "Bold (titles), Regular (labels)",
+    "size_pct_height": "EST \u00b11%: Slider labels ~3.5% height",
+    "palette": [
+      "#E5E5E5 (slider BG)",
+      "#FF2A2A (red dot/accent)",
+      "#111111 (dark)",
+      "#FFFFFF (white)",
+      "#007AFF (verified/emoji bubble)",
+      "#8E8E93 (gray)"
+    ],
+    "shadows_glass_glow": "Drop shadow on shatter pieces; Deep Glow on pink intro text"
+  },
+  "audio": {
+    "note": "Audio not sampled for Video 06.",
+    "sfx_csv": "timestamp_ms,visual_event,type,duration_ms,level_vs_voice_db,spectral_centroid_hz,layers,onset_offset_ms\n7000,slider_move,whoosh,250,UNMEASURED,UNMEASURED,1,UNMEASURED"
+  },
+  "unmeasured": [
+    "Video 06 audio stream not sampled; ffmpeg contact sheets, LUFS, spectral centroid, PNG spectrograms unmeasured."
+  ]
+}
