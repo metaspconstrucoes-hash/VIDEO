@@ -1,4 +1,4 @@
-# Manus AI prompt — frame-by-frame study of 14 YouTube videos (copy everything in the block)
+# (v1, superseded by v2 below) Manus AI prompt — frame-by-frame study of 14 YouTube videos (copy everything in the block)
 Used because YouTube is blocked on the agent's network. Return path: Drive folder 164ex8WMZqphDWaapnoYFGXCdb2VfdB1I or pasted parts → `training/inbox/`.
 
 ```
@@ -45,3 +45,7 @@ DELIVERY
 - Save everything as files: one folder per video (frames/, sheets/, spectrograms/, analysis.json, analysis.md), plus synthesis.md and index.json. Zip it. If you can write to Google Drive, put the ZIP in the folder https://drive.google.com/drive/folders/164ex8WMZqphDWaapnoYFGXCdb2VfdB1I ; otherwise give me the ZIP and ALSO paste the text deliverables (analysis.md per video and synthesis.md) in numbered parts "PART n/N" that I can copy.
 - Do not redistribute the videos; analysis outputs only. Do not include any personal data. If time runs out, finish videos in order 1..14 and report exactly where you stopped; do not stub the rest with guesses.
 ```
+
+
+## v2 (2026-12-16) — owner logs in to Manus's browser; Manus watches the videos
+Owner clarified: the browser-agent prompt was meant for **Manus** (it can watch videos and build transcripts). v2 = Step 1 text first (title, description, chapters, full timestamped transcript, tools/settings named), then Step 2 picture + audio measurement (contact sheets, cut list, motion table, typography/colour, audio report + SFX CSV, rebuild recipes), cross-video synthesis; delivery as ZIP to Drive folder 164ex8WMZqphDWaapnoYFGXCdb2VfdB1I or pasted PART n/N. Full text was given in the owner's chat 2026-12-16; it supersedes v1 and `browser-agent-youtube-transcripts.md`. Results → `training/inbox/manus-video-study-*`.
