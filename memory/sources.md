@@ -32,3 +32,6 @@ Notes
 ## 2026-12-16 — Perplexity answer #1 (sound design) + reference script
 - training/inbox/sound-research-2026-12-16-perplexity-1.md (answer, partial; marked V/D/U in knowledge/06 §10), training/inbox/perplexity_sound_ref_mix.py (re-run by the agent, numbers reproduced), tools/sound/synth_lib.py (extracted library). Binaries on Drive: see training/DRIVE.md.
 - Research prompt #2 (Anthropic/Claude Code resources): prompts/research/perplexity-anthropic-resources.md.
+
+## 2026-12-16 — YouTube list + Perplexity #2
+- training/inbox/youtube-links-2026-12-16.md (14 links, inaccessible here); prompts/research/manus-video-study.md (paste to Manus). training/inbox/anthropic-resources-2026-12-16-perplexity-2.md (partial; distilled into knowledge/14-claude-code-agent-craft.md). Vendored Anthropic skills (Apache-2.0, per-skill checked): vendor/manifest.json id anthropic-skills.

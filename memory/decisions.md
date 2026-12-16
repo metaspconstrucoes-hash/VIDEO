@@ -48,3 +48,6 @@ Format: **date — decision** · Options · Chosen · Why · Revisit when.
 ## 2026-12-16 — Phase plan
 - Phase 0 closed (film 002 approved: "I like it"). Phase 1 = sound-design upgrade + motion-design training from the owner's pack; see ROADMAP.md. Knowledge captured in playbooks/voiceover-led-film.md, templates/voiceover-film/, skill voiceover-film.
 - Owner's end-goal: any person/agent with the repo reaches Phase-0 quality → parity test in ROADMAP.md; the repo must carry everything (recipes, scripts, traps), never only chat memory.
+
+## 2026-12-16
+- Added .claude/settings.json hooks (SessionStart context, PreToolUse commit guard); vendored 7 Anthropic skills; YouTube study delegated to Manus; research prompts delivered as pasteable text (owner is out of uploads).

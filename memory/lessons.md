@@ -79,3 +79,7 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 ## 2026-12-16 — verifying an LLM's "tested" claim
 - Re-run supplied scripts before trusting them: the Perplexity reference reproduced exactly (−16.1 LUFS, LRA 7.5, −2.9 dBTP, correlation 0.977) — but its VO was synthetic noise, so masking behaviour is untested. Label results V/D/U.
 - Drive uploads: ≈ 7.5 MB per call; copy files out of /root/.claude/uploads to the scratchpad before referencing; secrets in pasted source URLs (pre-signed S3 tokens) must be stripped before committing.
+
+## 2026-12-16
+- Rules without exceptions belong in hooks, not CLAUDE.md emphasis (tools/hooks/commit_guard.sh, tested). Keep CLAUDE.md short; procedures to skills.
+- Third-party skills: check each LICENSE before vendoring; brand-guidelines (Anthropic branding) and docx/pdf/pptx/xlsx NOT vendored.

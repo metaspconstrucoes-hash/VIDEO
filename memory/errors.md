@@ -95,3 +95,6 @@ Before any risky step (new tool, new API, long render), grep this file for the t
 ## 2026-12-16 — fromTo end-state ghost on click ring
 - Symptom: a stray ring visible before the click (fromTo from-state painted at build time).
 - Fix: CSS rest opacity 0 + `immediateRender:false` on late tweens.
+
+## 2026-12-16 — YouTube unreachable
+- youtu.be / www.youtube.com / i.ytimg.com return 403 from the agent proxy; yt-dlp not installed. Do not retry. Route: Manus prompt (prompts/research/manus-video-study.md). Environment not changed (owner did not ask).

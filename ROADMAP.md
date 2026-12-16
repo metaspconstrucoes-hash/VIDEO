@@ -32,3 +32,7 @@ Brand kits for several clients, batch variants (aspect × length × language × 
 ## Rules for every phase
 Strategy before pixels · audio is the clock · measure, look, then claim · log what teaches · never commit secrets or licensed raw audio ·
 owner feedback is a tip about taste, not a literal instruction: produce the best result.
+
+## Phase 1 log — 2026-12-16
+- Done: hooks (`tools/hooks/`, `.claude/settings.json`, tested), 7 Anthropic skills vendored, `knowledge/14-claude-code-agent-craft.md`, Perplexity #1/#2 ingested.
+- Waiting on owner: Manus results for the 14 YouTube videos (`prompts/research/manus-video-study.md`) → `training/inbox/`. Then distil into knowledge/05 + 06 and upgrade `mix_film.py`.

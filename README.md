@@ -31,7 +31,7 @@ the `video-director` skill runs the job.
 | `knowledge/` | The craft: ad strategy, scripting, cinematography, editing, motion, sound, colour, type, platforms, AI, QC, legal, glossary |
 | `playbooks/` | Step-by-step routes per job type (performance ad, UGC, launch, explainer, documentary, real estate, repurpose, dubbing, clone, sound) |
 | `toolbox/` | One page per provided tool + the decision matrix (`toolbox/INDEX.md`) |
-| `.claude/skills/` | 65 vendored skills (HyperFrames, Remotion, ffmpeg-skill, Cinematic, earshot, Real SFX, reanimate, iArt motion, AutoClip, OpenMontage set) + 5 of our own (`video-*`, `voiceover-film`) |
+| `.claude/skills/` | 72 vendored skills (incl. 7 Anthropic: skill-creator, frontend-design, canvas-design, algorithmic-art, slack-gif-creator, theme-factory, webapp-testing; HyperFrames, Remotion, ffmpeg-skill, Cinematic, earshot, Real SFX, reanimate, iArt motion, AutoClip, OpenMontage set) + 5 of our own (`video-*`, `voiceover-film`) |
 | `library/` | Vendored reference material (OpenMontage craft guides and pipelines, VideoLingo API, Cinematic prompt) |
 | `prompts/` | `research/` (ready-to-paste research prompts for the owner), awesome-opus5 (703) + MotionVideo gallery (1,061) + 120 Moves; `tools/prompt_search.py` |
 | `templates/` | Brief, script, shot list, credits, brand kit, `voiceover-film/` (scripts that turn a voice take into a finished film) |

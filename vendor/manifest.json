@@ -424,6 +424,48 @@
           "dest": "prompts/awesome-opus5-5/LICENSE"
         }
       ]
+    },
+    {
+      "id": "anthropic-skills",
+      "repo": "anthropics/skills",
+      "license": "Apache-2.0 (per-skill LICENSE.txt checked 2026-12-16; docx/pdf/pptx/xlsx NOT vendored)",
+      "link": "https://github.com/anthropics/skills",
+      "skills": [
+        {
+          "src": "skills/skill-creator",
+          "dest": "skill-creator"
+        },
+        {
+          "src": "skills/frontend-design",
+          "dest": "frontend-design"
+        },
+        {
+          "src": "skills/canvas-design",
+          "dest": "canvas-design"
+        },
+        {
+          "src": "skills/algorithmic-art",
+          "dest": "algorithmic-art"
+        },
+        {
+          "src": "skills/slack-gif-creator",
+          "dest": "slack-gif-creator"
+        },
+        {
+          "src": "skills/theme-factory",
+          "dest": "theme-factory"
+        },
+        {
+          "src": "skills/webapp-testing",
+          "dest": "webapp-testing"
+        }
+      ],
+      "copy": [
+        {
+          "src": "THIRD_PARTY_NOTICES.md",
+          "dest": "library/anthropic-skills/THIRD_PARTY_NOTICES.md"
+        }
+      ]
     }
   ]
 }

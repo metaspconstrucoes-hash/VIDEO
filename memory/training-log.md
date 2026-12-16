@@ -49,3 +49,6 @@ Scores are honest. A failure written down is worth more than a success claimed.
 - Outcome: owner approved the 3-voice film set after one feedback round (centre, bigger, no decorative block). Reusable pipeline extracted into templates/voiceover-film + skill.
 - Honest weak spot (owner confirmed): SOUND is still average → Phase 1 priority. Measured: repeated samples, masked cues, single-layer impacts, no risers/room/stereo, broadband ducking.
 - Research prompt for Perplexity prepared: prompts/research/perplexity-sound-design-pro.md.
+
+## 2026-12-16 — Phase 1 intake
+- Perplexity #2 ingested; 14 YouTube links queued for Manus frame-by-frame study (awaiting results). Next research prompts: audio QA patterns, Anthropic brand/sound assets, MCP servers.
