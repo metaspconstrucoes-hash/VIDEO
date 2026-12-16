@@ -79,3 +79,19 @@ Before any risky step (new tool, new API, long render), grep this file for the t
   `motionvideo.xyz`, `api.openverse.org` allowed. Redirect targets were mostly github.com (already allowed).
 - Prevention: when a new resource host is needed, ask for it via the environment tools at once;
   do not guess the content of a link that could not be read.
+
+## 2026-12-16 — three "different" voice uploads were one file
+- Symptom: Keren/Raquel/Matheus mp3s had the same md5 and duration (36.519 s).
+- Cause: the owner uploaded the Keren file three times.
+- Fix: checksum every upload before building; built Keren only, said so, asked for the other two. Never fake a voice.
+- Prevention: `md5sum` all attachments first.
+
+## 2026-12-16 — transcript phrase timings are coarse
+- Symptom: pasted ElevenLabs timings ran ~0.3 s ahead of real speech onsets.
+- Cause: they are rounded/segment times, not word alignments. No offline ASR (huggingface/pytorch hosts blocked).
+- Fix: measure from the audio: 10 ms RMS runs (−42 dBFS, gaps ≥ 70 ms) = clause onsets (exact); words = syllable-weighted split snapped to envelope valleys (±~0.1 s). `projects/metasp-film-002/timing.py` stops if run count != clause count.
+- Prevention: lock the timeline to the audio, never to pasted timestamps.
+
+## 2026-12-16 — fromTo end-state ghost on click ring
+- Symptom: a stray ring visible before the click (fromTo from-state painted at build time).
+- Fix: CSS rest opacity 0 + `immediateRender:false` on late tweens.

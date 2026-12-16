@@ -39,3 +39,8 @@ Scores are honest. A failure written down is worth more than a success claimed.
   because this was a self-run training).
 - **Next:** Training 002 = same brief with VO (ElevenLabs key needed) + licensed music + real construction
   footage, and a vertical-composition pass (use the whole 9:16 frame); A/B two hooks.
+
+## Training 004 — 2026-12-16 — METASP film 002 (architecture-led, VO Keren)
+- Brief: 38 s PT-AO Reels from the owner's ElevenLabs voice-over; reverse-engineered motion (rise-from-below, cursor click, 3D push-in, word-wave).
+- Result: check 0 errors; qc PASS −14.4 LUFS / −2.2 dBTP; 6.2 MB light file. Self-score 7.5/10 — weak spots: word-level timing is estimated (±0.1 s), SFX that coincide with speech are quiet, grid thumbnails small, no real footage (stills only).
+- Next: Raquel + Matheus (files missing), then owner A/B pick; try real footage and a face/presenter variant.

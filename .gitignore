@@ -28,3 +28,10 @@ projects/*/hf/assets/soundtrack_raw.wav
 projects/*/hf/assets/audio/src/
 projects/*/hf/assets/audio/soundtrack_raw.wav
 projects/*/hf/assets/audio/soundtrack.wav
+
+# film-002: generated per-voice builds, VO takes and mixes (rebuild with build_film.py / mix_film.py)
+projects/metasp-film-002/hf-*/
+projects/metasp-film-002/hf/assets/audio/src/
+projects/metasp-film-002/hf/assets/audio/vo/*.wav
+projects/metasp-film-002/hf/assets/audio/*.wav
+projects/metasp-film-002/out/*.mp4

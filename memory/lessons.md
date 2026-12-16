@@ -64,3 +64,10 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 - Stage ground must be opaque (`#root{background:#000}`) or seams flash white. (source: `seam-craft`)
 - Zoom-through blur: 10 px for text, 18–20 px for full-frame surfaces. (source: `cut-the-curve`)
 - Dolly-in: 1.1–1.3× over 1.2–2.5 s, scale interpolated in log space. (source: MotionVideo Moves, public)
+
+## 2026-12-16 — voice-over-led film pipeline (works)
+- One HTML design template + per-voice timeline JSON (`timing.py` → `build_film.py` → `mix_film.py` → `master.sh`). A new voice = re-run 4 commands, ~3 min render.
+- Cut to the speech pauses (scene boundary = midpoint of the pause); object enters on the content word; verbs = one hero card each + progress dots; word-wave captions (active word bright, spoken white, upcoming 34 %) double as sound-off captions.
+- Put the music drop on the first verb: shift = drop_music_time − first_verb_time; duck 9 dB under clauses (att 40 ms/rel 400 ms).
+- Closing line needs ≥ 2 s on screen (hyperframes craft check): D = last clause end + 1.45 s.
+- Captions 54 px Sora 800, width 660, y 1034 (inside the safe zone, 3 lines max).

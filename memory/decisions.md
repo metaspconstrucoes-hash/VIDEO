@@ -40,3 +40,7 @@ Format: **date — decision** · Options · Chosen · Why · Revisit when.
 - Default: HyperFrames (Apache-2.0, HTML/GSAP, no licence threshold, strongest motion doctrine).
 - Remotion when the project is already React, or needs its Elements/maps/captions ecosystem — and
   only after checking the Remotion licence threshold (company > 3 employees needs a paid licence).
+
+## 2026-12-16 — film 002 built as single-file composition (no sub-compositions)
+- Why: per-voice generator + shared timeline; `check` only warns (nested_structure) — accepted. Generated `hf-<voice>/` dirs are gitignored; source of truth = template + timelines + shared `hf/assets`.
+- Not done: calling update_environment to unblock ASR hosts (not essential; changes the owner's environment).
