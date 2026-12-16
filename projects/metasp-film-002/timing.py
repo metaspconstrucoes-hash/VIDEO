@@ -27,6 +27,26 @@ for a, b in runs[1:]:
     else: merged.append([a, b])
 runs = [(a*0.01, b*0.01) for a, b in merged if (b-a) >= 8]
 clauses = json.load(open(f"{H}/clauses.json"))
+if len(runs) > len(clauses):   # expressive takes pause inside clauses: choose the grouping of runs into clauses by DP
+    # cost = (group duration vs the duration its syllable weight predicts)^2 minus a reward for cutting at long gaps
+    import functools
+    def wgt(text): return sum(max(1, len(re.findall(r"[aeiouáàâãéêíóôõú]+", re.sub(r"[^a-záàâãéêíóôõúç]", "", w.lower())))) + 0.15 * len(w) for w in text.split())
+    W = [wgt(c) for c in clauses]; rr = list(runs); n, m = len(rr), len(clauses)
+    rate = (rr[-1][1] - rr[0][0]) / sum(W)
+    @functools.lru_cache(None)
+    def best(i, j):   # runs[i:] into clauses[j:]
+        if j == m: return (0.0, ()) if i == n else (1e9, ())
+        out = (1e9, ())
+        for k in range(i + 1, n - (m - j - 1) + 1):
+            d = rr[k - 1][1] - rr[i][0]; e = W[j] * rate
+            gap = (rr[k][0] - rr[k - 1][1]) if k < n else 0
+            c = ((d - e) / e) ** 2 - 4 * gap
+            rest = best(k, j + 1)
+            if c + rest[0] < out[0]: out = (c + rest[0], (k,) + rest[1])
+        return out
+    cuts = best(0, 0)[1]; i = 0; grp = []
+    for k in cuts: grp.append((rr[i][0], rr[k - 1][1])); i = k
+    runs = grp
 if len(runs) != len(clauses):
     sys.exit(f"STOP: {len(runs)} speech runs vs {len(clauses)} clauses: {[(round(a,2),round(b,2)) for a,b in runs]}")
 e5 = env(int(sr*0.005)); t5 = lambda k: (k+0.5)*0.005

@@ -71,3 +71,7 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 - Put the music drop on the first verb: shift = drop_music_time − first_verb_time; duck 9 dB under clauses (att 40 ms/rel 400 ms).
 - Closing line needs ≥ 2 s on screen (hyperframes craft check): D = last clause end + 1.45 s.
 - Captions 54 px Sora 800, width 660, y 1034 (inside the safe zone, 3 lines max).
+
+## 2026-12-16 — expressive voices pause inside clauses
+- A voice with dramatic pauses gives more silence runs than clauses (Raquel: 27 vs 18). Greedy "merge smallest gap" mis-grouped; the DP in timing.py (duration vs syllable-weight prediction, minus a reward for long gaps) groups correctly. Always eyeball the printed clause table against the script.
+- Background renders die if the launching shell call ends: run render with run_in_background (not `&` inside a call).
