@@ -120,7 +120,7 @@ add a new file. Promote a lesson into a skill (`.claude/skills/video-*`) once it
   `playwright install`). `bash tools/setup.sh` installs the Python/Node extras the skills need.
 - Network is allow-listed (cloud env "VIDEO agent"): GitHub, npm, PyPI, go.nicksaraev.com,
   motionvideo.xyz, api.openverse.org, mixkit.co + assets.mixkit.co (licensed music/SFX), freesound.org,
-  metaspbuild-tsztse8v.manus.space + d36hbw14aib5lz.cloudfront.net (METASP site/photos). Paid APIs (ElevenLabs, HeyGen, fal, Gemini) need keys
+  metaspbuild-tsztse8v.manus.space + d36hbw14aib5lz.cloudfront.net (METASP site/photos), YouTube hosts (titles/thumbnails only: YouTube bot-checks this IP, do not try to bypass; videos come via the owner's Drive). Paid APIs (ElevenLabs, HeyGen, fal, Gemini) need keys
   added as environment secrets — ask the owner; never paste keys into files or chat.
 - Vendored skills are copies. Update them with `python3 tools/vendor_sync.py` (see
   `vendor/manifest.json`, pinned in `vendor/lock.json`). Don't edit them in place.
