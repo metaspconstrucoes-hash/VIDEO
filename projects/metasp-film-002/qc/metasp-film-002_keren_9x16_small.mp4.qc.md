@@ -1,6 +1,6 @@
 # QC — metasp-film-002_keren_9x16_small.mp4
 
-**PASS** · platform: Instagram Reels · duration 37.97 s · size 6.2 MB
+**PASS** · platform: Instagram Reels · duration 37.97 s · size 6.9 MB
 
 | Status | Check | Detail |
 | --- | --- | --- |

@@ -21,7 +21,7 @@ EV = dict(B=B, D=D,
 json.dump(EV, open(f"{H}/timelines/{voice}.events.json", "w"), indent=1)
 
 # stage path for S5 (cubic bezier, nodes at 1/3 and 2/3 of arc length)
-P = [(190, 905), (190, 640), (690, 800), (700, 470)]
+P = [(250, 970), (250, 690), (770, 860), (800, 520)]
 def bez(t):
     u = 1 - t; return tuple(u**3*P[0][k] + 3*u*u*t*P[1][k] + 3*u*t*t*P[2][k] + t**3*P[3][k] for k in (0, 1))
 pts = [bez(i/400) for i in range(401)]; L = [0]
@@ -53,7 +53,7 @@ html = open(f"{H}/film_template.html").read()
 for k, v in {"%%DUR%%": str(D), "%%B1%%": str(B[0]), "%%B2%%": str(B[1]), "%%B3%%": str(B[2]), "%%B4%%": str(B[3]), "%%B5%%": str(B[4]),
              "%%FONTS%%": open(f"{H}/hf/assets/fonts/fonts.css").read(), "%%CAPS%%": cap_html(), "%%TILES%%": tiles, "%%GRID%%": grid, "%%DOTS%%": dots, "%%PATH%%": PATH,
              "%%N1X%%": str(round(N1[0])), "%%N1Y%%": str(round(N1[1])), "%%N2X%%": str(round(N2[0])), "%%N2Y%%": str(round(N2[1])),
-             "%%ENDX%%": str(round(P[3][0])), "%%ENDY%%": str(round(P[3][1])), "%%STARTX%%": str(P[0][0]), "%%STARTY%%": str(P[0][1]),
+             "%%ENDX%%": str(round(P[3][0])), "%%ENDY%%": str(round(P[3][1])), "%%STARTX%%": str(P[0][0]), "%%LABX%%": str(P[0][0]+44), "%%STARTY%%": str(P[0][1]),
              "%%TLJSON%%": json.dumps(C, ensure_ascii=False), "%%EVJSON%%": json.dumps(EV), "%%VOICE%%": voice,
              "%%S1D%%": str(B[0]), "%%S2D%%": str(R(B[1]-B[0])), "%%S3D%%": str(R(B[2]-B[1])), "%%S4D%%": str(R(B[3]-B[2])), "%%S5D%%": str(R(B[4]-B[3])), "%%S6D%%": str(R(D-B[4]))}.items():
     html = html.replace(k, v)

@@ -26,3 +26,7 @@ Newest first. Record the owner's words where possible.
 - Works in English in chat; GitHub account `metaspconstrucoes-hash` (Brazil-based business →
   expect PT-BR deliverables; confirm language per job).
 - Name of the system: "the video agent".
+
+## 2026-12-16 — film 002 feedback (owner, with annotated screenshots)
+- Centre everything on the 1080 axis (not a left column); make logo/cards/text noticeably bigger so people can see them on a phone; captions centred and a little lower; no decorative blue blocks (the plain blue "brick" rectangle was rejected: use real photos instead). Screenshots are tips, not literal instructions: produce the best result.
+- Layout rule now in film_template.html: cards 720 wide at x=180, hero top ≈ 330-340, captions bottom-anchored at y 1250 (centred, 60 px Sora 800), end card centred.

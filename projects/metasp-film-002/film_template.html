@@ -20,86 +20,86 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05091
 #s1bg { position: absolute; left: -54px; top: -96px; width: 1188px; height: 2112px; transform-origin: 50% 40%; }
 #s1bg img { width: 100%; height: 100%; display: block; }
 #s1shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,9,17,0.78) 0%, rgba(5,9,17,0.66) 45%, rgba(5,9,17,0.82) 100%); }
-.tile { position: absolute; left: 120px; width: 660px; height: 140px; border-radius: 30px; background: rgba(10,18,36,0.80); border: 2px solid rgba(120,170,255,0.28);
+.tile { position: absolute; left: 180px; width: 720px; height: 150px; border-radius: 32px; background: rgba(10,18,36,0.80); border: 2px solid rgba(120,170,255,0.28);
   box-shadow: 0 18px 50px rgba(0,0,0,0.45); display: flex; align-items: center; padding: 0 40px; gap: 28px; overflow: hidden; }
-.tile i { width: 22px; height: 22px; border-radius: 50%; background: linear-gradient(135deg, #64baed, #3644bb); flex: none; position: relative; z-index: 1; }
-.tile b { font-family: "Sora", sans-serif; font-weight: 700; font-size: 54px; letter-spacing: -0.02em; position: relative; z-index: 1; }
-#tile0 { top: 330px; } #tile1 { top: 498px; } #tile2 { top: 666px; } #tile3 { top: 834px; }
+.tile i { width: 26px; height: 26px; border-radius: 50%; background: linear-gradient(135deg, #64baed, #3644bb); flex: none; position: relative; z-index: 1; }
+.tile b { font-family: "Sora", sans-serif; font-weight: 700; font-size: 62px; letter-spacing: -0.02em; position: relative; z-index: 1; }
+#tile0 { top: 330px; } #tile1 { top: 508px; } #tile2 { top: 686px; } #tile3 { top: 864px; }
 #tile3fill { position: absolute; inset: 0; background: linear-gradient(90deg, #4b86de, #3644bb); opacity: 0; }
 /* S2 */
-#lock { position: absolute; left: 120px; top: 520px; width: 660px; height: 110px; }
-#lock .m { position: absolute; left: 0; top: 0; width: 100px; height: 110px; }
-#lock .wm { position: absolute; left: 130px; top: 6px; width: 440px; height: 104px; }
+#lock { position: absolute; left: 0; top: 480px; width: 1080px; height: 520px; }
+#lock .m { position: absolute; left: 400px; top: 0; width: 280px; height: 309px; }
+#lock .wm { position: absolute; left: 240px; top: 350px; width: 600px; height: 142px; }
 #lock img { width: 100%; height: 100%; display: block; }
 #stage2 { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; perspective: 1500px; }
-#frame { position: absolute; left: 120px; top: 330px; width: 660px; height: 520px; border-radius: 34px; overflow: hidden; background: #0a1226;
+#frame { position: absolute; left: 180px; top: 340px; width: 720px; height: 580px; border-radius: 34px; overflow: hidden; background: #0a1226;
   box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 0 0 2px rgba(255,255,255,0.10); transform-origin: 50% 100%; }
-#frameimg { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 38% 40%; }
-#frameimg img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) contrast(1.25) brightness(0.85) sepia(0.35) hue-rotate(185deg); }
+#frameimg { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 34% 58%; }
+#frameimg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%; display: block; filter: grayscale(1) contrast(1.25) brightness(0.85) sepia(0.35) hue-rotate(185deg); }
 #frameimg img.clean { position: absolute; inset: 0; filter: none; opacity: 0; }
-#framesvg { position: absolute; inset: 0; width: 660px; height: 520px; }
+#framesvg { position: absolute; inset: 0; width: 720px; height: 580px; }
 #framesvg path, #framesvg line, #framesvg rect { fill: none; stroke: #64baed; stroke-width: 4; stroke-linecap: round; }
-#chips { position: absolute; left: 120px; top: 890px; display: flex; gap: 16px; }
-.chip { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 28px; padding: 14px 26px; border-radius: 999px; background: rgba(12,20,40,0.85); color: #9fb2cc; border: 2px solid rgba(120,170,255,0.25); position: relative; overflow: hidden; }
+#chips { position: absolute; left: 0; width: 1080px; top: 936px; display: flex; gap: 16px; justify-content: center; }
+.chip { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 36px; padding: 16px 32px; border-radius: 999px; background: rgba(12,20,40,0.85); color: #9fb2cc; border: 2px solid rgba(120,170,255,0.25); position: relative; overflow: hidden; }
 .chip u { position: absolute; inset: 0; background: linear-gradient(90deg, #4b86de, #3644bb); opacity: 0; }
 .chip span { position: relative; z-index: 1; }
-#brick { position: absolute; left: 280px; top: 540px; width: 340px; height: 150px; border-radius: 16px; background: linear-gradient(135deg, #4b86de, #3644bb);
-  box-shadow: 0 24px 60px rgba(54,68,187,0.5), inset 0 0 0 3px rgba(255,255,255,0.18); }
-#brick::before { content: ""; position: absolute; left: 24px; right: 24px; top: 24px; height: 3px; background: rgba(255,255,255,0.22); }
+#brick { position: absolute; left: 180px; top: 340px; width: 720px; height: 580px; border-radius: 34px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 0 0 2px rgba(255,255,255,0.10); }
+#brick img { width: 100%; height: 100%; object-fit: cover; display: block; }
 /* S3 */
-.vcard { position: absolute; left: 120px; top: 330px; width: 660px; height: 600px; border-radius: 36px; overflow: hidden; background: #0a1226;
+.vcard { position: absolute; left: 180px; top: 330px; width: 720px; height: 680px; border-radius: 38px; overflow: hidden; background: #0a1226;
   box-shadow: 0 30px 80px rgba(0,0,0,0.55), inset 0 0 0 2px rgba(255,255,255,0.10); }
 .vcard img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .vcard .top { position: absolute; inset: 0; }
-.vtag { position: absolute; left: 28px; bottom: 28px; font-family: "Sora", sans-serif; font-weight: 700; font-size: 34px; padding: 14px 28px; border-radius: 999px;
+.vtag { position: absolute; left: 28px; bottom: 28px; font-family: "Sora", sans-serif; font-weight: 700; font-size: 40px; padding: 16px 32px; border-radius: 999px;
   background: linear-gradient(90deg, #4b86de, #3644bb); color: #fff; box-shadow: 0 10px 30px rgba(0,0,0,0.4); }
-#plansvg { position: absolute; inset: 0; width: 660px; height: 600px; }
+#plansvg { position: absolute; inset: 0; width: 720px; height: 680px; }
 #plansvg path, #plansvg line, #plansvg rect { fill: none; stroke: #8fd6ff; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
 #plansvg .gr { stroke: rgba(120,170,255,0.16); stroke-width: 2; }
 #plancard { background: #0a1a3a; }
-#stamp { position: absolute; right: 36px; top: 40px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 44px; letter-spacing: 0.06em; color: #8fd6ff; border: 7px solid #8fd6ff;
+#stamp { position: absolute; right: 36px; top: 40px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 50px; letter-spacing: 0.06em; color: #8fd6ff; border: 7px solid #8fd6ff;
   border-radius: 14px; padding: 8px 20px; background: rgba(5,9,17,0.55); transform: rotate(-8deg); }
 #keyicon { position: absolute; right: 30px; top: 30px; width: 110px; height: 110px; border-radius: 50%; background: rgba(5,9,17,0.7); border: 3px solid #8fd6ff; display: flex; align-items: center; justify-content: center; }
-#track { position: absolute; left: 120px; top: 972px; width: 660px; height: 28px; }
-#trackline { position: absolute; left: 14px; top: 12px; width: 632px; height: 4px; background: rgba(255,255,255,0.14); }
-#trackfill { position: absolute; left: 14px; top: 12px; width: 632px; height: 4px; background: linear-gradient(90deg, #64baed, #3644bb); transform-origin: 0 50%; }
+#track { position: absolute; left: 180px; top: 1042px; width: 720px; height: 28px; }
+#trackline { position: absolute; left: 14px; top: 12px; width: 692px; height: 4px; background: rgba(255,255,255,0.14); }
+#trackfill { position: absolute; left: 14px; top: 12px; width: 692px; height: 4px; background: linear-gradient(90deg, #64baed, #3644bb); transform-origin: 0 50%; }
 .dot { position: absolute; top: 0; width: 28px; height: 28px; border-radius: 50%; background: #16213d; border: 3px solid rgba(255,255,255,0.22); }
 /* S4 */
-.pill { position: absolute; top: 540px; height: 110px; border-radius: 999px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 40px; letter-spacing: 0.01em; display: flex; align-items: center; justify-content: center;
+.pill { position: absolute; top: 600px; height: 124px; border-radius: 999px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 46px; letter-spacing: 0.01em; display: flex; align-items: center; justify-content: center;
   background: rgba(12,20,40,0.9); border: 2px solid rgba(120,170,255,0.35); }
-#pp { left: 120px; width: 280px; } #po { left: 500px; width: 280px; } #plus { position: absolute; left: 400px; top: 540px; width: 100px; height: 110px; display: flex; align-items: center; justify-content: center; font-family: "Sora"; font-weight: 800; font-size: 64px; color: #64baed; }
-#team { position: absolute; left: 120px; top: 540px; width: 660px; height: 110px; border-radius: 999px; background: linear-gradient(90deg, #4b86de, #3644bb); font-family: "Sora", sans-serif; font-weight: 800; font-size: 44px;
+#pp { left: 180px; width: 300px; } #po { left: 600px; width: 300px; } #plus { position: absolute; left: 480px; top: 600px; width: 120px; height: 124px; display: flex; align-items: center; justify-content: center; font-family: "Sora"; font-weight: 800; font-size: 64px; color: #64baed; }
+#team { position: absolute; left: 180px; top: 600px; width: 720px; height: 124px; border-radius: 999px; background: linear-gradient(90deg, #4b86de, #3644bb); font-family: "Sora", sans-serif; font-weight: 800; font-size: 50px;
   display: flex; align-items: center; justify-content: center; box-shadow: 0 20px 60px rgba(54,68,187,0.5); }
-#gridwrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 450px 600px; }
-.g { position: absolute; width: 200px; height: 200px; border-radius: 26px; overflow: hidden; box-shadow: 0 18px 44px rgba(0,0,0,0.5), inset 0 0 0 2px rgba(255,255,255,0.1); }
+#gridwrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 600px; }
+.g { position: absolute; width: 226px; height: 226px; border-radius: 28px; overflow: hidden; box-shadow: 0 18px 44px rgba(0,0,0,0.5), inset 0 0 0 2px rgba(255,255,255,0.1); }
 .g img { width: 100%; height: 100%; object-fit: cover; display: block; }
 /* S5 */
-#partner { position: absolute; left: 120px; top: 330px; height: 96px; width: 430px; border-radius: 999px; background: linear-gradient(90deg, #4b86de, #3644bb); font-family: "Sora", sans-serif; font-weight: 800; font-size: 36px; display: flex; align-items: center; justify-content: center; box-shadow: 0 16px 50px rgba(54,68,187,0.5); letter-spacing: 0.02em; }
+#partner { position: absolute; left: 250px; top: 350px; height: 108px; width: 580px; border-radius: 999px; background: linear-gradient(90deg, #4b86de, #3644bb); font-family: "Sora", sans-serif; font-weight: 800; font-size: 44px; display: flex; align-items: center; justify-content: center; box-shadow: 0 16px 50px rgba(54,68,187,0.5); letter-spacing: 0.02em; }
 #pathsvg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
 #pathbase { fill: none; stroke: rgba(255,255,255,0.10); stroke-width: 8; stroke-linecap: round; }
 #pathline { fill: none; stroke: url(#pg); stroke-width: 9; stroke-linecap: round; }
 .nd { fill: #0a1226; stroke: #64baed; stroke-width: 6; }
 .ndf { fill: #64baed; }
-.nlab { position: absolute; font-family: "Manrope", sans-serif; font-weight: 800; font-size: 30px; color: #cfe3f7; }
-#keysvg { position: absolute; width: 150px; height: 150px; }
+.nlab { position: absolute; font-family: "Manrope", sans-serif; font-weight: 800; font-size: 36px; color: #cfe3f7; }
+#keysvg { position: absolute; width: 190px; height: 190px; }
 /* S6 */
 #eglow { position: absolute; left: -320px; top: -60px; width: 1400px; height: 1200px; opacity: 0; background: radial-gradient(closest-side, rgba(75,134,222,0.55), rgba(54,68,187,0.18) 55%, rgba(5,9,17,0) 100%); }
-#emark { position: absolute; left: 230px; top: 366px; width: 300px; height: 331px; transform-origin: 50% 50%; }
+#emark { position: absolute; left: 370px; top: 330px; width: 340px; height: 375px; transform-origin: 50% 50%; }
 #emark img { width: 100%; height: 100%; display: block; }
 #eglint { position: absolute; inset: 0; -webkit-mask-image: url(assets/img/logo-mark.png); -webkit-mask-size: 100% 100%; mask-image: url(assets/img/logo-mark.png); mask-size: 100% 100%;
   background: linear-gradient(105deg, rgba(255,255,255,0) 38%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 62%); background-size: 320% 100%; background-repeat: no-repeat; background-position: 110% 0; }
-#eword { position: absolute; left: 120px; top: 728px; width: 520px; height: 123px; }
+#eword { position: absolute; left: 230px; top: 746px; width: 620px; height: 147px; }
 #eword img { width: 100%; height: 100%; display: block; }
-#etag { position: absolute; left: 120px; top: 898px; font-family: "Sora", sans-serif; font-weight: 600; font-size: 48px; letter-spacing: -0.02em; width: 660px; line-height: 1.12; }
+#etag { position: absolute; left: 140px; top: 935px; font-family: "Sora", sans-serif; font-weight: 600; font-size: 58px; letter-spacing: -0.02em; width: 800px; line-height: 1.12; text-align: center; }
 #etag span { display: inline-block; opacity: 0.3; margin-right: 0.26em; }
-#ecta { position: absolute; left: 120px; top: 1012px; font-family: "Manrope", sans-serif; font-weight: 800; font-size: 40px; color: #fff; padding: 24px 52px; border-radius: 999px;
-  background: linear-gradient(90deg, #4b86de 0%, #3644bb 100%); box-shadow: 0 16px 44px rgba(54,68,187,0.45), inset 0 0 0 2px rgba(255,255,255,0.12); transform-origin: 0% 50%; }
-#ering { position: absolute; left: 320px; top: 1034px; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-radius: 50%; border: 4px solid #8fd6ff; opacity: 0; }
-#ewa { position: absolute; left: 122px; top: 1138px; font-family: "Manrope", sans-serif; font-weight: 700; font-size: 36px; color: #c9d3e0; letter-spacing: 0.01em; }
+#ectaw { position: absolute; left: 0; top: 1060px; width: 1080px; display: flex; justify-content: center; }
+#ecta { position: relative; font-family: "Manrope", sans-serif; font-weight: 800; font-size: 46px; white-space: nowrap; color: #fff; padding: 24px 52px; border-radius: 999px;
+  background: linear-gradient(90deg, #4b86de 0%, #3644bb 100%); box-shadow: 0 16px 44px rgba(54,68,187,0.45), inset 0 0 0 2px rgba(255,255,255,0.12); transform-origin: 50% 50%; }
+#ering { position: absolute; left: 540px; top: 1120px; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-radius: 50%; border: 4px solid #8fd6ff; opacity: 0; }
+#ewa { position: absolute; left: 0; width: 1080px; text-align: center; top: 1198px; font-family: "Manrope", sans-serif; font-weight: 700; font-size: 42px; color: #c9d3e0; letter-spacing: 0.01em; }
 #ewa b { color: #6cc4f5; font-weight: 800; }
 /* captions (word-wave) */
-#capshade { position: absolute; left: 0; top: 960px; width: 1080px; height: 400px; background: linear-gradient(180deg, rgba(5,9,17,0) 0%, rgba(5,9,17,0.78) 38%, rgba(5,9,17,0.88) 100%); }
-.cap { position: absolute; left: 120px; top: 1034px; width: 660px; font-family: "Sora", sans-serif; font-weight: 800; font-size: 54px; line-height: 1.14; letter-spacing: -0.015em; opacity: 0; }
+#capshade { position: absolute; left: 0; top: 1010px; width: 1080px; height: 400px; background: linear-gradient(180deg, rgba(5,9,17,0) 0%, rgba(5,9,17,0.78) 38%, rgba(5,9,17,0.88) 100%); }
+.cap { position: absolute; left: 180px; bottom: 670px; width: 720px; text-align: center; font-family: "Sora", sans-serif; font-weight: 800; font-size: 60px; line-height: 1.12; letter-spacing: -0.015em; opacity: 0; }
 .cap span { color: #f2f6fb; opacity: 0.34; }
 /* cursor */
 #cursor, #cursor2 { position: absolute; left: 0; top: 0; width: 54px; height: 54px; opacity: 0; transform-origin: 6px 4px; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.5)); }
@@ -118,17 +118,17 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05091
     <div id="lock"><div class="m"><img src="assets/img/logo-mark.png" alt="" /></div><div class="wm"><img src="assets/img/logo-wordmark-light.png" alt="METASP Construções" /></div></div>
     <div id="stage2">
       <div id="frame"><div id="frameimg"><img src="assets/img/v-cad.jpg" alt="" /><img class="clean" src="assets/img/v-cad.jpg" alt="" /></div>
-        <svg id="framesvg" viewBox="0 0 660 520"><rect id="fr1" x="70" y="70" width="520" height="380" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-          <line id="fr2" x1="70" y1="486" x2="590" y2="486" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
-          <line id="fr3" x1="70" y1="474" x2="70" y2="498" /><line id="fr4" x1="590" y1="474" x2="590" y2="498" />
-          <path id="fr5" d="M600 250 L626 276 L660 222" /></svg></div>
+        <svg id="framesvg" viewBox="0 0 720 580"><rect id="fr1" x="80" y="80" width="560" height="400" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" style="display:none"/>
+          <line id="fr2" x1="80" y1="526" x2="640" y2="526" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+          <line id="fr3" x1="80" y1="514" x2="80" y2="538" /><line id="fr4" x1="640" y1="514" x2="640" y2="538" />
+          <path id="fr5" d="M650 270 L676 296 L712 240" /></svg></div>
     </div>
     <div id="chips"><div class="chip" id="chip0"><u></u><span>Esboço</span></div><div class="chip" id="chip1"><u></u><span>Desenho técnico</span></div><div class="chip" id="chip2"><u></u><span>Rigor</span></div></div>
-    <div id="brick"></div>
+    <div id="brick"><img src="assets/img/v-estrutura.jpg" alt="" /></div>
   </div>
 
   <div id="s3" class="scene clip" data-start="%%B2%%" data-duration="%%S3D%%" data-track-index="1">
-    <div class="vcard" id="vc0"><div id="plancard" class="top"><svg id="plansvg" viewBox="0 0 660 600">
+    <div class="vcard" id="vc0"><div id="plancard" class="top"><svg id="plansvg" viewBox="0 0 660 600" preserveAspectRatio="xMidYMid slice">
         <g class="gr"><line x1="0" y1="100" x2="660" y2="100"/><line x1="0" y1="200" x2="660" y2="200"/><line x1="0" y1="300" x2="660" y2="300"/><line x1="0" y1="400" x2="660" y2="400"/><line x1="0" y1="500" x2="660" y2="500"/>
           <line x1="110" y1="0" x2="110" y2="600"/><line x1="220" y1="0" x2="220" y2="600"/><line x1="330" y1="0" x2="330" y2="600"/><line x1="440" y1="0" x2="440" y2="600"/><line x1="550" y1="0" x2="550" y2="600"/></g>
         <path class="pl" d="M90 110 H570 V500 H90 Z" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
@@ -157,10 +157,10 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05091
       <circle class="nd" id="nd0" cx="%%STARTX%%" cy="%%STARTY%%" r="20"/><circle class="ndf" id="nf0" cx="%%STARTX%%" cy="%%STARTY%%" r="9"/>
       <circle class="nd" id="nd1" cx="%%N1X%%" cy="%%N1Y%%" r="18"/><circle class="ndf" id="nf1" cx="%%N1X%%" cy="%%N1Y%%" r="8"/>
       <circle class="nd" id="nd2" cx="%%N2X%%" cy="%%N2Y%%" r="18"/><circle class="ndf" id="nf2" cx="%%N2X%%" cy="%%N2Y%%" r="8"/></svg>
-    <div class="nlab" id="nl0" style="left:228px;top:%%STARTY%%px;margin-top:-18px">Primeiro traço</div>
+    <div class="nlab" id="nl0" style="left:%%LABX%%px;top:%%STARTY%%px;margin-top:-22px">Primeiro traço</div>
     <div class="nlab" id="nl1" style="left:%%N1X%%px;top:%%N1Y%%px;margin:30px 0 0 -30px">Projecto</div>
     <div class="nlab" id="nl2" style="left:%%N2X%%px;top:%%N2Y%%px;margin:30px 0 0 -40px">Obra</div>
-    <svg id="keysvg" viewBox="0 0 150 150" style="left:calc(%%ENDX%%px - 75px);top:calc(%%ENDY%%px - 75px)"><circle cx="75" cy="75" r="68" fill="rgba(10,18,38,0.92)" stroke="#8fd6ff" stroke-width="5"/>
+    <svg id="keysvg" viewBox="0 0 150 150" style="left:calc(%%ENDX%%px - 95px);top:calc(%%ENDY%%px - 95px)"><circle cx="75" cy="75" r="68" fill="rgba(10,18,38,0.92)" stroke="#8fd6ff" stroke-width="5"/>
       <circle cx="52" cy="75" r="19" fill="none" stroke="#8fd6ff" stroke-width="8"/><path d="M71 75 H108 M96 75 V93 M106 75 V88" fill="none" stroke="#8fd6ff" stroke-width="8" stroke-linecap="round"/></svg>
   </div>
 
@@ -170,7 +170,7 @@ html, body { width: 1080px; height: 1920px; overflow: hidden; background: #05091
       <div id="emark"><img src="assets/img/logo-mark.png" alt="METASP" /><div id="eglint"></div></div>
       <div id="eword"><img src="assets/img/logo-wordmark-light.png" alt="METASP Construções" /></div>
       <div id="etag"></div>
-      <div id="ecta">Agende uma reunião →</div><div id="ering"></div>
+      <div id="ectaw"><div id="ecta">Agende uma reunião →</div></div><div id="ering"></div>
       <div id="ewa">WhatsApp <b>+244 947 923 813</b></div>
     </div>
   </div>
@@ -202,7 +202,7 @@ tl.fromTo("#s1bg", { scale: 1 }, { scale: 1.07, duration: B[0], ease: "sine.inOu
 E.hk.forEach((t, i) => up("#tile" + i, Math.max(0, t - 0.05), { y: 130, d: 0.45, e: "power2.out" }));
 up("#tile3", E.hk_p - 0.02, { y: 130, d: 0.45, e: "power2.out" });
 // cursor: from the right edge, arcing in (x and y on different eases), dwell, press, tile reacts
-const cx0 = 900, cy0 = 1010, cx1 = 520, cy1 = 905;
+const cx0 = 960, cy0 = 1080, cx1 = 620, cy1 = 945;
 const ct0 = E.hk_p + 0.12, ct1 = E.hk_click - 0.04;
 tl.fromTo("#cursor", { x: cx0, y: cy0, opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, ct0);
 tl.fromTo("#cursor", { x: cx0 }, { x: cx1, duration: ct1 - ct0, ease: "power2.inOut", immediateRender: false }, ct0);
@@ -228,13 +228,13 @@ E.chips.forEach((t, i) => {
 });
 // sketch -> technical drawing on "desenho técnico", rigor = dimension ticks
 tl.fromTo("#frameimg img.clean", { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut" }, E.chips[1]);
-tl.fromTo("#fr1", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.7, ease: "power2.inOut" }, E.chips[1] + 0.1);
 tl.fromTo("#fr2", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, E.chips[2] - 0.2);
 tl.fromTo(["#fr3", "#fr4"], { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, E.chips[2] + 0.1);
 tl.fromTo("#fr5", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.25, ease: "power3.out" }, E.chips[2] + 0.1);
 // "antes do primeiro tijolo": the scene goes still, one brick is the only thing that moves
-tl.fromTo(["#frame", "#chips"], { opacity: 1 }, { opacity: 0.18, duration: 0.5, ease: "power2.inOut", immediateRender: false }, C[5].start);
-up("#brick", E.brick - 0.05, { y: 140, d: 0.5 });
+tl.fromTo(["#frame", "#chips"], { opacity: 1 }, { opacity: 0.0, duration: 0.5, ease: "power2.inOut", immediateRender: false }, E.brick - 0.05);
+tl.fromTo("#brick", { opacity: 0, scale: 1.0 }, { opacity: 1, scale: 1.0, duration: 0.5, ease: "power2.out" }, E.brick - 0.08);
+tl.fromTo("#brick img", { scale: 1.0 }, { scale: 1.12, duration: B[1] - E.brick, ease: "sine.inOut" }, E.brick - 0.08);
 exitScene("#s2", B[1]);
 
 // ---------- S3 verbs: one card per clause rising from below, progress track below ----------
@@ -245,7 +245,7 @@ E.v.forEach((t, i) => {
   tl.fromTo("#dot" + i, { backgroundColor: "#16213d", borderColor: "rgba(255,255,255,0.22)" }, { backgroundColor: "#64baed", borderColor: "#cfe9fb", duration: 0.2, ease: "power2.out" }, t);
   tl.fromTo("#dot" + i, { scale: 1 }, { keyframes: [{ scale: 1.5, duration: 0.1 }, { scale: 1, duration: 0.3 }], ease: "power2.out", immediateRender: false }, t);
 });
-const dx = [0, 1, 2, 3, 4, 5].map(i => i * 126.4);
+const dx = [0, 1, 2, 3, 4, 5].map(i => i * 138.4);
 document.querySelectorAll(".dot").forEach((d, i) => { d.style.left = dx[i] + "px"; });
 tl.fromTo("#trackfill", { scaleX: 0 }, { scaleX: 1, duration: E.v[5] - E.v[0], ease: "none" }, E.v[0]);
 tl.fromTo(".pl", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.55, stagger: 0.12, ease: "power2.inOut" }, E.v[0] + 0.15);
@@ -269,7 +269,7 @@ up("#po", E.p2 - 0.05, { y: 130, d: 0.5 });
 tl.fromTo(["#pp", "#po", "#plus"], { opacity: 1, scale: 1 }, { opacity: 0, scale: 0.9, duration: 0.18, ease: "power2.in", immediateRender: false }, E.merge - 0.02);
 tl.fromTo("#team", { scale: 0.7, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, E.merge);
 tl.fromTo("#team", { y: 0, opacity: 1 }, { y: -140, opacity: 0, duration: 0.24, ease: "power3.in", immediateRender: false }, E.grid - 0.18);
-const gx = [120, 350, 580], gy = [380, 610];
+const gx = [180, 427, 674], gy = [390, 647];
 for (let i = 0; i < 6; i++) {
   const g = document.getElementById("g" + i); g.style.left = gx[i % 3] + "px"; g.style.top = gy[Math.floor(i / 3)] + "px";
   tl.fromTo("#g" + i, { y: 110, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 0.42, ease: "power2.out" }, E.grid + 0.04 + i * 0.13);
@@ -306,7 +306,7 @@ C[16].words.forEach((x, i) => {
 });
 up("#ecta", E.cta - 0.05, { y: 40, d: 0.5, e: "back.out(1.6)", s: 0.94 });
 // cursor clicks the button on "reunião"
-const px = 880, py = 1250, qx = 400, qy = 1052, a0 = E.cta + 0.4, a1 = E.click - 0.05;
+const px = 900, py = 1300, qx = 560, qy = 1130, a0 = E.cta + 0.4, a1 = E.click - 0.05;
 tl.fromTo("#cursor2", { x: px, y: py, opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, a0);
 tl.fromTo("#cursor2", { x: px }, { x: qx, duration: a1 - a0, ease: "power2.inOut", immediateRender: false }, a0);
 tl.fromTo("#cursor2", { y: py }, { y: qy, duration: a1 - a0, ease: "power1.out", immediateRender: false }, a0);
@@ -319,7 +319,7 @@ up("#ewa", E.wa - 0.05, { y: 30, d: 0.5 });
 tl.fromTo("#emark", { scale: 1 }, { keyframes: [{ scale: 1.06, duration: 0.08 }, { scale: 1, duration: 0.5 }], ease: "power2.out", immediateRender: false }, E.final);
 tl.fromTo("#eglow", { opacity: 0.42 }, { opacity: 0.95, duration: 0.06, ease: "none", immediateRender: false }, E.final);
 tl.fromTo("#eglow", { opacity: 0.95 }, { opacity: 0.32, duration: 0.9, ease: "power2.out", immediateRender: false }, E.final + 0.06);
-tl.fromTo("#eworld", { scale: 1 }, { scale: 1.04, transformOrigin: "120px 768px", duration: D - E.end_logo, ease: "sine.inOut" }, E.end_logo);
+tl.fromTo("#eworld", { scale: 1 }, { scale: 1.04, transformOrigin: "540px 760px", duration: D - E.end_logo, ease: "sine.inOut" }, E.end_logo);
 
 // ---------- captions: word-wave through the spoken line (active word bright blue, spoken words white, upcoming words dim) ----------
 for (let i = 0; i <= 14; i++) {
