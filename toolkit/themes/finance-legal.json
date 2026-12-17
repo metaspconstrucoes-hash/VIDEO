@@ -1,0 +1,55 @@
+{
+ "mode": "dark",
+ "card": "rgba(10,22,40,.82)",
+ "card_border": "rgba(130,170,220,.28)",
+ "shadow": "0 18px 50px rgba(0,0,0,.45)",
+ "radius": 34,
+ "bg": "#060b12",
+ "bg_css": "radial-gradient(1300px 1300px at 50% 95%,rgba(40,90,150,.45),rgba(10,30,60,.2) 55%,#060b12 80%)",
+ "ink": "#f1f5fa",
+ "ink_dim": "#93a6bd",
+ "accent": [
+  "#9CC3F2",
+  "#4F83C4",
+  "#24508F"
+ ],
+ "font_display": "Inter",
+ "font_body": "Inter",
+ "display_weight": 800,
+ "caption_hl": "#a9cdf7",
+ "niche": "Contabilidade, advogados, seguros, consultoria",
+ "audience": "Empresários, famílias, quem tem uma obrigação a cumprir",
+ "angles": [
+  "um erro caro e como evitá-lo",
+  "checklist de 3 pontos",
+  "primeira consulta"
+ ],
+ "proof": [
+  "credenciais",
+  "anos de experiência",
+  "casos (anónimos)"
+ ],
+ "hooks_pt": [
+  "O erro fiscal que custa caro.",
+  "3 documentos que precisa ter.",
+  "Antes de assinar, leia isto."
+ ],
+ "ctas_pt": [
+  "Marque uma consulta",
+  "Fale connosco no WhatsApp"
+ ],
+ "shots": [
+  "documentos",
+  "apertos de mão",
+  "gráficos animados"
+ ],
+ "music": "sóbrio, 90-105 BPM",
+ "sfx": "clicks, swish de papel, ding discreto",
+ "do": [
+  "linguagem simples"
+ ],
+ "dont": [
+  "garantias de resultado",
+  "aconselhamento sem aviso"
+ ]
+}

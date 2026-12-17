@@ -1,0 +1,54 @@
+{
+ "mode": "dark",
+ "card": "rgba(30,10,40,.8)",
+ "card_border": "rgba(255,120,210,.3)",
+ "shadow": "0 18px 50px rgba(0,0,0,.45)",
+ "radius": 34,
+ "bg": "#0b0614",
+ "bg_css": "radial-gradient(1200px 1200px at 50% 0%,rgba(255,60,170,.4),transparent 55%),radial-gradient(1200px 1200px at 50% 100%,rgba(90,60,255,.4),transparent 55%),#0b0614",
+ "ink": "#fff5fb",
+ "ink_dim": "#c5a6d3",
+ "accent": [
+  "#FFB3E0",
+  "#FF4FB0",
+  "#7A3CFF"
+ ],
+ "font_display": "Bebas Neue",
+ "font_body": "Inter",
+ "display_weight": 400,
+ "caption_hl": "#ffb3e0",
+ "niche": "Eventos, festas, concertos, casamentos",
+ "audience": "Jovens e famílias locais",
+ "angles": [
+  "data + local + line-up",
+  "contagem decrescente",
+  "bilhetes limitados"
+ ],
+ "proof": [
+  "edições anteriores"
+ ],
+ "hooks_pt": [
+  "Sábado. Não falte.",
+  "Últimos bilhetes.",
+  "A festa do ano."
+ ],
+ "ctas_pt": [
+  "Garanta o bilhete",
+  "Reserve mesa no WhatsApp"
+ ],
+ "shots": [
+  "multidão",
+  "luzes",
+  "palco",
+  "contagem"
+ ],
+ "music": "afro/house/kuduro, 110-128 BPM",
+ "sfx": "risers, impactos, aplausos",
+ "do": [
+  "data enorme"
+ ],
+ "dont": [
+  "esconder o local"
+ ],
+ "display_scale": 1.45
+}

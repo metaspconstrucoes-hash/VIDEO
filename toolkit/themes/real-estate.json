@@ -1,0 +1,60 @@
+{
+ "mode": "dark",
+ "card": "rgba(30,24,16,.78)",
+ "card_border": "rgba(232,201,138,.3)",
+ "shadow": "0 18px 50px rgba(0,0,0,.45)",
+ "radius": 34,
+ "bg": "#0b0a09",
+ "bg_css": "radial-gradient(1300px 1300px at 50% 95%,rgba(193,154,92,.35),rgba(80,60,30,.18) 55%,#0b0a09 80%)",
+ "ink": "#f7f2ea",
+ "ink_dim": "#b9ab94",
+ "accent": [
+  "#E8C98A",
+  "#C19A5C",
+  "#8A6A34"
+ ],
+ "font_display": "Playfair Display",
+ "font_body": "Inter",
+ "display_weight": 700,
+ "caption_hl": "#f1d9a6",
+ "niche": "Imobiliária: venda, arrendamento, loteamentos",
+ "audience": "Compradores/investidores locais e diáspora, arrendatários, famílias",
+ "angles": [
+  "tour de 20 s ao imóvel",
+  "preço + localização + 3 factos",
+  "urgência honesta (últimas unidades)",
+  "vista/luz/espaço como emoção"
+ ],
+ "proof": [
+  "fotos reais",
+  "preço claro",
+  "licenças/documentos em ordem"
+ ],
+ "hooks_pt": [
+  "3 quartos, vista aberta, pronto a habitar.",
+  "Este T3 não vai durar.",
+  "Antes de arrendar, veja isto."
+ ],
+ "ctas_pt": [
+  "Agende a visita",
+  "Peça a ficha completa no WhatsApp"
+ ],
+ "shots": [
+  "fachada ao fim do dia",
+  "entrada + sala",
+  "cozinha",
+  "vista da varanda",
+  "planta animada"
+ ],
+ "music": "elegante, piano/ambiente, 90-110 BPM",
+ "sfx": "swishes suaves, chaves, portas",
+ "do": [
+  "luz natural",
+  "movimento lento de câmara",
+  "preço visível"
+ ],
+ "dont": [
+  "fotos escuras",
+  "promessas de rentabilidade garantida"
+ ]
+}

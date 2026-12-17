@@ -1,0 +1,55 @@
+{
+ "mode": "dark",
+ "card": "rgba(8,30,28,.8)",
+ "card_border": "rgba(120,230,190,.28)",
+ "shadow": "0 18px 50px rgba(0,0,0,.45)",
+ "radius": 34,
+ "bg": "#07101c",
+ "bg_css": "radial-gradient(1300px 1300px at 50% 92%,rgba(40,160,120,.4),rgba(10,60,60,.18) 55%,#07101c 80%)",
+ "ink": "#eefaf5",
+ "ink_dim": "#93bfae",
+ "accent": [
+  "#7DE3BE",
+  "#2FBF8F",
+  "#14805F"
+ ],
+ "font_display": "Space Grotesk",
+ "font_body": "Inter",
+ "display_weight": 700,
+ "caption_hl": "#9cf0d0",
+ "niche": "Escolas, cursos, formação, explicadores",
+ "audience": "Pais, estudantes, profissionais a reconverter-se",
+ "angles": [
+  "problema → método em 3 passos",
+  "resultado concreto do aluno",
+  "próxima turma/vagas limitadas"
+ ],
+ "proof": [
+  "programa",
+  "formadores",
+  "certificado"
+ ],
+ "hooks_pt": [
+  "Aprenda isto em 30 dias.",
+  "O erro que trava a maioria.",
+  "Vagas abertas para a próxima turma."
+ ],
+ "ctas_pt": [
+  "Inscreva-se",
+  "Peça o programa no WhatsApp"
+ ],
+ "shots": [
+  "sala",
+  "quadro animado",
+  "aluno a concluir",
+  "certificado"
+ ],
+ "music": "inspirador, 100-120 BPM",
+ "sfx": "cliques de teclado, pops, swish",
+ "do": [
+  "passos numerados"
+ ],
+ "dont": [
+  "jargão"
+ ]
+}

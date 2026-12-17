@@ -48,6 +48,7 @@ Full decision matrix: `toolbox/INDEX.md`. Short version:
 
 | Job | First choice | Also |
 | --- | --- | --- |
+| Niche promo from a spec (any industry, 12 themes) + matching SFX | `motion-kit` skill + `toolkit/README.md` | `toolkit/themes/*`, `tools/sound/auto_sfx.py` |
 | Narrator-led vertical motion film (voice → timeline → picture + mix) | `voiceover-film` skill + `playbooks/voiceover-led-film.md` | `templates/voiceover-film/` |
 | Motion graphics / promo / launch / kinetic type from code | `hyperframes` (HTML → MP4) | `remotion-best-practices` (React), `javascript-animation` |
 | Multi-scene motion film, seams & transitions | `motion-doctrine` → `cut-the-curve` → `seam-craft` | `animation-principles`, `motion-art-direction`, MOVES vocabulary |

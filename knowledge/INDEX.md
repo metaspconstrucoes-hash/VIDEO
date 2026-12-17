@@ -24,3 +24,5 @@ project proves a number wrong, log it in memory/lessons.md and update the page.
 
 Deeper vendored craft guides: `library/openmontage/skills/creative/*.md` and `meta/*.md`;
 120 named motion techniques: `prompts/motionvideo/MOVES.md`.
+
+- `16-niches.md` — 12 niche themes + playbooks (toolkit/themes).

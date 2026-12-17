@@ -1,0 +1,18 @@
+{
+  "name": "kit-construction-promo",
+  "theme": "construction",
+  "format": "9x16",
+  "lang": "pt-AO",
+  "logo": "projects/metasp-film-002/hf/assets/img/logo-mark.png",
+  "scenes": [
+    {"type": "hook", "duration": 3.4, "bg": "projects/metasp-film-002/hf/assets/img/hook-obra.jpg", "kicker": "Construção em Lubango", "headline": "Vai construir? Comece pelo projecto."},
+    {"type": "cards", "duration": 4.2, "title": "Do papel à chave na mão", "items": ["Projecto", "Estrutura", "Instalações", "Acabamentos"], "highlight": 3},
+    {"type": "feature", "duration": 4.0, "image": "projects/metasp-film-002/hf/assets/img/v-estrutura.jpg", "tag": "Estrutura", "title": "Prazo e orçamento claros", "chips": ["Por escrito", "Sem surpresas"]},
+    {"type": "stat", "duration": 3.4, "kicker": "Experiência", "value": 120, "suffix": "+", "label": "obras acompanhadas"},
+    {"type": "cta", "duration": 4.2, "headline": "Peça o seu orçamento", "button": "WhatsApp", "contact": "+244 947 923 813"}
+  ],
+  "captions": [
+    {"text": "Sem projecto, a obra começa torta.", "start": 0.7, "end": 3.1},
+    {"text": "Do papel à chave na mão.", "start": 4.0, "end": 6.4}
+  ]
+}

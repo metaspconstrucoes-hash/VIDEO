@@ -1,0 +1,56 @@
+{
+ "mode": "dark",
+ "card": "rgba(18,20,26,.82)",
+ "card_border": "rgba(200,210,225,.25)",
+ "shadow": "0 18px 50px rgba(0,0,0,.45)",
+ "radius": 34,
+ "bg": "#07090c",
+ "bg_css": "radial-gradient(1300px 1300px at 50% 95%,rgba(200,200,210,.28),rgba(40,44,52,.2) 55%,#07090c 80%)",
+ "ink": "#f5f7fa",
+ "ink_dim": "#9ea7b3",
+ "accent": [
+  "#E6EAF0",
+  "#AEB6C2",
+  "#5C6573"
+ ],
+ "font_display": "Oswald",
+ "font_body": "Inter",
+ "display_weight": 700,
+ "caption_hl": "#ffffff",
+ "niche": "Stands, oficinas, peças, aluguer",
+ "audience": "Condutores locais, frotas, empresas",
+ "angles": [
+  "viatura-estrela + preço",
+  "serviço em 3 passos",
+  "oferta de revisão"
+ ],
+ "proof": [
+  "fotos reais",
+  "garantia",
+  "preço"
+ ],
+ "hooks_pt": [
+  "Revisão completa por 25.000 Kz.",
+  "Chegou o novo.",
+  "O carro que procura."
+ ],
+ "ctas_pt": [
+  "Peça orçamento",
+  "Marque a revisão no WhatsApp"
+ ],
+ "shots": [
+  "faróis",
+  "rodas em movimento",
+  "motor",
+  "assinatura de preço"
+ ],
+ "music": "rock/electro, 110-130 BPM",
+ "sfx": "motores, impactos, whooshes",
+ "do": [
+  "linhas e reflexos"
+ ],
+ "dont": [
+  "números de potência sem fonte"
+ ],
+ "display_scale": 1.2
+}

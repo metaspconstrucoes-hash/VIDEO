@@ -1,0 +1,13 @@
+{
+  "name": "kit-restaurant-promo",
+  "theme": "restaurant",
+  "format": "9x16",
+  "lang": "pt-AO",
+  "scenes": [
+    {"type": "hook", "duration": 3.0, "kicker": "Menu do dia", "headline": "Já provou isto?"},
+    {"type": "stat", "duration": 3.2, "kicker": "Hoje", "value": 3500, "suffix": " Kz", "label": "prato + bebida"},
+    {"type": "chat", "duration": 5.0, "messages": [{"from": "out", "text": "Têm mesa para 4?"}, {"from": "in", "text": "Sim! Para que horas?"}, {"from": "out", "text": "20h, obrigado!"}]},
+    {"type": "morph", "duration": 4.2, "title": "Reserva confirmada", "sub": "Sábado · 20:00 · 4 pessoas", "button": "Reservar já"},
+    {"type": "cta", "duration": 3.6, "headline": "Venha hoje", "button": "WhatsApp"}
+  ]
+}

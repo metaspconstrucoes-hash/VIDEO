@@ -1,0 +1,54 @@
+{
+ "mode": "light",
+ "bg": "#fbf4f3",
+ "bg_css": "radial-gradient(1100px 900px at 10% 5%,rgba(255,170,190,.35),transparent 60%),radial-gradient(1100px 900px at 95% 95%,rgba(220,180,255,.3),transparent 60%),#fbf4f3",
+ "ink": "#2b1d22",
+ "ink_dim": "#86666f",
+ "accent": [
+  "#FF9DB8",
+  "#E2587F",
+  "#A62A55"
+ ],
+ "font_display": "Playfair Display",
+ "font_body": "Inter",
+ "display_weight": 700,
+ "caption_hl": "#E2587F",
+ "card": "#ffffff",
+ "card_border": "rgba(43,29,34,.07)",
+ "shadow": "0 30px 80px rgba(120,40,70,.14)",
+ "radius": 40,
+ "shade": "linear-gradient(180deg,rgba(251,244,243,.5),rgba(251,244,243,.3) 45%,rgba(251,244,243,.7))",
+ "niche": "Salões, estética, cosmética, moda",
+ "audience": "Mulheres e homens locais 18-45, noivas",
+ "angles": [
+  "transformação",
+  "preço por serviço",
+  "agenda aberta"
+ ],
+ "proof": [
+  "trabalhos reais",
+  "produtos usados"
+ ],
+ "hooks_pt": [
+  "O cabelo que sempre quis.",
+  "Noiva? Marque já.",
+  "Antes e depois em 40 minutos."
+ ],
+ "ctas_pt": [
+  "Marque o seu horário",
+  "Reserve no WhatsApp"
+ ],
+ "shots": [
+  "mãos a trabalhar",
+  "produto em close",
+  "resultado em movimento"
+ ],
+ "music": "soul/pop suave, 95-110 BPM",
+ "sfx": "sparkles, swishes suaves",
+ "do": [
+  "luz suave"
+ ],
+ "dont": [
+  "resultados falsos"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "kit-clinic-promo",
+  "theme": "clinic",
+  "format": "1x1",
+  "lang": "pt-AO",
+  "scenes": [
+    {"type": "hook", "duration": 3.0, "kicker": "Primeira consulta", "headline": "Dói? Explicamos tudo antes."},
+    {"type": "cards", "duration": 4.0, "title": "O que acontece", "items": ["Conversa", "Exame", "Plano"], "highlight": 2},
+    {"type": "cta", "duration": 3.4, "headline": "Marque a sua consulta", "button": "WhatsApp"}
+  ]
+}

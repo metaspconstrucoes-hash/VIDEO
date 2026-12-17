@@ -85,3 +85,8 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 - Third-party skills: check each LICENSE before vendoring; brand-guidelines (Anthropic branding) and docx/pdf/pptx/xlsx NOT vendored.
 - 2026-12-16: Tutorial study — Manus delivered transcripts (valuable) + analysis without raw media (audio numbers are estimates). Always check provenance labels: a "MEASURED" in a third-party synthesis can mean "stated"/"seen in a screenshot". Verify against the transcript before promoting (V4 check found 3 unsupported dB/pitch claims).
 - 2026-12-16: A fresh chat opens the DEFAULT branch. Work on a side branch = invisible. Keep main in sync (owner authorised "whatever is needed"; main was a 1-file stub, fast-forwarded). tools/audio_qa.py (Perplexity) works; its measured loudness matches ours; hiss threshold recalibrated (Raquel 0.023 = voice).
+
+## 2026-12-17 — Motion Kit + SFX kit
+- `toolkit/build.py` spec→HyperFrames works for 12 niches; condensed display fonts need `display_scale` 1.2–1.45 or they look small; anchor content at top 0.20–0.27H or the lower half looks empty.
+- SFX placement: whoosh/swish/impact PEAK on the visual time (sfx_kit returns peak_t); ticks start 12 ms early; riser END on the hit. All sfx_kit centroids ≥ 1.4 kHz (phone-safe). Unverified by ear — only by measurement.
+- Known weak: impact uses tanh (some saturation, centroid 4 kHz) — review before relying on it.

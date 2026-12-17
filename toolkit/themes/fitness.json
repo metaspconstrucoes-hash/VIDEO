@@ -1,0 +1,57 @@
+{
+ "mode": "dark",
+ "card": "rgba(30,10,8,.8)",
+ "card_border": "rgba(255,100,70,.3)",
+ "shadow": "0 18px 50px rgba(0,0,0,.45)",
+ "radius": 34,
+ "bg": "#0a0a0a",
+ "bg_css": "radial-gradient(1300px 1300px at 50% 95%,rgba(255,70,40,.45),rgba(90,15,10,.2) 55%,#0a0a0a 80%)",
+ "ink": "#ffffff",
+ "ink_dim": "#c2c2c2",
+ "accent": [
+  "#FF9A5A",
+  "#FF4A2B",
+  "#C2180C"
+ ],
+ "font_display": "Oswald",
+ "font_body": "Inter",
+ "display_weight": 700,
+ "caption_hl": "#ffb07a",
+ "niche": "Ginásios, personal trainers, desporto",
+ "audience": "18-40 anos locais, iniciantes e regulares",
+ "angles": [
+  "transformação de 8 semanas",
+  "treino de 15 s",
+  "desafio + comunidade"
+ ],
+ "proof": [
+  "alunos reais (consentimento)",
+  "horários",
+  "preços"
+ ],
+ "hooks_pt": [
+  "8 semanas. Zero desculpas.",
+  "Sem tempo? 15 minutos chegam.",
+  "Começa segunda."
+ ],
+ "ctas_pt": [
+  "Aula experimental grátis",
+  "Inscreva-se no WhatsApp"
+ ],
+ "shots": [
+  "pesos em slow motion",
+  "suor",
+  "contagem decrescente",
+  "grupo a celebrar"
+ ],
+ "music": "trap/electro, 128-140 BPM",
+ "sfx": "impactos fortes, whooshes rápidos, batidas",
+ "do": [
+  "cortes rápidos",
+  "contraste alto"
+ ],
+ "dont": [
+  "promessas médicas"
+ ],
+ "display_scale": 1.2
+}

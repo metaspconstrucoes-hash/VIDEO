@@ -1,0 +1,61 @@
+{
+ "mode": "light",
+ "bg": "#f4f8fb",
+ "bg_css": "radial-gradient(1200px 900px at 15% 10%,rgba(80,170,210,.22),transparent 60%),radial-gradient(1200px 900px at 90% 90%,rgba(120,200,170,.22),transparent 60%),#f4f8fb",
+ "ink": "#12313f",
+ "ink_dim": "#5d7b8a",
+ "accent": [
+  "#27B3C8",
+  "#1B8FB0",
+  "#126C94"
+ ],
+ "font_display": "Inter",
+ "font_body": "Inter",
+ "display_weight": 800,
+ "caption_hl": "#1B8FB0",
+ "card": "#ffffff",
+ "card_border": "rgba(18,49,63,.08)",
+ "shadow": "0 30px 80px rgba(18,49,63,.12)",
+ "radius": 36,
+ "shade": "linear-gradient(180deg,rgba(244,248,251,.55),rgba(244,248,251,.35) 45%,rgba(244,248,251,.7))",
+ "niche": "Clínicas, saúde, dentistas, bem-estar",
+ "audience": "Pacientes e famílias locais, pessoas com receio da primeira consulta",
+ "angles": [
+  "tirar o medo da primeira consulta",
+  "explicar um tratamento em 20 s",
+  "equipa e instalações limpas",
+  "resultado visível (com consentimento)"
+ ],
+ "proof": [
+  "credenciais da equipa",
+  "equipamento",
+  "testemunho autorizado"
+ ],
+ "hooks_pt": [
+  "Dói? Explicamos tudo antes.",
+  "Sorrir sem medo.",
+  "O que acontece na primeira consulta."
+ ],
+ "ctas_pt": [
+  "Marque a sua consulta",
+  "Fale com a recepção no WhatsApp"
+ ],
+ "shots": [
+  "recepção",
+  "equipa a sorrir",
+  "instrumentos limpos",
+  "antes/depois com consentimento"
+ ],
+ "music": "leve, otimista, 95-110 BPM",
+ "sfx": "pops suaves, dings, whooshes curtos",
+ "do": [
+  "tom calmo",
+  "branco/azul claro",
+  "consentimento escrito de pacientes"
+ ],
+ "dont": [
+  "promessas de cura",
+  "imagens médicas chocantes",
+  "antes/depois sem consentimento"
+ ]
+}

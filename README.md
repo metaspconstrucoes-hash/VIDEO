@@ -65,3 +65,6 @@ python3 tools/fetch_motionvideo.py     # refresh the MotionVideo gallery snapsho
 Our own files: owner's. Vendored material keeps its upstream licence (see each skill's `SOURCE.md`):
 MIT (most), Apache-2.0 (HyperFrames, VideoLingo), AGPL-3.0 (OpenMontage), Remotion License (company licence
 above 3 employees), Clipwing (no licence file — private use). MotionVideo Pro prompts are deliberately not included.
+
+| `toolkit/` | Motion Kit: spec→HyperFrames builder, 12 niche themes, kit.js, fonts (see toolkit/README.md) |
+| `tools/sound/sfx_kit.py`, `auto_sfx.py` | layered SFX library + event-timeline placer |

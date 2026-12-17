@@ -1,0 +1,82 @@
+{
+ "Inter": {
+  "files": [
+   "inter-latin-ext-wght-normal.woff2",
+   "inter-latin-wght-normal.woff2"
+  ],
+  "weight": "100 900",
+  "variable": true,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource-variable/inter"
+ },
+ "Playfair Display": {
+  "files": [
+   "playfair-display-latin-ext-wght-normal.woff2",
+   "playfair-display-latin-wght-normal.woff2"
+  ],
+  "weight": "100 900",
+  "variable": true,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource-variable/playfair-display"
+ },
+ "Oswald": {
+  "files": [
+   "oswald-latin-ext-wght-normal.woff2",
+   "oswald-latin-wght-normal.woff2"
+  ],
+  "weight": "100 900",
+  "variable": true,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource-variable/oswald"
+ },
+ "Space Grotesk": {
+  "files": [
+   "space-grotesk-latin-ext-wght-normal.woff2",
+   "space-grotesk-latin-wght-normal.woff2"
+  ],
+  "weight": "100 900",
+  "variable": true,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource-variable/space-grotesk"
+ },
+ "Manrope": {
+  "files": [
+   "manrope-latin-ext-wght-normal.woff2",
+   "manrope-latin-wght-normal.woff2"
+  ],
+  "weight": "200 800",
+  "variable": true,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource-variable/manrope"
+ },
+ "Sora": {
+  "files": [
+   "sora-latin-ext-wght-normal.woff2",
+   "sora-latin-wght-normal.woff2"
+  ],
+  "weight": "100 800",
+  "variable": true,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource-variable/sora"
+ },
+ "DM Serif Display": {
+  "files": [
+   "dm-serif-display-latin-ext-400-normal.woff2",
+   "dm-serif-display-latin-400-normal.woff2"
+  ],
+  "weight": "400",
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/dm-serif-display"
+ },
+ "Bebas Neue": {
+  "files": [
+   "bebas-neue-latin-ext-400-normal.woff2",
+   "bebas-neue-latin-400-normal.woff2"
+  ],
+  "weight": "400",
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/bebas-neue"
+ }
+}

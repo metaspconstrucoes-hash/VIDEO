@@ -1,0 +1,62 @@
+{
+ "mode": "dark",
+ "card": "rgba(40,18,10,.8)",
+ "card_border": "rgba(255,150,90,.3)",
+ "shadow": "0 18px 50px rgba(0,0,0,.45)",
+ "radius": 34,
+ "bg": "#120a07",
+ "bg_css": "radial-gradient(1300px 1300px at 50% 92%,rgba(214,86,36,.45),rgba(90,30,12,.2) 55%,#120a07 80%)",
+ "ink": "#fff4ea",
+ "ink_dim": "#d1a48c",
+ "accent": [
+  "#FFB26B",
+  "#F2682B",
+  "#B8321A"
+ ],
+ "font_display": "Bebas Neue",
+ "font_body": "Inter",
+ "display_weight": 400,
+ "caption_hl": "#ffc38d",
+ "niche": "Restaurantes, cafés, comida, bebidas",
+ "audience": "Moradores e trabalhadores locais, grupos, famílias, turistas",
+ "angles": [
+  "prato-estrela em close",
+  "preço do menu do dia",
+  "horário + localização",
+  "bastidores da cozinha"
+ ],
+ "proof": [
+  "fotos reais do prato",
+  "avaliações",
+  "filas"
+ ],
+ "hooks_pt": [
+  "O melhor da cidade a 3.500 Kz?",
+  "Hoje no menu:",
+  "Já provou isto?"
+ ],
+ "ctas_pt": [
+  "Reserve já",
+  "Peça pelo WhatsApp",
+  "Venha hoje"
+ ],
+ "shots": [
+  "vapor + close-up",
+  "molho a cair em câmara lenta",
+  "mãos a empratar",
+  "mesa cheia",
+  "fachada à noite"
+ ],
+ "music": "groove quente, percussão, 100-120 BPM",
+ "sfx": "chiar de frigideira, pops, facas, copos",
+ "do": [
+  "cor quente",
+  "macro",
+  "som real de cozinha"
+ ],
+ "dont": [
+  "pratos sem luz",
+  "texto longo"
+ ],
+ "display_scale": 1.45
+}
