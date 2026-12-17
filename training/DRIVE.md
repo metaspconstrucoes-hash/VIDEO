@@ -1,17 +1,40 @@
 # Drive — where the agent's big/binary files live (nothing lives only in chat)
-Owner's folder: https://drive.google.com/drive/folders/164ex8WMZqphDWaapnoYFGXCdb2VfdB1I   (folder id `164ex8WMZqphDWaapnoYFGXCdb2VfdB1I`; private — do not publish)
-Access: Google Drive connector (`search_files` with `'164ex8WMZqphDWaapnoYFGXCdb2VfdB1I' in ancestors`, `download_file_content`). Git holds text/scripts; Drive holds binaries (audio, video, PDFs, reference files).
-Rule: whenever the agent receives a file in chat that a future session may need, (1) text/script → commit under `training/inbox/` or the right folder, (2) binary → upload to this Drive folder and add a row below, (3) record it in `memory/sources.md`.
+Root: https://drive.google.com/drive/folders/164ex8WMZqphDWaapnoYFGXCdb2VfdB1I  (name "V agent", id `164ex8WMZqphDWaapnoYFGXCdb2VfdB1I`; private — never publish). Machine-readable ids: `training/drive_map.json`. Reorganised 2026-12-17; human map also on Drive as `00_README.txt`.
+Access: Google Drive connector (`search_files` with `'<folderId>' in ancestors`, `download_file_content`, `create_file`, `update_file` with `parentId` to move). The connector can only move/trash files IT created or copied; owner-uploaded files can be COPIED (`copy_file`) but not moved.
+Git holds text/code/knowledge; Drive holds binaries. Licensed Mixkit audio is never stored (re-fetch with `fetch.py`). Third-party videos = analysis only.
 
-| File (Drive title) | What | Source/date | Checksum (sha256 first 12) | Needed for |
-| --- | --- | --- | --- | --- |
-| film002_VO_Keren_elevenlabs_v3.mp3 (id 1zL5274R20zTDS1-qPnCoAdNdVe9DxJUn) | owner's ElevenLabs v3 take, voice Keren | owner, 2026-12-16 | caca5ffad2c5 | rebuild film 002 (`ffmpeg … vo/keren.wav`) |
-| film002_VO_Matheus_elevenlabs_v3.mp3 (id 1AuR4t_zPLmacZQ0VFd9rPe4qZxtMUzFb) | take, voice Matheus | owner, 2026-12-16 | effb39a437fa | rebuild film 002 |
-| film002_VO_Raquel_elevenlabs_v3.mp3 (id 1S62lHINFrXP-nBaQjrHTTzliysBFb-MS) | take, voice Raquel | owner, 2026-12-16 | 033bd3140af1 | rebuild film 002 |
-| ref-highlevel-events_reference_promo.mp4 (id 10FbDKYVlofSRJ3V6HuJC_rqH345VagCa) | the owner's reference promo (HighLevel "Events", 41 s) | owner, 2026-12-16 | 5c66aca0db1f | re-run `tools/reverse` / `projects/ref-highlevel-events-001` |
-| metasp-film-002_{keren,matheus,raquel}_9x16_small.mp4 (ids 15YPWAprpEIU60ajlXoUrOqXtrSiFTL63 / 1ClDEneColJOL23qtiRosHcedfAwREhO0 / 1yWU5dAbZkpExCUWeGZt_f-FkQyKi9J2O) | approved Phase-0 deliverables (quality baseline for A/B against Phase-1 sound) | agent, 2026-12-16 | d1b406b4e919 / 3532b86685be / ccac613ac73b | before/after comparison, parity test |
-| perplexity_ref_master.m4a (id 1x9NMvJmXokY3D5n_vg02XTwGJd_f2p5x) | output of the Perplexity reference mix (−16.1 LUFS, 20 s) | owner, 2026-12-16 | 4a48db4e4fcb | listening/metric baseline for `tools/sound/synth_lib.py` |
-| (not uploaded) perplexity_ref_premaster_float.wav, 7.7 MB | exceeds the connector's 10 MB request limit; regenerate with `python3 -I training/inbox/perplexity_sound_ref_mix.py` (deterministic, seed 7) | — | 67cb46dac393 | — |
-
-Upload notes: the connector limit is ≈ 7.5 MB of file per call; reference uploads from `/root/.claude/uploads/` can fail, so copy the file to the scratchpad first and use `base64Content: "sha256:<hex>:<abs path>"`.
-Licensed Mixkit audio is NOT stored (licence): re-fetch with `fetch.py`.
+## Tree
+```
+V agent/
+  00_README.txt
+  01_INBOX/                 owner drops files here; agent triages (see procedure) and logs in _processed-log.txt
+  02_CLIENTS/
+    METASP-Construcoes/      one folder per client (any niche); copy this 4-folder pattern for a new one
+      01_brand/  02_voiceovers/film-002_architecture/  03_source-assets/  04_deliveries/film-002_architecture/
+  03_REFERENCE_LIBRARY/      niche-independent
+    videos-to-reverse-engineer/  audio-references/  tutorial-studies/  research-exports/
+  04_ARCHIVE/                superseded files, never delete
+```
+## Files (id — sha256 first 12 where known)
+| Folder | File | id | Needed for |
+| --- | --- | --- | --- |
+| 02_CLIENTS/METASP/01_brand | metasp_logo_ORIGINAL_owner-supplied_IMG_1347.png | 1B8jZjw2gHj5OIgV2GmopH4pUKbIS9Faz (copy of owner's 1ocrup0IZUZsG9u32pfSdWnSH0eXobwun) | the ONLY logo allowed (owner rule) |
+| ″ | metasp_logo-mark_agent-processed.png (f8987d232b51) / …wordmark-light_agent-processed.png (b1863fcd42ce) | 1c9qVhiLaS4_xskm_UT67v9MGd9dumZTl / 1NXCNk2LxRXhuP-taZ_jX2Hc8TgXnLzcx | same files as `projects/metasp-film-002/hf/assets/img/` |
+| …/02_voiceovers/film-002_architecture | film002_VO_Keren_elevenlabs_v3.mp3 (caca5ffad2c5) | 1zL5274R20zTDS1-qPnCoAdNdVe9DxJUn | rebuild film 002 → `ffmpeg -i x.mp3 -ar 48000 -ac 1 vo/keren.wav` |
+| ″ | …Matheus… (effb39a437fa) | 1AuR4t_zPLmacZQ0VFd9rPe4qZxtMUzFb | ″ |
+| ″ | …Raquel… (033bd3140af1) | 1S62lHINFrXP-nBaQjrHTTzliysBFb-MS | ″ |
+| …/04_deliveries/film-002_architecture | metasp-film-002_keren_9x16_small.mp4 (d1b406b4e919) | 15YPWAprpEIU60ajlXoUrOqXtrSiFTL63 | approved Phase-0 baseline (A/B vs Phase 1) |
+| ″ | …matheus… (3532b86685be) | 1ClDEneColJOL23qtiRosHcedfAwREhO0 | ″ |
+| ″ | …raquel… (ccac613ac73b) | 1yWU5dAbZkpExCUWeGZt_f-FkQyKi9J2O | ″ |
+| 03_REFERENCE_LIBRARY/videos-to-reverse-engineer | ref-highlevel-events_reference_promo.mp4 (5c66aca0db1f) | 10FbDKYVlofSRJ3V6HuJC_rqH345VagCa | `projects/ref-highlevel-events-001`, `tools/reverse` |
+| …/audio-references | perplexity_ref_master.m4a (4a48db4e4fcb) | 1x9NMvJmXokY3D5n_vg02XTwGJd_f2p5x | metric baseline for `tools/sound/synth_lib.py` |
+| …/tutorial-studies | manus_step1_transcripts_all14.zip (2b9b31fbcca4) | 1R8sKSbG8FDYj-l0gjC_cawUOEcLYTCtd | = `training/inbox/youtube-study-2026-12-16/` |
+| ″ | manus_step2_analysis_and_synthesis.zip (fdd558c23aa3) | 1DY29CQTR8ffkRgjlec9D3iefbIPIEnUr | ″ |
+| ″ | manus_youtube_step1_14_videos_owner-upload.zip | 1LDbZhJULjIhkfUmmJQvpQgOTdD4fFojE (copy; original `youtube_step1_14_videos.zip` id 1k37FRwU6DaJjyot4oxp_WiboDAQ-i_46 stays in root, owner may delete) | earlier Manus step-1 output, not yet diffed against the other zips |
+Not stored: `perplexity_ref_premaster_float.wav` (7.7 MB > connector limit) → regenerate `python3 -I training/inbox/perplexity_sound_ref_mix.py`.
+## Folder ids
+root 164ex8WMZqphDWaapnoYFGXCdb2VfdB1I · 01_INBOX 1TGZBGx2HFt6DsiyGz8YVTWK--M5Sf08W · 02_CLIENTS 1mL1Yrf1EifDt6ClH3Zkbf90wzvfnZ-qx · METASP 10VhpPzWbg4_EE1BMQEg7g-qLElYEwNux (01_brand 1ABwIZmjAqGI3PHpmKyRzjUIi-Hp89Bsx, 02_voiceovers 1qHHvbLiCgIXxYFBrdgVeskOlI_Mv0DJz → film-002 1J-qP2q7PYuoR1Xa5Nq3_7ojHS1IGiE21, 03_source-assets 1WeQwVs6QBO8hIwwua01b63dKB9YZCo4Y, 04_deliveries 1d7fhf24lYGXKPFVyMqzmV7cILbpPjW7w → film-002 1hKS_ovJq4dTH8SHvehAK88ff85AWOgmV) · 03_REFERENCE_LIBRARY 1bt046RqUq90NUNLhPIxHY8OM1Sk7b2KW (videos-to-reverse-engineer 16wVMYLPvA3BeqML0Fhlnloi6Ybs-3B1Y, audio-references 1WOYZqmtKLYrZ-shkSqSCEMC4gbR34YB3, tutorial-studies 1ESSIftzXncyeDQ-C8BQiO_JQBOQWmLW1, research-exports 1PdgHfdlBgr6iJBHWXuKCjOMGbcmvTLxj) · 04_ARCHIVE 1LZs6XncxxTLjAWGWPDvJz3zevX_8eTiT.
+## Procedures
+- **Inbox triage (every session start):** `search_files parentId='1TGZBGx2HFt6DsiyGz8YVTWK--M5Sf08W'` → for each file: identify (download+inspect), move (`update_file parentId` if movable, else `copy_file` into place) to the right folder, rename to the convention `<client>_<project>_<what>_<variant>_<aspect>_<length>.<ext>`, add a row above + `drive_map.json`, append a line to `01_INBOX/_processed-log.txt`, text-ify anything the agent needs (store in git under `training/inbox/`).
+- **New client:** create `02_CLIENTS/<Name>/{01_brand,02_voiceovers,03_source-assets,04_deliveries}`, add `memory/brands/<name>.md`, rows here.
+- **After every delivered film:** upload the light mp4 to `04_deliveries/<film>/`, VO takes to `02_voiceovers/<film>/`, rows here. Upload trick: copy file to the scratchpad, `base64Content: "sha256:<hex>:<abs path>"`, `disableConversionToGoogleType:true`; limit ≈ 7.5 MB per call.

@@ -1,0 +1,39 @@
+{
+ "root": "164ex8WMZqphDWaapnoYFGXCdb2VfdB1I",
+ "updated": "2026-12-17",
+ "folders": {
+  "01_INBOX": "1TGZBGx2HFt6DsiyGz8YVTWK--M5Sf08W",
+  "02_CLIENTS": "1mL1Yrf1EifDt6ClH3Zkbf90wzvfnZ-qx",
+  "02_CLIENTS/METASP-Construcoes": "10VhpPzWbg4_EE1BMQEg7g-qLElYEwNux",
+  "METASP/01_brand": "1ABwIZmjAqGI3PHpmKyRzjUIi-Hp89Bsx",
+  "METASP/02_voiceovers": "1qHHvbLiCgIXxYFBrdgVeskOlI_Mv0DJz",
+  "METASP/02_voiceovers/film-002_architecture": "1J-qP2q7PYuoR1Xa5Nq3_7ojHS1IGiE21",
+  "METASP/03_source-assets": "1WeQwVs6QBO8hIwwua01b63dKB9YZCo4Y",
+  "METASP/04_deliveries": "1d7fhf24lYGXKPFVyMqzmV7cILbpPjW7w",
+  "METASP/04_deliveries/film-002_architecture": "1hKS_ovJq4dTH8SHvehAK88ff85AWOgmV",
+  "03_REFERENCE_LIBRARY": "1bt046RqUq90NUNLhPIxHY8OM1Sk7b2KW",
+  "REF/videos-to-reverse-engineer": "16wVMYLPvA3BeqML0Fhlnloi6Ybs-3B1Y",
+  "REF/audio-references": "1WOYZqmtKLYrZ-shkSqSCEMC4gbR34YB3",
+  "REF/tutorial-studies": "1ESSIftzXncyeDQ-C8BQiO_JQBOQWmLW1",
+  "REF/research-exports": "1PdgHfdlBgr6iJBHWXuKCjOMGbcmvTLxj",
+  "04_ARCHIVE": "1LZs6XncxxTLjAWGWPDvJz3zevX_8eTiT"
+ },
+ "files": {
+  "vo_keren": "1zL5274R20zTDS1-qPnCoAdNdVe9DxJUn",
+  "vo_matheus": "1AuR4t_zPLmacZQ0VFd9rPe4qZxtMUzFb",
+  "vo_raquel": "1S62lHINFrXP-nBaQjrHTTzliysBFb-MS",
+  "film002_keren": "15YPWAprpEIU60ajlXoUrOqXtrSiFTL63",
+  "film002_matheus": "1ClDEneColJOL23qtiRosHcedfAwREhO0",
+  "film002_raquel": "1yWU5dAbZkpExCUWeGZt_f-FkQyKi9J2O",
+  "ref_highlevel_events": "10FbDKYVlofSRJ3V6HuJC_rqH345VagCa",
+  "perplexity_ref_master": "1x9NMvJmXokY3D5n_vg02XTwGJd_f2p5x",
+  "logo_original": "1B8jZjw2gHj5OIgV2GmopH4pUKbIS9Faz",
+  "logo_original_source_id": "1ocrup0IZUZsG9u32pfSdWnSH0eXobwun",
+  "logo_mark": "1c9qVhiLaS4_xskm_UT67v9MGd9dumZTl",
+  "logo_wordmark": "1NXCNk2LxRXhuP-taZ_jX2Hc8TgXnLzcx",
+  "manus_step1": "1R8sKSbG8FDYj-l0gjC_cawUOEcLYTCtd",
+  "manus_step2": "1DY29CQTR8ffkRgjlec9D3iefbIPIEnUr",
+  "manus_owner_upload_copy": "1LDbZhJULjIhkfUmmJQvpQgOTdD4fFojE",
+  "readme": "1GAzLcxcViSSMsFKPCJcNezN2VWFv7VRx"
+ }
+}
