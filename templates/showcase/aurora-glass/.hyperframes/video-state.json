@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "historyId": "87fe5161-896d-4a43-9363-46661a495b7c",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/manrope-latin-wght-normal.woff2": {
+      "hash": "8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e",
+      "content": "/root/.cache/hyperframes/history/87fe5161-896d-4a43-9363-46661a495b7c/blobs/8c/8c2def024c1bf31aacf3624ae3c4d701269b4ec3dc765c04830839f0d36b2d9e"
+    },
+    "assets/fonts/sora-latin-ext-wght-normal.woff2": {
+      "hash": "c163c536f68befd99a83d4f17e8b88030e7f54229688a45c44f70c7149db7385",
+      "content": "/root/.cache/hyperframes/history/87fe5161-896d-4a43-9363-46661a495b7c/blobs/c1/c163c536f68befd99a83d4f17e8b88030e7f54229688a45c44f70c7149db7385"
+    },
+    "assets/fonts/sora-latin-wght-normal.woff2": {
+      "hash": "fa26406eeda9a3c6ec3d9ea8813c3045d6dc755e30c716d5c094e8ef43be5a7f",
+      "content": "/root/.cache/hyperframes/history/87fe5161-896d-4a43-9363-46661a495b7c/blobs/fa/fa26406eeda9a3c6ec3d9ea8813c3045d6dc755e30c716d5c094e8ef43be5a7f"
+    },
+    "hyperframes.json": {
+      "hash": "4a9ff82c0412085f1c85e7985c21d8edcae5217c067e13b6e5fced1fa622a5e9",
+      "content": "/root/.cache/hyperframes/history/87fe5161-896d-4a43-9363-46661a495b7c/blobs/4a/4a9ff82c0412085f1c85e7985c21d8edcae5217c067e13b6e5fced1fa622a5e9"
+    },
+    "index.html": {
+      "hash": "9e020443524e54cc89816461f679b5ffcfd589e5c5978e760a8a0ea4f232a8e7",
+      "content": "/root/.cache/hyperframes/history/87fe5161-896d-4a43-9363-46661a495b7c/blobs/9e/9e020443524e54cc89816461f679b5ffcfd589e5c5978e760a8a0ea4f232a8e7"
+    },
+    "kit.js": {
+      "hash": "73e0dd9953ddb9691ea1f2ef44026d70cf8e130c5faa0210e7f5073b92eef271",
+      "content": "/root/.cache/hyperframes/history/87fe5161-896d-4a43-9363-46661a495b7c/blobs/73/73e0dd9953ddb9691ea1f2ef44026d70cf8e130c5faa0210e7f5073b92eef271"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "25e5a88a-c1f4-4bb1-be2c-c919fd40c4c4"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "25e5a88a-c1f4-4bb1-be2c-c919fd40c4c4",
+        "scope": "project",
+        "report": "/home/user/video/templates/showcase/aurora-glass/.hyperframes/artifacts/checks/25e5a88a-c1f4-4bb1-be2c-c919fd40c4c4.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797550024588,
+        "contentHash": "d03b7ed9d2e2540d52cc06344000b9c922fbbc78d6db1bfc5559aa072ded0467",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-6"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-0",
+        "image": "/tmp/claude-0/s/664154073996/scratchpad/sc/aurora-glass/frame-00-at-0.9s.png",
+        "time": 0.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797550035435,
+        "contentHash": "9e7f0a8a1ba4361c83160ba8f1e59dca4065a2ae7b5ddd57adf717a961f49f97",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-1",
+        "image": "/tmp/claude-0/s/664154073996/scratchpad/sc/aurora-glass/frame-01-at-2.2s.png",
+        "time": 2.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797550035436,
+        "contentHash": "039e141cb20ea237a49c19423465c37638fc0cb71f13d5e0ede5715bd4da4b09",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-2",
+        "image": "/tmp/claude-0/s/664154073996/scratchpad/sc/aurora-glass/frame-02-at-4.6s.png",
+        "time": 4.6,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797550035436,
+        "contentHash": "1501f6c3a0a85a7e9741bea549a2759bd6abd07f39823d34ef87e7ed956e9944",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-3",
+        "image": "/tmp/claude-0/s/664154073996/scratchpad/sc/aurora-glass/frame-03-at-5.8s.png",
+        "time": 5.8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797550035436,
+        "contentHash": "f4d0417db4f6c5d3b78ec7a8ecfe1470265cce7852e68411ece6e0bb3e0af1ee",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-4",
+        "image": "/tmp/claude-0/s/664154073996/scratchpad/sc/aurora-glass/frame-04-at-8.2s.png",
+        "time": 8.2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797550035436,
+        "contentHash": "d6bb1f8d7aa490937b5442eaf64a57929f3b6adb8dffc7fe0244cb5b4ff8a2ef",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-5",
+        "image": "/tmp/claude-0/s/664154073996/scratchpad/sc/aurora-glass/frame-05-at-9.9s.png",
+        "time": 9.9,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797550035436,
+        "contentHash": "7131ab4a8d37be997d386e83512a1d3f599b48fb5d65b1210106293e13b89ca9",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "8ae74e2e-4bdb-4ee1-9af7-f96237af2030-6",
+        "image": "/tmp/claude-0/s/664154073996/scratchpad/sc/aurora-glass/frame-06-at-10.15s.png",
+        "time": 10.15,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797550035436,
+        "contentHash": "f1c7c39a39a52f8a9c8f22206d95b8c5a631eafae2a178613077395283ccf9c0",
+        "revision": null,
+        "inputFingerprint": "793767a6ab8d9b2e3ca9af732711327e122ddfc1133e8dea89596fbc83c25276",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}

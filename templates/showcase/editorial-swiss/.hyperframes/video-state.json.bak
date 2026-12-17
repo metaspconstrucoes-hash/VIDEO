@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "historyId": "219a17ff-27ff-43bd-b896-bb04b5b3ebab",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/fonts/inter-latin-ext-wght-normal.woff2": {
+      "hash": "8bfb02595f5ea5b0869793008207c2b3cd9f8bebb4760c53f761c23c5d80b110",
+      "content": "/root/.cache/hyperframes/history/219a17ff-27ff-43bd-b896-bb04b5b3ebab/blobs/8b/8bfb02595f5ea5b0869793008207c2b3cd9f8bebb4760c53f761c23c5d80b110"
+    },
+    "assets/fonts/inter-latin-wght-normal.woff2": {
+      "hash": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90",
+      "content": "/root/.cache/hyperframes/history/219a17ff-27ff-43bd-b896-bb04b5b3ebab/blobs/76/7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90"
+    },
+    "assets/fonts/playfair-display-latin-wght-normal.woff2": {
+      "hash": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2",
+      "content": "/root/.cache/hyperframes/history/219a17ff-27ff-43bd-b896-bb04b5b3ebab/blobs/e0/e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
+    },
+    "hyperframes.json": {
+      "hash": "4a9ff82c0412085f1c85e7985c21d8edcae5217c067e13b6e5fced1fa622a5e9",
+      "content": "/root/.cache/hyperframes/history/219a17ff-27ff-43bd-b896-bb04b5b3ebab/blobs/4a/4a9ff82c0412085f1c85e7985c21d8edcae5217c067e13b6e5fced1fa622a5e9"
+    },
+    "index.html": {
+      "hash": "28c0d9ea59696628ae385d39bddb2092f94dde5b41bd7b4d303a9d39be4fc84d",
+      "content": "/root/.cache/hyperframes/history/219a17ff-27ff-43bd-b896-bb04b5b3ebab/blobs/28/28c0d9ea59696628ae385d39bddb2092f94dde5b41bd7b4d303a9d39be4fc84d"
+    },
+    "kit.js": {
+      "hash": "73e0dd9953ddb9691ea1f2ef44026d70cf8e130c5faa0210e7f5073b92eef271",
+      "content": "/root/.cache/hyperframes/history/219a17ff-27ff-43bd-b896-bb04b5b3ebab/blobs/73/73e0dd9953ddb9691ea1f2ef44026d70cf8e130c5faa0210e7f5073b92eef271"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "9f32a762-e412-4eba-b54a-279e765cd88b"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "9f32a762-e412-4eba-b54a-279e765cd88b",
+        "scope": "project",
+        "report": "/home/user/video/templates/showcase/editorial-swiss/.hyperframes/artifacts/checks/9f32a762-e412-4eba-b54a-279e765cd88b.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797550114117,
+        "contentHash": "0e96a3af903f8a47c254e855af2f795d94053bbd1bf3b21a9643358a96eda2e6",
+        "revision": null,
+        "inputFingerprint": "262f72e4ceacb0c333955a59c1c097f92bfe71fd0a5fd86365ba3e21d564517c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}

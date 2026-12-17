@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="kit.js"></script>
+<style>
+@font-face{font-family:'Bebas Neue';font-weight:400;font-display:block;src:url('assets/fonts/bebas-neue-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Bebas Neue';font-weight:400;font-display:block;src:url('assets/fonts/bebas-neue-latin-ext-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-weight:300 700;font-display:block;src:url('assets/fonts/space-grotesk-latin-wght-normal.woff2') format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#f4efe6}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#f4efe6;font-family:'Space Grotesk',sans-serif;color:#111}
+.scene{position:absolute;inset:0;overflow:hidden}
+.bf{font-family:'Bebas Neue',sans-serif;font-weight:400;line-height:.86;letter-spacing:.005em}
+.blk{position:absolute;left:70px;padding:10px 34px 0;border:6px solid #111;box-shadow:14px 14px 0 #111;transform-origin:left center}
+.tape{position:absolute;left:-200px;width:1500px;height:104px;background:#111;color:#ffe600;overflow:hidden;display:flex;align-items:center;white-space:nowrap;font-family:'Bebas Neue';font-size:64px;letter-spacing:.06em}
+.tape span{display:inline-block;padding-right:50px}
+.sticker{position:absolute;width:330px;height:330px;border-radius:50%;background:#ffe600;border:6px solid #111;box-shadow:10px 10px 0 #111;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Bebas Neue';font-size:84px;line-height:.9}
+.card{position:absolute;width:420px;height:560px;border:6px solid #111;box-shadow:14px 14px 0 #111;overflow:hidden}
+.card i{position:absolute;display:block}
+.card b{position:absolute;left:24px;bottom:22px;font-family:'Bebas Neue';font-weight:400;font-size:88px;line-height:1;color:#111;background:#fff;padding:8px 20px 0;border:5px solid #111}
+.btn{position:absolute;left:70px;width:940px;height:150px;background:#111;color:#ffe600;font-family:'Bebas Neue';font-size:104px;display:flex;align-items:center;justify-content:center;gap:30px;box-shadow:14px 14px 0 #ffe600}
+.wipe{position:absolute;left:-20px;width:1120px;height:1960px;top:-20px}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="9.4" data-width="1080" data-height="1920">
+
+<div id="sA" class="scene clip" data-start="0" data-duration="3.1" data-track-index="1" style="background:#ffe600">
+  <div class="tape" id="tp1" style="top:150px;transform:rotate(-4deg)"><span id="tr1">TUDO NA LOJA ● SÓ ESTE FIM DE SEMANA ● TUDO NA LOJA ● SÓ ESTE FIM DE SEMANA ● TUDO NA LOJA ● SÓ ESTE FIM DE SEMANA ●</span></div>
+  <div class="blk bf" id="w1" style="top:390px;font-size:300px;background:#fff">SÓ</div>
+  <div class="blk bf" id="w2" style="top:670px;font-size:300px;background:#ff3b1f;color:#fff">ESTE</div>
+  <div class="blk bf" id="w3" style="top:950px;font-size:300px;background:#111;color:#ffe600;box-shadow:14px 14px 0 #2b4bff">FIM DE</div>
+  <div class="blk bf" id="w4" style="top:1230px;font-size:300px;background:#2b4bff;color:#fff">SEMANA</div>
+  <div class="tape" id="tp2" style="top:1700px;transform:rotate(3deg);background:#ff3b1f;color:#fff"><span id="tr2">OFERTAS ● OFERTAS ● OFERTAS ● OFERTAS ● OFERTAS ● OFERTAS ● OFERTAS ● OFERTAS ● OFERTAS ● OFERTAS ●</span></div>
+</div>
+
+<div id="sB" class="scene clip" data-start="2.8" data-duration="3.4" data-track-index="2" style="background:#ff3b1f">
+  <div class="bf" id="off" style="position:absolute;left:0;width:1080px;text-align:center;top:360px;font-size:600px;color:#111;text-shadow:22px 22px 0 #fff;letter-spacing:-.02em"><span id="offn">−0</span><span style="font-size:370px">%</span></div>
+  <div class="bf" id="t1" style="position:absolute;left:0;width:1080px;text-align:center;top:1180px;font-size:150px;color:#fff;text-shadow:8px 8px 0 #111">EM TODA A LOJA</div>
+  <div class="sticker" id="st" style="left:690px;top:1450px;transform:rotate(-12deg)"><div>SÓ<br>HOJE</div></div>
+  <div class="bf" id="t2" style="position:absolute;left:70px;top:1470px;font-size:96px;color:#111;background:#fff;padding:10px 26px 0;border:6px solid #111;box-shadow:12px 12px 0 #111">MELHORES PREÇOS</div>
+</div>
+
+<div id="sC" class="scene clip" data-start="5.9" data-duration="3.5" data-track-index="3" style="background:#2b4bff">
+  <div class="bf" id="c0" style="position:absolute;left:70px;top:150px;font-size:190px;color:#ffe600;text-shadow:9px 9px 0 #111">ESCOLHA<br>O SEU</div>
+  <div class="card" id="k1" style="left:70px;top:620px;background:#ffe600;transform:rotate(-6deg)"><i style="left:60px;top:70px;width:300px;height:300px;border-radius:50%;background:#111"></i><i style="left:130px;top:140px;width:160px;height:160px;border-radius:50%;background:#ff3b1f"></i><b>7 900</b></div>
+  <div class="card" id="k2" style="left:560px;top:760px;background:#ff3b1f;transform:rotate(5deg)"><i style="left:70px;top:70px;width:280px;height:280px;background:#111;transform:rotate(12deg)"></i><i style="left:130px;top:130px;width:160px;height:160px;background:#ffe600;transform:rotate(12deg)"></i><b>4 500</b></div>
+  <div class="btn bf" id="bt" style="top:1500px"><span>COMPRE AGORA</span><span id="ar">→</span></div>
+</div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); const E = Kit.eases; const SNAP = E.snap;
+// A: hard slams, each word lands with a 3-frame squash then settles; tapes slide continuously
+tl.fromTo("#sA", { opacity: 1 }, { opacity: 1, duration: 0.01 }, 0);
+tl.fromTo("#tp1", { opacity: 0, x: -400 }, { opacity: 1, x: 0, duration: 0.5, ease: E.out }, 0);
+tl.fromTo("#tr1", { x: 0 }, { x: -1200, duration: 3.1, ease: "none" }, 0);
+tl.fromTo("#tr2", { x: -1200 }, { x: 0, duration: 3.1, ease: "none" }, 0);
+tl.fromTo("#tp2", { opacity: 0, x: 400 }, { opacity: 1, x: 0, duration: 0.5, ease: E.out }, 0.1);
+["#w1", "#w2", "#w3", "#w4"].forEach((s, i) => {
+  const t = 0.25 + i * 0.28;
+  tl.fromTo(s, { opacity: 0, x: -900, rotate: -4, scaleX: 1.25 }, { opacity: 1, x: 0, rotate: 0, scaleX: 1, duration: 0.42, ease: SNAP }, t);
+});
+tl.fromTo("#sA", { x: 0 }, { x: -1100, duration: 0.5, ease: E.in, immediateRender: false }, 2.6);
+// B
+tl.fromTo("#sB", { x: 1100 }, { x: 0, duration: 0.5, ease: E.inOut }, 2.8);
+tl.fromTo("#off", { scale: 1.5, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.55, ease: SNAP }, 3.2);
+Kit.count(tl, "#offn", 3.25, 0.9, { to: 40, prefix: "−" });
+tl.fromTo("#t1", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.45, ease: E.out }, 3.9);
+tl.fromTo("#st", { scale: 0, rotate: 60 }, { scale: 1, rotate: -12, duration: 0.55, ease: E.pop || E.out }, 4.15);
+tl.fromTo("#st", { y: 0 }, { y: -10, duration: 1.0, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 4.8);
+tl.fromTo("#t2", { opacity: 0, x: -300 }, { opacity: 1, x: 0, duration: 0.45, ease: SNAP }, 4.3);
+tl.fromTo("#sB", { y: 0 }, { y: -1980, duration: 0.55, ease: E.inOut, immediateRender: false }, 5.65);
+// C
+tl.fromTo("#sC", { y: 1980 }, { y: 0, duration: 0.55, ease: E.inOut }, 5.65);
+tl.fromTo("#c0", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.5, ease: E.out }, 6.3);
+tl.fromTo("#k1", { opacity: 0, y: 700, rotate: -22 }, { opacity: 1, y: 0, rotate: -6, duration: 0.6, ease: E.out }, 6.55);
+tl.fromTo("#k2", { opacity: 0, y: 700, rotate: 22 }, { opacity: 1, y: 0, rotate: 5, duration: 0.6, ease: E.out }, 6.75);
+tl.fromTo("#bt", { opacity: 0, y: 120 }, { opacity: 1, y: 0, duration: 0.5, ease: E.out }, 7.2);
+Kit.press(tl, "#bt", 8.1);
+tl.fromTo("#ar", { x: 0 }, { x: 24, duration: 0.5, ease: E.inOut, yoyo: true, repeat: 3, immediateRender: false }, 7.7);
+window.__timelines["main"] = tl;
+</script></body></html>

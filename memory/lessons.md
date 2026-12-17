@@ -90,3 +90,9 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 - `toolkit/build.py` spec→HyperFrames works for 12 niches; condensed display fonts need `display_scale` 1.2–1.45 or they look small; anchor content at top 0.20–0.27H or the lower half looks empty.
 - SFX placement: whoosh/swish/impact PEAK on the visual time (sfx_kit returns peak_t); ticks start 12 ms early; riser END on the hit. All sfx_kit centroids ≥ 1.4 kHz (phone-safe). Unverified by ear — only by measurement.
 - Known weak: impact uses tanh (some saturation, centroid 4 kHz) — review before relying on it.
+
+## 2026-12-17 — Showcase templates + Blender (owner asked for top-tier, varied, non-AI-looking motion)
+- Distinct art direction per template (not one layout re-skinned): blueprint / noir-luxe / brutal-pop / aurora-glass / editorial-swiss in `templates/showcase/`. What kept them from looking generic: one strong idea each (drawn plan; arch + gold hairline; hard offset shadows; 3D frosted glass; oversized type + italic serif accent), real type hierarchy, restrained palettes, transitions that belong to the style (window-open, clip wipe, colour slide).
+- `bpy` installs from PyPI under Python 3.11 (`uv venv --python 3.11`); headless Cycles CPU works: 720×1280 @28 spl ≈ 18 s/frame on 4 cores. Sky type enum is MULTIPLE_SCATTERING in Blender 5 (no NISHITA); `aerosol_density` not `dust_density`. Emissive planes behind glass read well as lit interiors; keep emission ≈1 or interiors blow out.
+- HyperFrames `check` errors to avoid: animating `left`/`letterSpacing` (use x/scale), `background-clip:text` on a parent whose children are inline-block (apply the gradient to the children), text wider than its box (%-glyph overflow).
+- Glyph gaps: Bebas/Space Grotesk lack ✺ — use ● or draw shapes.

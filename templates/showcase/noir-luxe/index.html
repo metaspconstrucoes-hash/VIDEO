@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="kit.js"></script>
+<style>
+@font-face{font-family:'DM Serif Display';font-weight:400;font-display:block;src:url('assets/fonts/dm-serif-display-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'DM Serif Display';font-weight:400;font-display:block;src:url('assets/fonts/dm-serif-display-latin-ext-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:100 900;font-display:block;src:url('assets/fonts/inter-latin-wght-normal.woff2') format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050505}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(900px 1100px at 50% 40%,#17130c,#070606 60%,#000);font-family:'Inter',sans-serif;color:#efe6d3}
+.scene{position:absolute;inset:0}
+.gold{background:linear-gradient(100deg,#8a6a2c 0%,#e9cf93 28%,#b58a3a 50%,#f4e3b3 72%,#8a6a2c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cap{font-weight:500;font-size:24px;letter-spacing:.42em;text-transform:uppercase;color:#bda26a}
+.serif{font-family:'DM Serif Display',serif;font-weight:400}
+.vline{position:absolute;left:539px;width:2px;background:linear-gradient(#bda26a,rgba(189,162,106,0));transform-origin:top}
+.t{position:absolute;left:0;width:1080px;text-align:center}
+.t .w{display:inline-block}
+.arch{position:absolute;left:150px;width:780px;top:330px;height:1150px;border-radius:390px 390px 0 0;overflow:hidden;clip-path:inset(100% 0 0 0)}
+.arch img{position:absolute;left:-12%;top:0;width:124%;height:100%;object-fit:cover}
+.arch:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.5))}
+.ring{position:absolute;left:122px;width:836px;top:302px;height:1206px;border-radius:418px 418px 0 0;border:1.5px solid rgba(189,162,106,.7);border-bottom:none;opacity:0}
+.facts{position:absolute;left:150px;width:780px;top:1560px;display:flex;justify-content:space-between;text-align:center}
+.facts div{flex:1;border-left:1px solid rgba(189,162,106,.4)}.facts div:first-child{border:none}
+.facts b{display:block;font-family:'DM Serif Display';font-weight:400;font-size:84px;line-height:1.1;color:#f4e3b3}
+.facts u{text-decoration:none;font-size:20px;letter-spacing:.3em;text-transform:uppercase;color:#a89260}
+.frame{position:absolute;inset:36px;border:1px solid rgba(189,162,106,.35);opacity:0}
+.sweep{position:absolute;top:0;bottom:0;width:260px;left:0;background:linear-gradient(100deg,transparent,rgba(255,244,214,.55),transparent);mix-blend-mode:overlay;transform:skewX(-14deg)}
+.cta{position:absolute;left:0;width:1080px;text-align:center;font-weight:500;font-size:34px;letter-spacing:.34em;text-transform:uppercase;color:#f4e3b3}
+.ul{position:absolute;left:290px;width:500px;height:2px;background:#bda26a;transform-origin:left;transform:scaleX(0)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1920">
+<div class="frame" id="frame"></div>
+
+<div id="sA" class="scene clip" data-start="0" data-duration="4.2" data-track-index="1">
+  <div class="vline" id="vl" style="top:360px;height:420px"></div>
+  <div class="t cap" id="a1" style="top:830px">Residência</div>
+  <div class="t serif gold" id="a2" style="top:900px;font-size:200px;line-height:1.02;letter-spacing:-.02em"><span class="w">Aurora</span></div>
+  <div class="t cap" id="a3" style="top:1170px;font-size:22px;color:#8d7a4f">Lubango · Huíla · Angola</div>
+  <div class="sweep" id="sw1"></div>
+</div>
+
+<div id="sB" class="scene clip" data-start="3.5" data-duration="4.6" data-track-index="2">
+  <div class="ring" id="ring"></div>
+  <div class="arch" id="arch"><img id="himg" src="assets/hero.jpg"/></div>
+  <div class="t cap" id="b0" style="top:196px">Uma coleção privada</div>
+  <div class="facts" id="facts"><div><b id="f1">0</b><u>Quartos</u></div><div><b id="f2">0</b><u>m² cobertos</u></div><div><b id="f3">0</b><u>Piscina</u></div></div>
+</div>
+
+<div id="sC" class="scene clip" data-start="7.6" data-duration="4.4" data-track-index="3">
+  <div class="t cap" id="c1" style="top:640px">A partir de</div>
+  <div class="t serif gold" id="c2" style="top:720px;font-size:236px;line-height:1;letter-spacing:-.03em">185</div>
+  <div class="t cap" id="c3" style="top:990px;font-size:30px;color:#e9cf93">milhões de Kwanzas</div>
+  <div class="ul" id="ul1" style="top:1180px"></div>
+  <div class="cta" id="c4" style="top:1230px">Marcar visita privada</div>
+  <div class="t cap" id="c5" style="top:1700px;font-size:20px;color:#8d7a4f">WhatsApp +244 000 000 000</div>
+</div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true }); const E = Kit.eases;
+tl.fromTo("#frame", { opacity: 0 }, { opacity: 1, duration: 1.2, ease: E.out }, 0.2);
+// A
+tl.fromTo("#vl", { scaleY: 0 }, { scaleY: 1, duration: 1.3, ease: E.inOut }, 0.1);
+tl.fromTo("#a1", { opacity: 0, scaleX: 1.35 }, { opacity: 1, scaleX: 1, duration: 1.6, ease: E.out }, 0.9);
+tl.fromTo("#a2", { opacity: 0, filter: "blur(22px)", y: 24, scale: 1.04 }, { opacity: 1, filter: "blur(0px)", y: 0, scale: 1, duration: 1.5, ease: E.out }, 1.2);
+tl.fromTo("#sw1", { x: -300 }, { x: 1400, duration: 1.4, ease: E.inOut }, 2.0);
+tl.fromTo("#a3", { opacity: 0 }, { opacity: 1, duration: 0.9, ease: E.out }, 2.1);
+tl.fromTo("#sA", { opacity: 1, y: 0 }, { opacity: 0, y: -60, filter: "blur(12px)", duration: 0.7, ease: E.in, immediateRender: false }, 3.5);
+// B
+tl.fromTo("#arch", { clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0% 0 0 0)", duration: 1.5, ease: E.inOut }, 3.5);
+tl.fromTo("#himg", { scale: 1.35, y: 80 }, { scale: 1.02, y: 0, duration: 4.6, ease: E.out }, 3.5);
+tl.fromTo("#ring", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 1.4, ease: E.out }, 4.1);
+tl.fromTo("#b0", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.9, ease: E.out }, 4.5);
+tl.fromTo("#facts", { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 0.9, ease: E.out }, 5.0);
+Kit.count(tl, "#f1", 5.1, 1.0, { to: 5 }); Kit.count(tl, "#f2", 5.1, 1.4, { to: 620 }); Kit.count(tl, "#f3", 5.1, 1.0, { to: 1 });
+tl.fromTo("#sB", { opacity: 1, scale: 1 }, { opacity: 0, scale: 1.04, filter: "blur(14px)", duration: 0.7, ease: E.in, immediateRender: false }, 7.4);
+// C
+tl.fromTo("#c1", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: E.out }, 7.8);
+tl.fromTo("#c2", { opacity: 0, y: 50, filter: "blur(16px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.2, ease: E.out }, 8.0);
+Kit.count(tl, "#c2", 8.0, 1.6, { to: 185 });
+tl.fromTo("#c3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: E.out }, 8.9);
+tl.fromTo("#ul1", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: E.inOut }, 9.5);
+tl.fromTo("#c4", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.8, ease: E.out }, 9.7);
+tl.fromTo("#c5", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: E.out }, 10.3);
+window.__timelines["main"] = tl;
+</script></body></html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="kit.js"></script>
+<style>
+@font-face{font-family:'Space Grotesk';font-weight:300 700;font-display:block;src:url('assets/fonts/space-grotesk-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-weight:300 700;font-display:block;src:url('assets/fonts/space-grotesk-latin-ext-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:100 900;font-display:block;src:url('assets/fonts/inter-latin-wght-normal.woff2') format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#071a30}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0a2540;font-family:'Space Grotesk',sans-serif;color:#dff3ff}
+.grid{position:absolute;inset:0;background:
+ linear-gradient(rgba(120,200,255,.07) 1px,transparent 1px) 0 0/54px 54px,
+ linear-gradient(90deg,rgba(120,200,255,.07) 1px,transparent 1px) 0 0/54px 54px,
+ linear-gradient(rgba(120,200,255,.16) 1px,transparent 1px) 0 0/270px 270px,
+ linear-gradient(90deg,rgba(120,200,255,.16) 1px,transparent 1px) 0 0/270px 270px,
+ radial-gradient(1200px 900px at 50% 45%,#0f3a66,#0a2540 55%,#06182d)}
+svg{position:absolute;overflow:visible}
+.ln{fill:none;stroke:#8fd8ff;stroke-width:3;stroke-linecap:square;stroke-linejoin:miter}
+.th{stroke-width:7;stroke:#e9f8ff}
+.dm{fill:none;stroke:#59b8f0;stroke-width:1.6}
+.tx{font-family:'Space Grotesk';font-weight:500;font-size:22px;fill:#7fcfff;letter-spacing:.08em}
+.mono{position:absolute;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:23px;color:#7fcfff}
+.scene{position:absolute;inset:0}
+.vid{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.frame{position:absolute;inset:0;overflow:hidden;clip-path:inset(50% 50% 50% 50% round 24px)}
+.frame video{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.scrim{position:absolute;left:0;right:0;bottom:0;height:900px;background:linear-gradient(180deg,rgba(4,16,32,0),rgba(4,16,32,.88) 70%)}
+.tag{position:absolute;left:70px;top:118px;font-size:24px;letter-spacing:.2em;text-transform:uppercase;color:#e9f8ff}
+.cross{position:absolute;width:44px;height:44px}.cross:before,.cross:after{content:"";position:absolute;background:#9fe0ff}.cross:before{left:21px;top:0;width:2px;height:44px}.cross:after{top:21px;left:0;height:2px;width:44px}
+.spec{position:absolute;left:70px;right:70px;display:flex;align-items:baseline;justify-content:space-between;border-top:2px solid rgba(159,224,255,.55);padding-top:22px}
+.spec b{font-weight:600;font-size:92px;letter-spacing:-.03em;color:#fff}.spec u{text-decoration:none;font-weight:500;font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:#9fe0ff}
+.mask{display:block;overflow:hidden;line-height:1.02}.mask>span{display:block}
+.h{position:absolute;left:70px;right:70px;font-weight:600;font-size:170px;letter-spacing:-.05em;line-height:.98;color:#fff}
+.btn{position:absolute;left:70px;height:130px;width:600px;border:3px solid #9fe0ff;display:flex;align-items:center;justify-content:space-between;padding:0 44px;overflow:hidden;font-weight:600;font-size:40px;letter-spacing:.1em;text-transform:uppercase;color:#e9f8ff}
+.btn .fill{position:absolute;inset:0;background:#9fe0ff;transform-origin:left;transform:scaleX(0)}
+.btn span{position:relative}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="13" data-width="1080" data-height="1920">
+
+<!-- A · PLAN (0–4.0) -->
+<div id="sA" class="scene clip" data-start="0" data-duration="4.4" data-track-index="1">
+  <div class="grid" id="gridA"></div>
+  <div class="mono" id="m1" style="left:70px;top:118px">Proj. Nº 014 — Moradia T4</div>
+  <div class="mono" id="m2" style="right:70px;top:118px">Esc. 1:100</div>
+  <svg id="plan" viewBox="0 0 880 760" style="left:100px;top:520px;width:880px;height:760px">
+    <path class="ln th" pathLength="1" d="M20 20H860V740H20Z"/>
+    <path class="ln th" pathLength="1" d="M20 380H380M470 380H860"/>
+    <path class="ln th" pathLength="1" d="M520 20V380"/>
+    <path class="ln th" pathLength="1" d="M300 380V740"/>
+    <path class="ln" pathLength="1" d="M380 380A90 90 0 0 1 470 380"/>
+    <path class="ln" pathLength="1" d="M300 560H20M300 560V470"/>
+    <path class="ln" pathLength="1" d="M620 740V640H860"/>
+    <path class="ln" pathLength="1" d="M140 20V130M240 20V130M340 20V130" style="stroke-dasharray:6 8"/>
+    <rect class="ln" pathLength="1" x="580" y="460" width="240" height="120"/>
+    <path class="ln" pathLength="1" d="M580 520H820M700 460V580"/>
+    <path class="dm" pathLength="1" d="M20 -34H860M20 -48V-20M860 -48V-20"/>
+    <text class="tx" x="440" y="-48" text-anchor="middle">16,00 m</text>
+    <path class="dm" pathLength="1" d="M-40 20V740M-54 20H-26M-54 740H-26"/>
+    <text class="tx" transform="translate(-60 380) rotate(-90)" text-anchor="middle">14,40 m</text>
+    <text class="tx" x="130" y="220">SALA</text><text class="tx" x="640" y="215">SUÍTE</text><text class="tx" x="130" y="660">COZINHA</text><text class="tx" x="400" y="560">PISCINA</text>
+  </svg>
+  <div class="mono" id="m3" style="left:70px;bottom:150px;font-size:30px;color:#e9f8ff;letter-spacing:.2em">Do desenho<br>à chave</div>
+  <div class="mono" id="m4" style="right:70px;bottom:150px;text-align:right">METASP Construções<br>Lubango · Huíla</div>
+</div>
+
+<!-- B · RENDER (3.6–9.4) -->
+<div id="sB" class="scene clip" data-start="3.6" data-duration="6.0" data-track-index="2">
+  <div class="frame" id="frameB">
+    <video id="vid" src="assets/villa.mp4" muted playsinline data-start="0" data-duration="6.0" data-track-index="0"></video>
+    <div class="scrim"></div>
+  </div>
+  <div class="cross" id="c1" style="left:50px;top:98px"></div><div class="cross" id="c2" style="right:50px;top:98px"></div>
+  <div class="mono tag" id="tagB">Render 01 · Vista nocturna</div>
+  <div class="spec" id="sp1" style="top:1380px"><u>Área coberta</u><b id="n1">0</b></div>
+  <div class="spec" id="sp2" style="top:1520px"><u>Suítes</u><b id="n2">0</b></div>
+  <div class="spec" id="sp3" style="top:1660px"><u>Prazo (meses)</u><b id="n3">0</b></div>
+</div>
+
+<!-- C · CTA (9.0–13) -->
+<div id="sC" class="scene clip" data-start="9.0" data-duration="4.0" data-track-index="3">
+  <div class="grid" id="gridC"></div>
+  <div class="h" style="top:560px"><span class="mask"><span id="h1">Do desenho</span></span><span class="mask"><span id="h2">à chave.</span></span></div>
+  <div class="mono" id="sub" style="left:70px;top:1010px;font-size:30px;color:#9fe0ff;letter-spacing:.14em">Projecto · Obra · Acabamentos</div>
+  <div class="btn" id="btn" style="top:1180px"><div class="fill" id="bfill"></div><span id="bt">Pedir orçamento</span><span id="ba">→</span></div>
+  <div class="mono" id="foot" style="left:70px;bottom:150px">WhatsApp +244 000 000 000 · @metasp</div>
+</div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const E = Kit.eases, I = { immediateRender: false };
+// --- A: plan draws itself, dimensions last
+const paths = document.querySelectorAll("#plan .ln, #plan .dm");
+paths.forEach((p) => { p.style.strokeDasharray = p.style.strokeDasharray && p.style.strokeDasharray !== "none" ? p.style.strokeDasharray : "1"; });
+gsap.set("#plan .th, #plan .dm, #plan .ln:not(.th)", {});
+tl.fromTo("#sA", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 0);
+tl.fromTo("#gridA", { scale: 1.08 }, { scale: 1, duration: 4.4, ease: E.out }, 0);
+tl.fromTo("#plan .th", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.5, stagger: 0.12, ease: E.inOut }, 0.25);
+tl.fromTo("#plan .ln:not(.th)", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, stagger: 0.07, ease: E.inOut }, 1.0);
+tl.fromTo("#plan .dm", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.8, stagger: 0.12, ease: E.out }, 1.5);
+tl.fromTo("#plan .tx", { opacity: 0 }, { opacity: 1, duration: 0.5, stagger: 0.07, ease: E.out }, 1.9);
+tl.fromTo(["#m1", "#m2", "#m3", "#m4"], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.6, stagger: 0.08, ease: E.out }, 0.4);
+// plan "pushes" toward camera as the render window opens
+tl.fromTo("#plan", { scale: 1 }, { scale: 1.9, opacity: 0, filter: "blur(12px)", duration: 1.0, ease: E.in, immediateRender: false }, 3.3);
+tl.fromTo(["#m1", "#m2", "#m3", "#m4", "#gridA"], { opacity: 1 }, { opacity: 0, duration: 0.5, ease: E.in, immediateRender: false }, 3.7);
+// --- B: window opens from the centre of the plan
+tl.fromTo("#frameB", { clipPath: "inset(48% 47% 48% 47% round 24px)" }, { clipPath: "inset(0% 0% 0% 0% round 0px)", duration: 1.1, ease: E.inOut }, 3.6);
+tl.fromTo("#vid", { scale: 1.18 }, { scale: 1, duration: 6.0, ease: "none" }, 3.6);
+tl.fromTo(["#c1", "#c2", "#tagB"], { opacity: 0 }, { opacity: 1, duration: 0.4, stagger: 0.06, ease: E.out }, 4.8);
+[["#sp1", 5.6, "#n1", 420, " m²"], ["#sp2", 5.85, "#n2", 4, ""], ["#sp3", 6.1, "#n3", 14, ""]].forEach(([s, t, n, v, suf]) => {
+  tl.fromTo(s, { opacity: 0, y: 40, borderTopColor: "rgba(159,224,255,0)" }, { opacity: 1, y: 0, borderTopColor: "rgba(159,224,255,.55)", duration: 0.7, ease: E.out }, t);
+  Kit.count(tl, n, t + 0.1, 1.1, { to: v, suffix: suf });
+});
+tl.fromTo("#sB", { opacity: 1 }, { opacity: 0, filter: "blur(10px)", duration: 0.55, ease: E.in, immediateRender: false }, 9.05);
+// --- C: line-mask headline, outline button fills
+tl.fromTo("#sC", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, 9.0);
+tl.fromTo("#gridC", { scale: 1.12 }, { scale: 1, duration: 4, ease: E.out }, 9.0);
+tl.fromTo("#h1", { yPercent: 110 }, { yPercent: 0, duration: 0.9, ease: E.out }, 9.35);
+tl.fromTo("#h2", { yPercent: 110 }, { yPercent: 0, duration: 0.9, ease: E.out }, 9.5);
+tl.fromTo("#sub", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.6, ease: E.out }, 10.1);
+tl.fromTo("#btn", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: E.out }, 10.3);
+tl.fromTo("#bfill", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: E.inOut }, 11.3);
+tl.fromTo("#bt,#ba", { color: "#e9f8ff" }, { color: "#06182d", duration: 0.3, ease: "none" }, 11.55);
+tl.fromTo("#foot", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: E.out }, 10.6);
+window.__timelines["main"] = tl;
+</script></body></html>

@@ -1,0 +1,1067 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 9,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_non_transform_motion",
+        "severity": "error",
+        "message": "GSAP tween on \"#shine\" uses motion that snaps to integer device pixels: left. Layout and text-reflow properties snap during browser layout; roundProps rounds the tween value. Slow motion or an ease-out tail then stutters under the seek-by-frame capture engine. Animate transforms (x/y/scale/opacity) instead.",
+        "selector": "#shine",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "replace left with the transform equivalent (x), e.g. tl.fromTo(\"#shine\", { x: -1300 }, { x: 0, ...yourAnimation }). Transforms interpolate sub-pixel and stay smooth at any speed."
+      },
+      {
+        "code": "svg_round_cap_hidden_dash",
+        "severity": "warning",
+        "message": "<path> is hidden with stroke-dasharray 1 and stroke-dashoffset 1 on pathLength 1, but its round cap can still paint a dot at the end of the path (Chrome rounds the zero-length dash differently per curve).",
+        "selector": "#line",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Make the gap longer than the path (stroke-dasharray \"1 1.2\" with stroke-dashoffset 1.1), or keep the element visibility:hidden until its draw tween starts."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#orb\" runs from 1.4s to 4.6s, past its enclosing clip's window (0s to 3.4s), so it is still animating when the beat ends.",
+        "selector": "#orb",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 3.4s, or extend the enclosing clip's data-duration to cover 4.6s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#sA\" runs from 2.75s to 3.45s, past its enclosing clip's window (0s to 3.4s), so it is still animating when the beat ends.",
+        "selector": "#sA",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 3.4s, or extend the enclosing clip's data-duration to cover 3.45s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#dash\" runs from 4.3s to 7.9s, past its enclosing clip's window (3s to 7.3s), so it is still animating when the beat ends.",
+        "selector": "#dash",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 7.3s, or extend the enclosing clip's data-duration to cover 7.9s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#k1\" runs from 5.2s to 7.4s, past its enclosing clip's window (3s to 7.3s), so it is still animating when the beat ends.",
+        "selector": "#k1",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 7.3s, or extend the enclosing clip's data-duration to cover 7.4s."
+      },
+      {
+        "code": "gsap_tween_exceeds_duration",
+        "severity": "warning",
+        "message": "GSAP fromTo on \"#k2\" runs from 5.2s to 7.4s, past its enclosing clip's window (3s to 7.3s), so it is still animating when the beat ends.",
+        "selector": "#k2",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Finish the tween at or before 7.3s, or extend the enclosing clip's data-duration to cover 7.4s."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sA\"> is a timeline element that contains nested <div id=\"r1\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sA",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sA\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sB\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sB",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sB\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sC\"> is a timeline element that contains nested <div id=\"r4\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sC",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/aurora-glass/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sC\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 16,
+    "infoCount": 3,
+    "findings": [
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "warning",
+        "time": 10.367,
+        "selector": "#b1",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -40.01,
+          "top": 60,
+          "right": 859.99,
+          "bottom": 960,
+          "width": 900,
+          "height": 900
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 40.01
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -40.01,
+          "y": 60,
+          "width": 900,
+          "height": 900
+        },
+        "firstSeen": 0.578,
+        "lastSeen": 10.367,
+        "occurrences": 10,
+        "heldMs": 545.0000000000017,
+        "times": [
+          0.578,
+          1.733,
+          2.889,
+          4.044,
+          5.2,
+          6.356,
+          7.511,
+          8.667,
+          9.822,
+          10.367
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 10.367,
+        "selector": "#shine",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 962.7,
+          "top": 1260,
+          "right": 1137.3,
+          "bottom": 1410,
+          "width": 174.6,
+          "height": 150
+        },
+        "containerSelector": "#cta > div:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 190,
+          "top": 1260,
+          "right": 890,
+          "bottom": 1410,
+          "width": 700,
+          "height": 150
+        },
+        "overflow": {
+          "right": 247.3
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 962.7,
+          "y": 1260,
+          "width": 174.6,
+          "height": 150
+        },
+        "firstSeen": 8.667,
+        "lastSeen": 10.367,
+        "occurrences": 3,
+        "heldMs": 545.0000000000017,
+        "times": [
+          8.667,
+          9.822,
+          10.367
+        ]
+      },
+      {
+        "selector": "#hA",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 218.06,
+          "y": 1053,
+          "width": 643.86,
+          "height": 310.16
+        },
+        "time": 1.733,
+        "rect": {
+          "left": 218.06,
+          "top": 1053,
+          "right": 861.92,
+          "bottom": 1363.16,
+          "width": 643.86,
+          "height": 310.16
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Tudo num só lugar.",
+        "message": "<h1> \"Tudo num só lugar.\" is outside the safe area: TikTok (right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.733,
+        "lastSeen": 2.889,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          1.733,
+          2.889
+        ]
+      },
+      {
+        "selector": "#dash > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 676.34,
+          "y": 491.74,
+          "width": 234.79,
+          "height": 35.11
+        },
+        "time": 4.044,
+        "rect": {
+          "left": 676.34,
+          "top": 491.74,
+          "right": 911.13,
+          "bottom": 526.85,
+          "width": 234.79,
+          "height": 35.11
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Últimos 6 meses",
+        "message": "<div> \"Últimos 6 meses\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.044,
+        "lastSeen": 6.356,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.044,
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "selector": "#big",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 154.57,
+          "y": 1106.93,
+          "width": 566.59,
+          "height": 205.3
+        },
+        "time": 4.044,
+        "rect": {
+          "left": 154.57,
+          "top": 1106.93,
+          "right": 721.16,
+          "bottom": 1312.23,
+          "width": 566.59,
+          "height": 205.3
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "765 299",
+        "message": "<div> \"765 299\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.044,
+        "lastSeen": 6.356,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.044,
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "selector": "#dash > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 153.03,
+          "y": 1295.13,
+          "width": 525.4,
+          "height": 58.98
+        },
+        "time": 4.044,
+        "rect": {
+          "left": 153.03,
+          "top": 1295.13,
+          "right": 678.43,
+          "bottom": 1354.11,
+          "width": 525.4,
+          "height": 58.98
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Kz · crescimento face ao mês anterior",
+        "message": "<div> \"Kz · crescimento face ao mês anterior\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.044,
+        "lastSeen": 6.356,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.044,
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "selector": "#k1 > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 57,
+          "y": 331,
+          "width": 131.52,
+          "height": 30
+        },
+        "time": 5.2,
+        "rect": {
+          "left": 57,
+          "top": 331,
+          "right": 188.52,
+          "bottom": 361,
+          "width": 131.52,
+          "height": 30
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Clientes",
+        "message": "<small> \"Clientes\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.2,
+        "lastSeen": 6.356,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "selector": "#k1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 57,
+          "y": 353,
+          "width": 125.86,
+          "height": 116
+        },
+        "time": 5.2,
+        "rect": {
+          "left": 57,
+          "top": 353,
+          "right": 182.86,
+          "bottom": 469,
+          "width": 125.86,
+          "height": 116
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "311",
+        "message": "<div> \"311\" is outside the safe area: TikTok (left edge), Instagram Reels (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.2,
+        "lastSeen": 6.356,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "selector": "#k2 > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 797,
+          "y": 1361,
+          "width": 169.3,
+          "height": 30
+        },
+        "time": 5.2,
+        "rect": {
+          "left": 797,
+          "top": 1361,
+          "right": 966.3,
+          "bottom": 1391,
+          "width": 169.3,
+          "height": 30
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Satisfação",
+        "message": "<small> \"Satisfação\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.2,
+        "lastSeen": 6.356,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "selector": "#k2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 797,
+          "y": 1383,
+          "width": 197.34,
+          "height": 116
+        },
+        "time": 5.2,
+        "rect": {
+          "left": 797,
+          "top": 1383,
+          "right": 994.34,
+          "bottom": 1499,
+          "width": 197.34,
+          "height": 116
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "96%",
+        "message": "<div> \"96%\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.2,
+        "lastSeen": 6.356,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "selector": "#toast > i:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 206.53,
+          "y": 1585,
+          "width": 38.92,
+          "height": 60
+        },
+        "time": 6.356,
+        "rect": {
+          "left": 206.53,
+          "top": 1585,
+          "right": 245.45,
+          "bottom": 1645,
+          "width": 38.92,
+          "height": 60
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "✓",
+        "message": "<i> \"✓\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.356,
+        "lastSeen": 6.356,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.356
+        ]
+      },
+      {
+        "selector": "#toast > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 293,
+          "y": 1575.5,
+          "width": 340.17,
+          "height": 46
+        },
+        "time": 6.356,
+        "rect": {
+          "left": 293,
+          "top": 1575.5,
+          "right": 633.17,
+          "bottom": 1621.5,
+          "width": 340.17,
+          "height": 46
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Pagamento recebido",
+        "message": "<div> \"Pagamento recebido\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.356,
+        "lastSeen": 6.356,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.356
+        ]
+      },
+      {
+        "selector": "#toast > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 293,
+          "y": 1618,
+          "width": 164.41,
+          "height": 36
+        },
+        "time": 6.356,
+        "rect": {
+          "left": 293,
+          "top": 1618,
+          "right": 457.41,
+          "bottom": 1654,
+          "width": 164.41,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "agora mesmo",
+        "message": "<span> \"agora mesmo\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 6.356,
+        "lastSeen": 6.356,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.356
+        ]
+      },
+      {
+        "selector": "#hC",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 236.02,
+          "y": 546.96,
+          "width": 607.95,
+          "height": 351.15
+        },
+        "time": 7.511,
+        "rect": {
+          "left": 236.02,
+          "top": 546.96,
+          "right": 843.97,
+          "bottom": 898.11,
+          "width": 607.95,
+          "height": 351.15
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Comece hoje.",
+        "message": "<h1> \"Comece hoje.\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.511,
+        "lastSeen": 10.367,
+        "occurrences": 4,
+        "heldMs": 545.0000000000017,
+        "times": [
+          7.511,
+          8.667,
+          9.822,
+          10.367
+        ]
+      },
+      {
+        "selector": "#sC1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 293.02,
+          "y": 1030,
+          "width": 493.95,
+          "height": 52
+        },
+        "time": 8.667,
+        "rect": {
+          "left": 293.02,
+          "top": 1030,
+          "right": 786.97,
+          "bottom": 1082,
+          "width": 493.95,
+          "height": 52
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Teste grátis durante 14 dias",
+        "message": "<div> \"Teste grátis durante 14 dias\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.667,
+        "lastSeen": 10.367,
+        "occurrences": 3,
+        "heldMs": 545.0000000000017,
+        "times": [
+          8.667,
+          9.822,
+          10.367
+        ]
+      },
+      {
+        "selector": "#cta > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 351.08,
+          "y": 1307.14,
+          "width": 377.83,
+          "height": 60.81
+        },
+        "time": 8.667,
+        "rect": {
+          "left": 351.08,
+          "top": 1307.14,
+          "right": 728.91,
+          "bottom": 1367.95,
+          "width": 377.83,
+          "height": 60.81
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Começar agora",
+        "message": "<span> \"Começar agora\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.667,
+        "lastSeen": 10.367,
+        "occurrences": 3,
+        "heldMs": 545.0000000000017,
+        "times": [
+          8.667,
+          9.822,
+          10.367
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 0.578,
+        "selector": "#b2",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 497.81,
+          "top": 898.25,
+          "right": 1297.81,
+          "bottom": 1698.25,
+          "width": 800,
+          "height": 800
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 217.81
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 497.81,
+          "y": 898.25,
+          "width": 800,
+          "height": 800
+        },
+        "firstSeen": 0.578,
+        "lastSeen": 5.2,
+        "occurrences": 5,
+        "heldMs": 0,
+        "times": [
+          0.578,
+          1.733,
+          2.889,
+          4.044,
+          5.2
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 0.578,
+        "selector": "#b3",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": -198.25,
+          "top": 1298.54,
+          "right": 501.75,
+          "bottom": 1998.54,
+          "width": 700,
+          "height": 700
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 198.25,
+          "bottom": 78.54
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -198.25,
+          "y": 1298.54,
+          "width": 700,
+          "height": 700
+        },
+        "firstSeen": 0.578,
+        "lastSeen": 6.356,
+        "occurrences": 6,
+        "heldMs": 0,
+        "times": [
+          0.578,
+          1.733,
+          2.889,
+          4.044,
+          5.2,
+          6.356
+        ]
+      },
+      {
+        "code": "panel_out_of_canvas",
+        "severity": "info",
+        "time": 9.822,
+        "selector": "#shine",
+        "message": "Painted panel extends outside the composition canvas.",
+        "rect": {
+          "left": 944.67,
+          "top": 1261.81,
+          "right": 1115.04,
+          "bottom": 1408.18,
+          "width": 170.37,
+          "height": 146.37
+        },
+        "containerSelector": "#root",
+        "text": "",
+        "fixHint": "Move the panel inward, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 35.04
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 944.67,
+          "y": 1261.81,
+          "width": 170.37,
+          "height": 146.37
+        },
+        "firstSeen": 9.822,
+        "lastSeen": 10.367,
+        "occurrences": 2,
+        "heldMs": 545.0000000000017,
+        "times": [
+          9.822,
+          10.367
+        ]
+      }
+    ],
+    "duration": 10.4,
+    "samples": [
+      0.578,
+      1.733,
+      2.889,
+      4.044,
+      5.2,
+      6.356,
+      7.511,
+      8.667,
+      9.822,
+      10.367
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 19,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.578,
+      2.889,
+      5.2,
+      7.511,
+      9.822
+    ],
+    "checked": 15,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 5 text elements stay under it for 0.5 s or more, the smallest \"Últimos 6 meses\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Últimos 6 meses",
+        "selector": "#dash > div:nth-of-type(2) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 667.09,
+          "y": 615.29,
+          "width": 206.82,
+          "height": 33.11
+        },
+        "time": 3.219,
+        "times": [
+          0.867,
+          3.219,
+          4.333,
+          4.457,
+          5.695
+        ],
+        "fontPx": 18.57,
+        "floorPx": 28,
+        "seconds": 4.086,
+        "elements": [
+          {
+            "selector": "#dash > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Últimos 6 meses",
+            "fontPx": 18.57,
+            "time": 3.219,
+            "seconds": 4.086
+          },
+          {
+            "selector": "#k2 > small:nth-of-type(1)",
+            "text": "Satisfação",
+            "fontPx": 21.69,
+            "time": 4.457,
+            "seconds": 2.848
+          },
+          {
+            "selector": "#k1 > small:nth-of-type(1)",
+            "text": "Clientes",
+            "fontPx": 21.79,
+            "time": 4.333,
+            "seconds": 2.972
+          },
+          {
+            "selector": "#toast > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "agora mesmo",
+            "fontPx": 25.34,
+            "time": 5.695,
+            "seconds": 1.61
+          },
+          {
+            "selector": "#pillA > span:nth-of-type(1)",
+            "text": "Novo · 2026",
+            "fontPx": 26,
+            "time": 0.867,
+            "seconds": 2.6
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.124,
+    "samples": 84
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -26,3 +26,4 @@ Deeper vendored craft guides: `library/openmontage/skills/creative/*.md` and `me
 120 named motion techniques: `prompts/motionvideo/MOVES.md`.
 
 - `16-niches.md` — 12 niche themes + playbooks (toolkit/themes).
+- `17-mograph-editing-craft.md` — camera language, rhythm, captions, overlays, 3D assets, tracking, edit recipes.

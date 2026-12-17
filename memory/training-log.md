@@ -55,3 +55,4 @@ Scores are honest. A failure written down is worth more than a success claimed.
 - 2026-12-16 (Opus): YouTube video download refused (bot check); titles + thumbnails read. Perplexity prompt #3 written: prompts/research/perplexity-apple-style-motion-files.md (asks for actual template/SFX code files). Waiting: answer, or owner puts the 14 videos in Drive.
 - 2026-12-16: Ingested Manus study (14 transcripts, analyses, synthesis) → training/inbox/youtube-study-2026-12-16/, distilled to knowledge/15. Owner has no computer now: video files / real audio measurement deferred until owner says so. Next: build motion templates + sound upgrades from what we have (V-labelled rules), test by render.
 - 2026-12-17: Motion Kit (toolkit/) + sfx_kit/auto_sfx added; see lessons.
+- 2026-12-17: 5 showcase templates + Blender villa pipeline (see lessons).

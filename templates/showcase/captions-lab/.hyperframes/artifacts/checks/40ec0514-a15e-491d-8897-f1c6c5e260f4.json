@@ -1,0 +1,3821 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "non_deterministic_code",
+        "severity": "error",
+        "message": "Script contains `Math.random()` which produces non-deterministic output. Renders may differ between frames or runs.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/captions-lab/captions.js",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Use a seeded PRNG (e.g. a simple mulberry32) so renders are deterministic across frames."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 39,
+    "infoCount": 37,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 3.835,
+        "selector": "#cpun2o_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.72,
+          "top": 951,
+          "right": 413.3,
+          "bottom": 1077,
+          "width": 251.58,
+          "height": 126
+        },
+        "containerSelector": "#cpun2o_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 251.58,
+          "height": 126
+        },
+        "firstSeen": 3.835,
+        "lastSeen": 3.982,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          3.835,
+          3.982
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 3.835,
+        "selector": "#cpun2o_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 629.3,
+          "bottom": 1077,
+          "width": 170.33,
+          "height": 126
+        },
+        "containerSelector": "#cpun2o_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 170.33,
+          "height": 126
+        },
+        "firstSeen": 3.835,
+        "lastSeen": 3.982,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          3.835,
+          3.982
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 3.835,
+        "selector": "#cpun2o_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 674.97,
+          "top": 951,
+          "right": 918.28,
+          "bottom": 1077,
+          "width": 243.31,
+          "height": 126
+        },
+        "containerSelector": "#cpun2o_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 674.97,
+          "y": 951,
+          "width": 243.31,
+          "height": 126
+        },
+        "firstSeen": 3.835,
+        "lastSeen": 3.982,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          3.835,
+          3.982
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 5.457,
+        "selector": "#cpl26y_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 525.16,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cpl26y_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 5.457,
+        "lastSeen": 5.604,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          5.457,
+          5.604
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 5.457,
+        "selector": "#cpl26y_0 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 570.83,
+          "top": 951,
+          "right": 864.77,
+          "bottom": 1077,
+          "width": 293.94,
+          "height": 126
+        },
+        "containerSelector": "#cpl26y_1 > span:nth-of-type(2)",
+        "text": "OBRA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 570.83,
+          "y": 951,
+          "width": 293.94,
+          "height": 126
+        },
+        "firstSeen": 5.457,
+        "lastSeen": 5.604,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          5.457,
+          5.604
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 6.047,
+        "selector": "#cpl26y_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.72,
+          "top": 951,
+          "right": 413.3,
+          "bottom": 1077,
+          "width": 251.58,
+          "height": 126
+        },
+        "containerSelector": "#cpl26y_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 251.58,
+          "height": 126
+        },
+        "firstSeen": 6.047,
+        "lastSeen": 6.194,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          6.047,
+          6.194
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 6.047,
+        "selector": "#cpl26y_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 629.3,
+          "bottom": 1077,
+          "width": 170.33,
+          "height": 126
+        },
+        "containerSelector": "#cpl26y_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 170.33,
+          "height": 126
+        },
+        "firstSeen": 6.047,
+        "lastSeen": 6.194,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          6.047,
+          6.194
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 6.047,
+        "selector": "#cpl26y_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 674.97,
+          "top": 951,
+          "right": 918.28,
+          "bottom": 1077,
+          "width": 243.31,
+          "height": 126
+        },
+        "containerSelector": "#cpl26y_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 674.97,
+          "y": 951,
+          "width": 243.31,
+          "height": 126
+        },
+        "firstSeen": 6.047,
+        "lastSeen": 6.194,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          6.047,
+          6.194
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 7.669,
+        "selector": "#cpuz0a_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 192.34,
+          "top": 951,
+          "right": 502.28,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cpuz0a_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 192.34,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 7.669,
+        "lastSeen": 7.817,
+        "occurrences": 2,
+        "heldMs": 148.00000000000057,
+        "times": [
+          7.669,
+          7.817
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 8.259,
+        "selector": "#cpuz0a_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 115.97,
+          "top": 951,
+          "right": 367.55,
+          "bottom": 1077,
+          "width": 251.58,
+          "height": 126
+        },
+        "containerSelector": "#cpuz0a_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 115.97,
+          "y": 951,
+          "width": 251.58,
+          "height": 126
+        },
+        "firstSeen": 8.259,
+        "lastSeen": 8.407,
+        "occurrences": 2,
+        "heldMs": 147.9999999999997,
+        "times": [
+          8.259,
+          8.407
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 8.259,
+        "selector": "#cpuz0a_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 629.3,
+          "bottom": 1077,
+          "width": 170.33,
+          "height": 126
+        },
+        "containerSelector": "#cpuz0a_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 170.33,
+          "height": 126
+        },
+        "firstSeen": 8.259,
+        "lastSeen": 8.407,
+        "occurrences": 2,
+        "heldMs": 147.9999999999997,
+        "times": [
+          8.259,
+          8.407
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 8.259,
+        "selector": "#cpuz0a_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 720.72,
+          "top": 951,
+          "right": 964.03,
+          "bottom": 1077,
+          "width": 243.31,
+          "height": 126
+        },
+        "containerSelector": "#cpuz0a_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 720.72,
+          "y": 951,
+          "width": 243.31,
+          "height": 126
+        },
+        "firstSeen": 8.259,
+        "lastSeen": 8.407,
+        "occurrences": 2,
+        "heldMs": 147.9999999999997,
+        "times": [
+          8.259,
+          8.407
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 9.882,
+        "selector": "#cpyc1r_0 > span:nth-of-type(1) > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 290.89,
+          "bottom": 1077,
+          "width": 75.67,
+          "height": 126
+        },
+        "containerSelector": "#cpyc1r_1 > span:nth-of-type(1) > span:nth-of-type(1)",
+        "text": "C",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 75.67,
+          "height": 126
+        },
+        "firstSeen": 9.882,
+        "lastSeen": 10.029,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          9.882,
+          10.029
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 10.472,
+        "selector": "#cpyc1r_1 > span:nth-of-type(1) > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 237.38,
+          "top": 951,
+          "right": 315.94,
+          "bottom": 1077,
+          "width": 78.56,
+          "height": 126
+        },
+        "containerSelector": "#cpyc1r_2 > span:nth-of-type(1) > span:nth-of-type(1)",
+        "text": "O",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 237.38,
+          "y": 951,
+          "width": 78.56,
+          "height": 126
+        },
+        "firstSeen": 10.472,
+        "lastSeen": 10.619,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          10.472,
+          10.619
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 10.472,
+        "selector": "#cpyc1r_1 > span:nth-of-type(1) > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 315.94,
+          "top": 951,
+          "right": 413.3,
+          "bottom": 1077,
+          "width": 97.36,
+          "height": 126
+        },
+        "containerSelector": "#cpyc1r_2 > span:nth-of-type(1) > span:nth-of-type(1)",
+        "text": "M",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 315.94,
+          "y": 951,
+          "width": 97.36,
+          "height": 126
+        },
+        "firstSeen": 10.472,
+        "lastSeen": 10.619,
+        "occurrences": 2,
+        "heldMs": 147.00000000000023,
+        "times": [
+          10.472,
+          10.619
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 12.241,
+        "selector": "#cpwovf_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 408.7,
+          "top": 852.19,
+          "right": 671.28,
+          "bottom": 958.19,
+          "width": 262.58,
+          "height": 106
+        },
+        "containerSelector": "#cpwovf_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 408.7,
+          "y": 852.19,
+          "width": 262.58,
+          "height": 106
+        },
+        "firstSeen": 12.241,
+        "lastSeen": 12.389,
+        "occurrences": 2,
+        "heldMs": 147.9999999999997,
+        "times": [
+          12.241,
+          12.389
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 14.306,
+        "selector": "#cpn7wo_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 960,
+          "right": 525.16,
+          "bottom": 1085.31,
+          "width": 309.94,
+          "height": 125.31
+        },
+        "containerSelector": "#cpn7wo_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 960,
+          "width": 309.94,
+          "height": 125.31
+        },
+        "firstSeen": 14.306,
+        "lastSeen": 14.454,
+        "occurrences": 2,
+        "heldMs": 148.00000000000148,
+        "times": [
+          14.306,
+          14.454
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 16.518,
+        "selector": "#cpojgv_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 525.16,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cpojgv_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 16.518,
+        "lastSeen": 16.666,
+        "occurrences": 2,
+        "heldMs": 147.9999999999997,
+        "times": [
+          16.518,
+          16.666
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 18.731,
+        "selector": "#cp0cyf_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 525.16,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cp0cyf_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 18.731,
+        "lastSeen": 18.878,
+        "occurrences": 2,
+        "heldMs": 146.99999999999847,
+        "times": [
+          18.731,
+          18.878
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 20.943,
+        "selector": "#cpbadn_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 525.16,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cpbadn_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 20.943,
+        "lastSeen": 21.091,
+        "occurrences": 2,
+        "heldMs": 147.9999999999997,
+        "times": [
+          20.943,
+          21.091
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 23.598,
+        "selector": "#cpzphq_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 381.77,
+          "top": 980,
+          "right": 479.66,
+          "bottom": 1036,
+          "width": 97.89,
+          "height": 56
+        },
+        "containerSelector": "#cpzphq_2 > span:nth-of-type(1)",
+        "text": "com",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 381.77,
+          "y": 980,
+          "width": 97.89,
+          "height": 56
+        },
+        "firstSeen": 23.598,
+        "lastSeen": 23.745,
+        "occurrences": 2,
+        "heldMs": 147.00000000000202,
+        "times": [
+          23.598,
+          23.745
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 23.598,
+        "selector": "#cpzphq_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 503.61,
+          "top": 980,
+          "right": 574.41,
+          "bottom": 1036,
+          "width": 70.8,
+          "height": 56
+        },
+        "containerSelector": "#cpzphq_2 > span:nth-of-type(1)",
+        "text": "um",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 503.61,
+          "y": 980,
+          "width": 70.8,
+          "height": 56
+        },
+        "firstSeen": 23.598,
+        "lastSeen": 23.745,
+        "occurrences": 2,
+        "heldMs": 147.00000000000202,
+        "times": [
+          23.598,
+          23.745
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 23.598,
+        "selector": "#cpzphq_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 598.36,
+          "top": 980,
+          "right": 698.2,
+          "bottom": 1036,
+          "width": 99.84,
+          "height": 56
+        },
+        "containerSelector": "#cpzphq_2 > span:nth-of-type(1)",
+        "text": "bom",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 598.36,
+          "y": 980,
+          "width": 99.84,
+          "height": 56
+        },
+        "firstSeen": 23.598,
+        "lastSeen": 23.745,
+        "occurrences": 2,
+        "heldMs": 147.00000000000202,
+        "times": [
+          23.598,
+          23.745
+        ]
+      },
+      {
+        "selector": "#cp7sfd_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 949.58,
+          "width": 758.05,
+          "height": 127.53
+        },
+        "time": 1.467,
+        "rect": {
+          "left": 161.72,
+          "top": 949.58,
+          "right": 919.77,
+          "bottom": 1077.11,
+          "width": 758.05,
+          "height": 127.53
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "com um bom",
+        "message": "<div> \"com um bom\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.467,
+        "lastSeen": 1.467,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.467
+        ]
+      },
+      {
+        "selector": "#root > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 338.27,
+          "y": 140,
+          "width": 403.46,
+          "height": 36
+        },
+        "time": 1.467,
+        "rect": {
+          "left": 338.27,
+          "top": 140,
+          "right": 741.73,
+          "bottom": 176,
+          "width": 403.46,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "1 / 12 — hormozi",
+        "message": "<div> \"1 / 12 — hormozi\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.467,
+        "lastSeen": 1.467,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.467
+        ]
+      },
+      {
+        "selector": "#cppo38_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "time": 4.4,
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "projecto",
+        "message": "<div> \"projecto\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.4,
+        "lastSeen": 4.4,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.4
+        ]
+      },
+      {
+        "selector": "#cpf5ar_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 192.34,
+          "y": 951,
+          "width": 695.3,
+          "height": 240.03
+        },
+        "time": 7.333,
+        "rect": {
+          "left": 192.34,
+          "top": 951,
+          "right": 887.64,
+          "bottom": 1191.03,
+          "width": 695.3,
+          "height": 240.03
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Cada obra começa",
+        "message": "<div> \"Cada obra começa\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.333,
+        "lastSeen": 7.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.333
+        ]
+      },
+      {
+        "selector": "#root > div:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 364.19,
+          "y": 140,
+          "width": 351.61,
+          "height": 36
+        },
+        "time": 7.333,
+        "rect": {
+          "left": 364.19,
+          "top": 140,
+          "right": 715.8,
+          "bottom": 176,
+          "width": 351.61,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "4 / 12 — boxed",
+        "message": "<div> \"4 / 12 — boxed\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7.333,
+        "lastSeen": 7.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7.333
+        ]
+      },
+      {
+        "selector": "#cpyc1r_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.7,
+          "y": 951,
+          "width": 659.24,
+          "height": 126
+        },
+        "time": 10.267,
+        "rect": {
+          "left": 161.7,
+          "top": 951,
+          "right": 820.94,
+          "bottom": 1077,
+          "width": 659.24,
+          "height": 126
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "c o m u m b o",
+        "message": "<div> \"c o m u m b o\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.267,
+        "lastSeen": 10.267,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.267
+        ]
+      },
+      {
+        "selector": "#root > div:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 295.67,
+          "y": 140,
+          "width": 488.66,
+          "height": 36
+        },
+        "time": 10.267,
+        "rect": {
+          "left": 295.67,
+          "top": 140,
+          "right": 784.33,
+          "bottom": 176,
+          "width": 488.66,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "5 / 12 — typewriter",
+        "message": "<div> \"5 / 12 — typewriter\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.267,
+        "lastSeen": 10.267,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.267
+        ]
+      },
+      {
+        "selector": "#cp7b1l_1 > span:nth-of-type(3)",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 201.23,
+          "y": 1011.92,
+          "width": 677.54,
+          "height": 152
+        },
+        "time": 13.2,
+        "rect": {
+          "left": 201.23,
+          "top": 1011.92,
+          "right": 878.77,
+          "bottom": 1163.92,
+          "width": 677.54,
+          "height": 152
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "projecto",
+        "message": "<span> \"projecto\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13.2,
+        "lastSeen": 13.2,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.2
+        ]
+      },
+      {
+        "selector": "#cpojgv_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 649.55,
+          "height": 244.19
+        },
+        "time": 16.133,
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 864.77,
+          "bottom": 1195.19,
+          "width": 649.55,
+          "height": 244.19
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Cada obra começa",
+        "message": "<div> \"Cada obra começa\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.133,
+        "lastSeen": 16.133,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.133
+        ]
+      },
+      {
+        "selector": "#root > div:nth-of-type(10)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 381.55,
+          "y": 140,
+          "width": 316.9,
+          "height": 36
+        },
+        "time": 16.133,
+        "rect": {
+          "left": 381.55,
+          "top": 140,
+          "right": 698.45,
+          "bottom": 176,
+          "width": 316.9,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "8 / 12 — blur",
+        "message": "<div> \"8 / 12 — blur\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 16.133,
+        "lastSeen": 16.133,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.133
+        ]
+      },
+      {
+        "selector": "#cp0cyf_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 756.56,
+          "height": 126.06
+        },
+        "time": 19.067,
+        "rect": {
+          "left": 161.72,
+          "top": 951,
+          "right": 918.28,
+          "bottom": 1077.06,
+          "width": 756.56,
+          "height": 126.06
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "com um bom",
+        "message": "<div> \"com um bom\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.067,
+        "lastSeen": 19.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.067
+        ]
+      },
+      {
+        "selector": "#root > div:nth-of-type(11)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 312.86,
+          "y": 140,
+          "width": 454.27,
+          "height": 36
+        },
+        "time": 19.067,
+        "rect": {
+          "left": 312.86,
+          "top": 140,
+          "right": 767.13,
+          "bottom": 176,
+          "width": 454.27,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "9 / 12 — underline",
+        "message": "<div> \"9 / 12 — underline\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 19.067,
+        "lastSeen": 19.067,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.067
+        ]
+      },
+      {
+        "selector": "#cpr7bf_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "time": 22,
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "projecto",
+        "message": "<div> \"projecto\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22,
+        "lastSeen": 22,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22
+        ]
+      },
+      {
+        "selector": "#cp4j3n_0",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 649.55,
+          "height": 237.56
+        },
+        "time": 24.933,
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 864.77,
+          "bottom": 1188.56,
+          "width": 649.55,
+          "height": 237.56
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Cada obra começa",
+        "message": "<div> \"Cada obra começa\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.933,
+        "lastSeen": 24.933,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.933
+        ]
+      },
+      {
+        "selector": "#root > div:nth-of-type(14)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 330.84,
+          "y": 140,
+          "width": 418.32,
+          "height": 36
+        },
+        "time": 24.933,
+        "rect": {
+          "left": 330.84,
+          "top": 140,
+          "right": 749.16,
+          "bottom": 176,
+          "width": 418.32,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "12 / 12 — outline",
+        "message": "<div> \"12 / 12 — outline\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 24.933,
+        "lastSeen": 24.933,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          24.933
+        ]
+      },
+      {
+        "selector": "#cp4j3n_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "time": 26.367,
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "projecto",
+        "message": "<div> \"projecto\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 26.367,
+        "lastSeen": 26.367,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          26.367
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 1.18,
+        "selector": "#cp7sfd_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 525.16,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cp7sfd_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 1.18,
+        "lastSeen": 1.18,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.18
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 1.77,
+        "selector": "#cp7sfd_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.72,
+          "top": 951,
+          "right": 413.3,
+          "bottom": 1077,
+          "width": 251.58,
+          "height": 126
+        },
+        "containerSelector": "#cp7sfd_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 251.58,
+          "height": 126
+        },
+        "firstSeen": 1.77,
+        "lastSeen": 1.77,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.77
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 1.77,
+        "selector": "#cp7sfd_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 629.3,
+          "bottom": 1077,
+          "width": 170.33,
+          "height": 126
+        },
+        "containerSelector": "#cp7sfd_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 170.33,
+          "height": 126
+        },
+        "firstSeen": 1.77,
+        "lastSeen": 1.77,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.77
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 1.77,
+        "selector": "#cp7sfd_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 674.97,
+          "top": 951,
+          "right": 918.28,
+          "bottom": 1077,
+          "width": 243.31,
+          "height": 126
+        },
+        "containerSelector": "#cp7sfd_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 674.97,
+          "y": 951,
+          "width": 243.31,
+          "height": 126
+        },
+        "firstSeen": 1.77,
+        "lastSeen": 1.77,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.77
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 2.36,
+        "selector": "#cp7sfd_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "containerSelector": "#cpun2o_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "firstSeen": 2.36,
+        "lastSeen": 2.36,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          2.36
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 3.392,
+        "selector": "#cpun2o_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 525.16,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cpun2o_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 3.392,
+        "lastSeen": 3.392,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.392
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 4.572,
+        "selector": "#cpun2o_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "containerSelector": "#cpl26y_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "firstSeen": 4.572,
+        "lastSeen": 4.572,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          4.572
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 6.784,
+        "selector": "#cpl26y_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "containerSelector": "#cpuz0a_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "firstSeen": 6.784,
+        "lastSeen": 6.784,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          6.784
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 8.997,
+        "selector": "#cpuz0a_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "containerSelector": "#cpyc1r_0 > span:nth-of-type(1) > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "firstSeen": 8.997,
+        "lastSeen": 8.997,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          8.997
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 10.029,
+        "selector": "#cpyc1r_0 > span:nth-of-type(1) > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 290.89,
+          "top": 951,
+          "right": 371.48,
+          "bottom": 1077,
+          "width": 80.59,
+          "height": 126
+        },
+        "containerSelector": "#cpyc1r_1 > span:nth-of-type(1) > span:nth-of-type(2)",
+        "text": "A",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 290.89,
+          "y": 951,
+          "width": 80.59,
+          "height": 126
+        },
+        "firstSeen": 10.029,
+        "lastSeen": 10.029,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.029
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 10.029,
+        "selector": "#cpyc1r_0 > span:nth-of-type(1) > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 371.48,
+          "top": 951,
+          "right": 444.56,
+          "bottom": 1077,
+          "width": 73.08,
+          "height": 126
+        },
+        "containerSelector": "#cpyc1r_1 > span:nth-of-type(1) > span:nth-of-type(3)",
+        "text": "D",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 371.48,
+          "y": 951,
+          "width": 73.08,
+          "height": 126
+        },
+        "firstSeen": 10.029,
+        "lastSeen": 10.029,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.029
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 10.619,
+        "selector": "#cpyc1r_1 > span:nth-of-type(2) > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 531.95,
+          "bottom": 1077,
+          "width": 72.98,
+          "height": 126
+        },
+        "containerSelector": "#cpyc1r_2 > span:nth-of-type(1) > span:nth-of-type(3)",
+        "text": "U",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 72.98,
+          "height": 126
+        },
+        "firstSeen": 10.619,
+        "lastSeen": 10.619,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.619
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 12.389,
+        "selector": "#cpwovf_0 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 446,
+          "top": 945.58,
+          "right": 634,
+          "bottom": 1026.58,
+          "width": 188,
+          "height": 81
+        },
+        "containerSelector": "#cpwovf_1 > span:nth-of-type(2)",
+        "text": "OBRA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 446,
+          "y": 945.58,
+          "width": 188,
+          "height": 81
+        },
+        "firstSeen": 12.389,
+        "lastSeen": 12.389,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.389
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 13.274,
+        "selector": "#cpwovf_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 201.23,
+          "top": 1011.92,
+          "right": 878.77,
+          "bottom": 1163.92,
+          "width": 677.54,
+          "height": 152
+        },
+        "containerSelector": "#cpn7wo_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 201.23,
+          "y": 1011.92,
+          "width": 677.54,
+          "height": 152
+        },
+        "firstSeen": 13.274,
+        "lastSeen": 13.274,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          13.274
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 14.896,
+        "selector": "#cpn7wo_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.72,
+          "top": 960,
+          "right": 413.3,
+          "bottom": 1085.31,
+          "width": 251.58,
+          "height": 125.31
+        },
+        "containerSelector": "#cpn7wo_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 960,
+          "width": 251.58,
+          "height": 125.31
+        },
+        "firstSeen": 14.896,
+        "lastSeen": 14.896,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.896
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 14.896,
+        "selector": "#cpn7wo_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 960,
+          "right": 629.3,
+          "bottom": 1085.31,
+          "width": 170.33,
+          "height": 125.31
+        },
+        "containerSelector": "#cpn7wo_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 960,
+          "width": 170.33,
+          "height": 125.31
+        },
+        "firstSeen": 14.896,
+        "lastSeen": 14.896,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.896
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 14.896,
+        "selector": "#cpn7wo_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 674.97,
+          "top": 960,
+          "right": 918.28,
+          "bottom": 1085.33,
+          "width": 243.31,
+          "height": 125.33
+        },
+        "containerSelector": "#cpn7wo_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 674.97,
+          "y": 960,
+          "width": 243.31,
+          "height": 125.33
+        },
+        "firstSeen": 14.896,
+        "lastSeen": 14.896,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          14.896
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 15.486,
+        "selector": "#cpn7wo_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 960,
+          "right": 816.84,
+          "bottom": 1085.31,
+          "width": 553.68,
+          "height": 125.31
+        },
+        "containerSelector": "#cpojgv_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 960,
+          "width": 553.68,
+          "height": 125.31
+        },
+        "firstSeen": 15.486,
+        "lastSeen": 15.486,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.486
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 16.666,
+        "selector": "#cpojgv_0 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 570.83,
+          "top": 951,
+          "right": 864.77,
+          "bottom": 1077,
+          "width": 293.94,
+          "height": 126
+        },
+        "containerSelector": "#cpojgv_1 > span:nth-of-type(2)",
+        "text": "OBRA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 570.83,
+          "y": 951,
+          "width": 293.94,
+          "height": 126
+        },
+        "firstSeen": 16.666,
+        "lastSeen": 16.666,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          16.666
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.108,
+        "selector": "#cpojgv_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.72,
+          "top": 951,
+          "right": 413.3,
+          "bottom": 1077,
+          "width": 251.58,
+          "height": 126
+        },
+        "containerSelector": "#cpojgv_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 251.58,
+          "height": 126
+        },
+        "firstSeen": 17.108,
+        "lastSeen": 17.108,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.108
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.108,
+        "selector": "#cpojgv_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 629.3,
+          "bottom": 1077,
+          "width": 170.33,
+          "height": 126
+        },
+        "containerSelector": "#cpojgv_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 170.33,
+          "height": 126
+        },
+        "firstSeen": 17.108,
+        "lastSeen": 17.108,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.108
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.108,
+        "selector": "#cpojgv_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 674.96,
+          "top": 951.01,
+          "right": 918.29,
+          "bottom": 1077.02,
+          "width": 243.33,
+          "height": 126.01
+        },
+        "containerSelector": "#cpojgv_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 674.96,
+          "y": 951.01,
+          "width": 243.33,
+          "height": 126.01
+        },
+        "firstSeen": 17.108,
+        "lastSeen": 17.108,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.108
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.698,
+        "selector": "#cpojgv_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "containerSelector": "#cp0cyf_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "firstSeen": 17.698,
+        "lastSeen": 17.698,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.698
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 18.878,
+        "selector": "#cp0cyf_0 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 570.83,
+          "top": 951,
+          "right": 864.77,
+          "bottom": 1077,
+          "width": 293.94,
+          "height": 126
+        },
+        "containerSelector": "#cp0cyf_1 > span:nth-of-type(2)",
+        "text": "OBRA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 570.83,
+          "y": 951,
+          "width": 293.94,
+          "height": 126
+        },
+        "firstSeen": 18.878,
+        "lastSeen": 18.878,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.878
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 19.321,
+        "selector": "#cp0cyf_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.72,
+          "top": 951,
+          "right": 413.3,
+          "bottom": 1077,
+          "width": 251.58,
+          "height": 126
+        },
+        "containerSelector": "#cp0cyf_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 251.58,
+          "height": 126
+        },
+        "firstSeen": 19.321,
+        "lastSeen": 19.321,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.321
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 19.321,
+        "selector": "#cp0cyf_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 629.3,
+          "bottom": 1077,
+          "width": 170.33,
+          "height": 126
+        },
+        "containerSelector": "#cp0cyf_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 170.33,
+          "height": 126
+        },
+        "firstSeen": 19.321,
+        "lastSeen": 19.321,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.321
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 19.321,
+        "selector": "#cp0cyf_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 674.97,
+          "top": 951,
+          "right": 918.28,
+          "bottom": 1077,
+          "width": 243.31,
+          "height": 126
+        },
+        "containerSelector": "#cp0cyf_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 674.97,
+          "y": 951,
+          "width": 243.31,
+          "height": 126
+        },
+        "firstSeen": 19.321,
+        "lastSeen": 19.321,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.321
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 19.911,
+        "selector": "#cp0cyf_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "containerSelector": "#cpbadn_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "firstSeen": 19.911,
+        "lastSeen": 19.911,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          19.911
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 21.091,
+        "selector": "#cpbadn_0 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 570.83,
+          "top": 951,
+          "right": 864.77,
+          "bottom": 1077,
+          "width": 293.94,
+          "height": 126
+        },
+        "containerSelector": "#cpbadn_1 > span:nth-of-type(2)",
+        "text": "OBRA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 570.83,
+          "y": 951,
+          "width": 293.94,
+          "height": 126
+        },
+        "firstSeen": 21.091,
+        "lastSeen": 21.091,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.091
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 21.533,
+        "selector": "#cpbadn_1 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 161.72,
+          "top": 951,
+          "right": 413.3,
+          "bottom": 1077,
+          "width": 251.58,
+          "height": 126
+        },
+        "containerSelector": "#cpbadn_2 > span:nth-of-type(1)",
+        "text": "COM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 251.58,
+          "height": 126
+        },
+        "firstSeen": 21.533,
+        "lastSeen": 21.533,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.533
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 21.533,
+        "selector": "#cpbadn_1 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 458.97,
+          "top": 951,
+          "right": 629.3,
+          "bottom": 1077,
+          "width": 170.33,
+          "height": 126
+        },
+        "containerSelector": "#cpbadn_2 > span:nth-of-type(1)",
+        "text": "UM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 458.97,
+          "y": 951,
+          "width": 170.33,
+          "height": 126
+        },
+        "firstSeen": 21.533,
+        "lastSeen": 21.533,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.533
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 21.533,
+        "selector": "#cpbadn_1 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 674.97,
+          "top": 951,
+          "right": 918.28,
+          "bottom": 1077,
+          "width": 243.31,
+          "height": 126
+        },
+        "containerSelector": "#cpbadn_2 > span:nth-of-type(1)",
+        "text": "BOM",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 674.97,
+          "y": 951,
+          "width": 243.31,
+          "height": 126
+        },
+        "firstSeen": 21.533,
+        "lastSeen": 21.533,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          21.533
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 22.123,
+        "selector": "#cpbadn_2 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 263.16,
+          "top": 951,
+          "right": 816.84,
+          "bottom": 1077,
+          "width": 553.68,
+          "height": 126
+        },
+        "containerSelector": "#cpzphq_0 > span:nth-of-type(1)",
+        "text": "PROJECTO",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951,
+          "width": 553.68,
+          "height": 126
+        },
+        "firstSeen": 22.123,
+        "lastSeen": 22.123,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          22.123
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 23.155,
+        "selector": "#cpzphq_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 315.88,
+          "top": 980,
+          "right": 433.31,
+          "bottom": 1036,
+          "width": 117.43,
+          "height": 56
+        },
+        "containerSelector": "#cpzphq_1 > span:nth-of-type(1)",
+        "text": "Cada",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 315.88,
+          "y": 980,
+          "width": 117.43,
+          "height": 56
+        },
+        "firstSeen": 23.155,
+        "lastSeen": 23.155,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.155
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 23.155,
+        "selector": "#cpzphq_0 > span:nth-of-type(2)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 457.27,
+          "top": 980,
+          "right": 559.98,
+          "bottom": 1036,
+          "width": 102.71,
+          "height": 56
+        },
+        "containerSelector": "#cpzphq_1 > span:nth-of-type(1)",
+        "text": "obra",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "1"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 457.27,
+          "y": 980,
+          "width": 102.71,
+          "height": 56
+        },
+        "firstSeen": 23.155,
+        "lastSeen": 23.155,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.155
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 23.155,
+        "selector": "#cpzphq_0 > span:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 583.94,
+          "top": 980,
+          "right": 764.09,
+          "bottom": 1036,
+          "width": 180.15,
+          "height": 56
+        },
+        "containerSelector": "#cpzphq_1 > span:nth-of-type(3)",
+        "text": "começa",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "2"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 583.94,
+          "y": 980,
+          "width": 180.15,
+          "height": 56
+        },
+        "firstSeen": 23.155,
+        "lastSeen": 23.155,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          23.155
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 25.368,
+        "selector": "#cp4j3n_0 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 215.22,
+          "top": 951,
+          "right": 525.16,
+          "bottom": 1077,
+          "width": 309.94,
+          "height": 126
+        },
+        "containerSelector": "#cp4j3n_1 > span:nth-of-type(1)",
+        "text": "CADA",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {
+          "data-i": "0"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 215.22,
+          "y": 951,
+          "width": 309.94,
+          "height": 126
+        },
+        "firstSeen": 25.368,
+        "lastSeen": 25.368,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.368
+        ]
+      }
+    ],
+    "duration": 26.4,
+    "samples": [
+      1.467,
+      4.4,
+      7.333,
+      10.267,
+      13.2,
+      16.133,
+      19.067,
+      22,
+      24.933,
+      26.367
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 76,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.467,
+      7.333,
+      13.2,
+      19.067,
+      24.933
+    ],
+    "checked": 19,
+    "passed": 19
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 15,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 26 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cp7sfd_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 165.24,
+          "y": 954.27,
+          "width": 244.52999999999997,
+          "height": 122.47000000000003
+        },
+        "time": 1.074,
+        "words": 3,
+        "seconds": 0.763,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 0.747,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.872,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.996,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.121,
+            "opacity": 0.91,
+            "heightPx": 122
+          },
+          {
+            "time": 1.245,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 1.37,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 1.494,
+            "opacity": 1,
+            "heightPx": 128
+          },
+          {
+            "time": 1.619,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 1.743,
+            "opacity": 0.99,
+            "heightPx": 126
+          },
+          {
+            "time": 1.868,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 1.992,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 2.117,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.77 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cpun2o_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 162.01,
+          "y": 951.26,
+          "width": 251,
+          "height": 125.71000000000004
+        },
+        "time": 3.269,
+        "words": 3,
+        "seconds": 0.77,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 2.989,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.113,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.238,
+            "opacity": 0.17,
+            "heightPx": 63
+          },
+          {
+            "time": 3.362,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 3.487,
+            "opacity": 1,
+            "heightPx": 127
+          },
+          {
+            "time": 3.611,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 3.736,
+            "opacity": 1,
+            "heightPx": 129
+          },
+          {
+            "time": 3.86,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 3.985,
+            "opacity": 0.95,
+            "heightPx": 126
+          },
+          {
+            "time": 4.109,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.234,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.358,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.79 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cpl26y_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 951,
+          "width": 756.56,
+          "height": 126
+        },
+        "time": 5.44,
+        "words": 3,
+        "seconds": 0.794,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 5.106,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.23,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.355,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.479,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 5.604,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 5.728,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 5.853,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 5.977,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 6.102,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 6.226,
+            "opacity": 0.74,
+            "heightPx": 126
+          },
+          {
+            "time": 6.351,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.475,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 6.6,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cpuz0a_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 115.97,
+          "y": 953.8,
+          "width": 251.58,
+          "height": 126
+        },
+        "time": 7.674,
+        "words": 3,
+        "seconds": 0.763,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 7.347,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.472,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.596,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.721,
+            "opacity": 0.88,
+            "heightPx": 126
+          },
+          {
+            "time": 7.845,
+            "opacity": 1,
+            "heightPx": 131
+          },
+          {
+            "time": 7.97,
+            "opacity": 1,
+            "heightPx": 130
+          },
+          {
+            "time": 8.094,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 8.219,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 8.343,
+            "opacity": 0.99,
+            "heightPx": 126
+          },
+          {
+            "time": 8.468,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.592,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 8.717,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.77 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cpyc1r_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.7,
+          "y": 951,
+          "width": 154.24,
+          "height": 126
+        },
+        "time": 9.869,
+        "words": 3,
+        "seconds": 0.77,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 9.589,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.713,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.838,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.962,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 10.087,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 10.211,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 10.336,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 10.46,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 10.585,
+            "opacity": 0.95,
+            "heightPx": 126
+          },
+          {
+            "time": 10.709,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.834,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.958,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM\" (1 word) is on screen 0.37 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM",
+        "selector": "#cpwovf_0 > span:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 449.34,
+          "y": 1138.37,
+          "width": 181.32,
+          "height": 91.19000000000005
+        },
+        "time": 12.071,
+        "words": 1,
+        "seconds": 0.366,
+        "floorSeconds": 0.4,
+        "measured": [
+          {
+            "time": 11.706,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.83,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 11.955,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.079,
+            "opacity": 0.5,
+            "heightPx": 91
+          },
+          {
+            "time": 12.204,
+            "opacity": 0.97,
+            "heightPx": 82
+          },
+          {
+            "time": 12.328,
+            "opacity": 1,
+            "heightPx": 81
+          },
+          {
+            "time": 12.453,
+            "opacity": 0.46,
+            "heightPx": 81
+          },
+          {
+            "time": 12.577,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 12.702,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.73 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cpn7wo_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 1000.07,
+          "width": 251.58,
+          "height": 103.92999999999995
+        },
+        "time": 14.305,
+        "words": 3,
+        "seconds": 0.731,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 13.947,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.072,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.196,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 14.321,
+            "opacity": 0.66,
+            "heightPx": 104
+          },
+          {
+            "time": 14.445,
+            "opacity": 0.97,
+            "heightPx": 141
+          },
+          {
+            "time": 14.57,
+            "opacity": 1,
+            "heightPx": 144
+          },
+          {
+            "time": 14.694,
+            "opacity": 1,
+            "heightPx": 135
+          },
+          {
+            "time": 14.819,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 14.943,
+            "opacity": 0.99,
+            "heightPx": 125
+          },
+          {
+            "time": 15.068,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.192,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 15.317,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.74 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cpojgv_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 159.22,
+          "y": 953.21,
+          "width": 256.5799999999999,
+          "height": 128.51
+        },
+        "time": 16.5,
+        "words": 3,
+        "seconds": 0.739,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 16.189,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.313,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 16.438,
+            "opacity": 0.18,
+            "heightPx": 134
+          },
+          {
+            "time": 16.562,
+            "opacity": 0.75,
+            "heightPx": 129
+          },
+          {
+            "time": 16.687,
+            "opacity": 0.96,
+            "heightPx": 132
+          },
+          {
+            "time": 16.811,
+            "opacity": 1,
+            "heightPx": 132
+          },
+          {
+            "time": 16.936,
+            "opacity": 1,
+            "heightPx": 127
+          },
+          {
+            "time": 17.06,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 17.185,
+            "opacity": 0.95,
+            "heightPx": 126
+          },
+          {
+            "time": 17.309,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.434,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 17.558,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cp0cyf_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 956.84,
+          "width": 251.58,
+          "height": 126.00000000000011
+        },
+        "time": 18.671,
+        "words": 3,
+        "seconds": 0.763,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 18.306,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.43,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.555,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 18.679,
+            "opacity": 0.68,
+            "heightPx": 126
+          },
+          {
+            "time": 18.804,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 18.928,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 19.053,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 19.177,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 19.302,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 19.426,
+            "opacity": 0.74,
+            "heightPx": 126
+          },
+          {
+            "time": 19.551,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.675,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 19.8,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cpbadn_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 156.4,
+          "y": 948.31,
+          "width": 262.22,
+          "height": 131.32999999999993
+        },
+        "time": 20.874,
+        "words": 3,
+        "seconds": 0.763,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 20.547,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.672,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.796,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 20.921,
+            "opacity": 0.93,
+            "heightPx": 131
+          },
+          {
+            "time": 21.045,
+            "opacity": 1,
+            "heightPx": 139
+          },
+          {
+            "time": 21.17,
+            "opacity": 1,
+            "heightPx": 136
+          },
+          {
+            "time": 21.294,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 21.419,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 21.543,
+            "opacity": 0.99,
+            "heightPx": 126
+          },
+          {
+            "time": 21.668,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.792,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 21.917,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"com um bom\" (3 words) is on screen 0.80 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "com um bom",
+        "selector": "#cpzphq_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 381.77,
+          "y": 980,
+          "width": 316.43000000000006,
+          "height": 56
+        },
+        "time": 23.038,
+        "words": 3,
+        "seconds": 0.801,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 22.664,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.789,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.913,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.038,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.162,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.287,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.411,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.536,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.66,
+            "opacity": 1,
+            "heightPx": 56
+          },
+          {
+            "time": 23.785,
+            "opacity": 0.95,
+            "heightPx": 56
+          },
+          {
+            "time": 23.909,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.034,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.158,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"COM UM BOM\" (3 words) is on screen 0.76 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "COM UM BOM",
+        "selector": "#cp4j3n_1",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 161.72,
+          "y": 955.09,
+          "width": 251.58,
+          "height": 126.00000000000011
+        },
+        "time": 25.271,
+        "words": 3,
+        "seconds": 0.763,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 24.906,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.03,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.155,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.279,
+            "opacity": 0.8,
+            "heightPx": 126
+          },
+          {
+            "time": 25.404,
+            "opacity": 1,
+            "heightPx": 134
+          },
+          {
+            "time": 25.528,
+            "opacity": 1,
+            "heightPx": 143
+          },
+          {
+            "time": 25.653,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 25.777,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 25.902,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 26.026,
+            "opacity": 0.74,
+            "heightPx": 126
+          },
+          {
+            "time": 26.151,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.275,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"PROJECTO\" (1 word) is on screen 0.60 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.",
+        "text": "PROJECTO",
+        "selector": "#cp4j3n_2",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 263.16,
+          "y": 951.15,
+          "width": 553.6799999999998,
+          "height": 126.00000000000011
+        },
+        "time": 25.8,
+        "words": 1,
+        "seconds": 0.603,
+        "floorSeconds": 2,
+        "measured": [
+          {
+            "time": 25.528,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.653,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.777,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 25.902,
+            "opacity": 0.99,
+            "heightPx": 126
+          },
+          {
+            "time": 26.026,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 26.151,
+            "opacity": 1,
+            "heightPx": 126
+          },
+          {
+            "time": 26.275,
+            "opacity": 1,
+            "heightPx": 126
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 212
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
