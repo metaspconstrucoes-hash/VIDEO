@@ -57,3 +57,9 @@ root 164ex8WMZqphDWaapnoYFGXCdb2VfdB1I · 01_INBOX 1TGZBGx2HFt6DsiyGz8YVTWK--M5S
 - **Inbox triage (every session start):** `search_files parentId='1TGZBGx2HFt6DsiyGz8YVTWK--M5Sf08W'` → for each file: identify (download+inspect), move (`update_file parentId` if movable, else `copy_file` into place) to the right folder, rename to the convention `<client>_<project>_<what>_<variant>_<aspect>_<length>.<ext>`, add a row above + `drive_map.json`, append a line to `01_INBOX/_processed-log.txt`, text-ify anything the agent needs (store in git under `training/inbox/`).
 - **New client:** create `02_CLIENTS/<Name>/{01_brand,02_voiceovers,03_source-assets,04_deliveries}`, add `memory/brands/<name>.md`, rows here.
 - **After every delivered film:** upload the light mp4 to `04_deliveries/<film>/`, VO takes to `02_voiceovers/<film>/`, rows here. Upload trick: copy file to the scratchpad, `base64Content: "sha256:<hex>:<abs path>"`, `disableConversionToGoogleType:true`; limit ≈ 7.5 MB per call.
+
+## P1 promo — 3 proposals (2026-12-18), in `05_TEMPLATES` (9:16 previews, picture + synthesised music/SFX, NO voice yet)
+- A "Luz" — `1c9ZK-sXU3d4aiEZjcPOzuYSczmyNekxZ` (6.0 MB)
+- B "Do traço à obra" — `1Skc7A87pPSgAep1E-dVuyaLc1aXqfDVk` (7.0 MB)
+- C "Ritmo" — `1X1MJ2sA_Aug6JwU6aZLX5b5_GEYbvvUs` (6.8 MB)
+Rebuild: `projects/p1-promo-casa-catalogo/` (`make_proposals.py`, `make_sound.py`, `proposals.md`, `log.md`). Voice file "Humpata 9.m4a" NOT yet received (only its transcript).
