@@ -107,3 +107,9 @@ Before any risky step (new tool, new API, long render), grep this file for the t
 - Inline HTML attribute quoting with font stacks ('Anton') broke style attr → text rendered at default size; use &quot; or DOM styles.
 - Syne 800 / wide faces overflowed fixed sizes → every headline goes through Fit.text; captions auto-fit.
 - Blender: applying rotation on a parent breaks children parented in world space → build a rig Empty and parent everything to it; text objects cannot apply rotation.
+
+## 2026-12-18 — overlay div inside Env host dimmed all text; masks clipped accents
+- Symptom: whole template looked washed out (text at ~40% brightness); lint text_occluded.
+- Cause: a darkening overlay appended inside `#envbg` with z-index:1 escaped into the root stacking context above the scenes.
+- Fix: give the env host `z-index:0;isolation:isolate`. Prevention: any scrim added to an Env host stays inside an isolated host.
+- Also: overflow-hidden line masks need ≥.5em top padding (with equal negative margin) or accents (Ó, À) are cut. Check accents in every PT-AO snapshot.

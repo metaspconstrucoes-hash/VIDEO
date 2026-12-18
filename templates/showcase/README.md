@@ -38,3 +38,5 @@ fromTo-only, no linear/default eases, transforms not layout props, one dominant 
 `ffmpeg -framerate 24 -i OUT/f_%04d.png -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 0 -crf 24 -auto-alt-ref 0 el_coin.webm` → `<video muted playsinline>` in the composition (explainer-3d). ≈3.5 s/frame at 720², 4 cores.
 ## Captions on real footage
 `python3 tools/align_words.py voice.mp3 "script text" --emph "kwanza,30%"` → words.json (offline, ±60–120 ms) or use a real aligner; feed to `Captions.build(tl,"#cap",words,{style:"hormozi"})`. Pin graphics to moving footage: `python3 tools/track_pin.py clip.mp4 --x 540 --y 900 --scale` → `Ov.pin(...)`.
+
+| `kinetic-manifesto` | 9:16, 14 s | Type-only manifesto: night-concrete env, Anton + Instrument Serif italic + Inter + JetBrains Mono, per-line Fit (hero lines vs supporting), ghost outline numerals, long paragraph fitted to box. Verified by snapshot. |

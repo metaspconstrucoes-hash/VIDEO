@@ -1,0 +1,2958 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sA\"> is a timeline element that contains nested <div id=\"gA\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sA",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/kinetic-manifesto/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sA\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sB\"> is a timeline element that contains nested <div id=\"gB\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sB",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/kinetic-manifesto/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sB\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"sC\"> is a timeline element that contains nested <div id=\"gC\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sC",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/video/templates/showcase/kinetic-manifesto/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"sC\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 30,
+    "warningCount": 24,
+    "infoCount": 11,
+    "findings": [
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.778,
+        "selector": "#gA",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 0,
+          "top": 562,
+          "right": 725.74,
+          "bottom": 1917,
+          "width": 725.74,
+          "height": 1355
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "01",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 4.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 562,
+          "width": 725.74,
+          "height": 1355
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.778,
+        "selector": "#mA",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 120.01,
+          "right": 569.2,
+          "bottom": 151.01,
+          "width": 499.2,
+          "height": 31
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Manifesto · Obra bem feita",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 4.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 120.01,
+          "width": 499.2,
+          "height": 31
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.778,
+        "selector": "#a1 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 380,
+          "right": 1010,
+          "bottom": 493.22,
+          "width": 940,
+          "height": 113.22
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Antes de construir,",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 4.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 380,
+          "width": 940,
+          "height": 113.22
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.778,
+        "selector": "#a2 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 170,
+          "top": 826.18,
+          "right": 930,
+          "bottom": 842.14,
+          "width": 760,
+          "height": 15.96
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "legalize.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 4.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 170,
+          "y": 826.18,
+          "width": 760,
+          "height": 15.96
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.778,
+        "selector": "#a3 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 1094.13,
+          "right": 1010,
+          "bottom": 1116.02,
+          "width": 940,
+          "height": 21.89
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Antes de legalizar,",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 4.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1094.13,
+          "width": 940,
+          "height": 21.89
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 0.778,
+        "selector": "#a4 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 120,
+          "top": 1470.7,
+          "right": 980,
+          "bottom": 1487.81,
+          "width": 860,
+          "height": 17.11
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "projecte.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 0,
+          "end": 4.4
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 1470.7,
+          "width": 860,
+          "height": 17.11
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "canvas_covered",
+        "severity": "error",
+        "time": 0.778,
+        "selector": "#root > div:nth-of-type(5)",
+        "message": "An opaque element covers the canvas above every other visible clip, so the frame shows only it.",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "fixHint": "Move the full-frame element below the content (earlier in the DOM or a lower z-index / track), or mark a deliberate full-frame card with data-layout-allow-occlusion.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 13.967,
+        "occurrences": 10,
+        "heldMs": 745.000000000001,
+        "times": [
+          0.778,
+          2.333,
+          3.889,
+          5.444,
+          7,
+          8.556,
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 2.333,
+        "selector": "#gA",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": -40,
+          "top": 833.5,
+          "right": 702.25,
+          "bottom": 1635.06,
+          "width": 742.25,
+          "height": 801.56
+        },
+        "containerSelector": "#sA",
+        "text": "01",
+        "fixHint": "Text is 742px x 802px inside 1080px x 1920px and overflows by up to 40px; widen the container to at least ~1120px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 40
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -40,
+          "y": 833.5,
+          "width": 742.25,
+          "height": 801.56
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 2.333,
+        "selector": "#a1 > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 70,
+          "top": 381.63,
+          "right": 1010.48,
+          "bottom": 500.63,
+          "width": 940.48,
+          "height": 119
+        },
+        "containerSelector": "#a1",
+        "text": "Antes de construir,",
+        "fixHint": "Text is 940px x 119px inside 940px x 113px and overflows by up to 7px; increase the container height to at least ~121px or shrink font-size from 120px to ~114px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 70,
+          "top": 380,
+          "right": 1010,
+          "bottom": 493.22,
+          "width": 940,
+          "height": 113.22
+        },
+        "overflow": {
+          "bottom": 7.41
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 381.63,
+          "width": 940.48,
+          "height": 119
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 2.333,
+        "selector": "#a2 > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 170,
+          "top": 613.3,
+          "right": 930.47,
+          "bottom": 865.6,
+          "width": 760.47,
+          "height": 252.3
+        },
+        "containerSelector": "#a2",
+        "text": "legalize.",
+        "fixHint": "Text is 760px x 252px inside 760px x 242px and overflows by up to 23px; increase the container height to at least ~266px or shrink font-size from 260px to ~250px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 170,
+          "top": 600,
+          "right": 930,
+          "bottom": 842.14,
+          "width": 760,
+          "height": 242.14
+        },
+        "overflow": {
+          "bottom": 23.46
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 170,
+          "y": 613.3,
+          "width": 760.47,
+          "height": 252.3
+        },
+        "firstSeen": 2.333,
+        "lastSeen": 3.889,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 2.333,
+        "selector": "#a3 > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 70,
+          "top": 1001.63,
+          "right": 1010.48,
+          "bottom": 1123.63,
+          "width": 940.48,
+          "height": 122
+        },
+        "containerSelector": "#a3",
+        "text": "Antes de legalizar,",
+        "fixHint": "Text is 940px x 122px inside 940px x 116px and overflows by up to 8px; increase the container height to at least ~124px or shrink font-size from 123px to ~117px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 70,
+          "top": 1000,
+          "right": 1010,
+          "bottom": 1116.02,
+          "width": 940,
+          "height": 116.02
+        },
+        "overflow": {
+          "bottom": 7.61
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1001.63,
+          "width": 940.48,
+          "height": 122
+        },
+        "firstSeen": 2.333,
+        "lastSeen": 3.889,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "#gB",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 247.87,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1217,
+          "width": 832.13,
+          "height": 1217
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "02",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 247.87,
+          "y": 0,
+          "width": 832.13,
+          "height": 1217
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "#mB",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 120,
+          "right": 550,
+          "bottom": 151,
+          "width": 480,
+          "height": 31
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Porque é que isto importa",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 120,
+          "width": 480,
+          "height": 31
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "span.pl",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 341,
+          "right": 1009.95,
+          "bottom": 1135.31,
+          "width": 939.95,
+          "height": 794.31
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Uma obra sem projecto aprovado pode ser embargada, multada e, no pior caso, . Cada gasto antes do licenciamento é um kwanza em risco: o terreno tem de estar , o projecto assinado por um técnico habilitado e o orçamento fechado por escrito, com prazos e fases definidos, antes de se assentar o primeiro tijolo.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 341,
+          "width": 939.95,
+          "height": 794.31
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "span.pl > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 346.17,
+          "top": 486.06,
+          "right": 596.88,
+          "bottom": 555.06,
+          "width": 250.71,
+          "height": 69
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "demolida",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 346.17,
+          "y": 486.06,
+          "width": 250.71,
+          "height": 69
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "span.pl > b:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 780.64,
+          "top": 486.06,
+          "right": 991.64,
+          "bottom": 555.06,
+          "width": 211,
+          "height": 69
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "kwanza",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 780.64,
+          "y": 486.06,
+          "width": 211,
+          "height": 69
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "span.pl > b:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 219.14,
+          "top": 703.66,
+          "right": 497.78,
+          "bottom": 772.66,
+          "width": 278.64,
+          "height": 69
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "legalizado",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 219.14,
+          "y": 703.66,
+          "width": 278.64,
+          "height": 69
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "#b1 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 1372.62,
+          "right": 1010,
+          "bottom": 1397.31,
+          "width": 940,
+          "height": 24.69
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Zero surpresas.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1372.62,
+          "width": 940,
+          "height": 24.69
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 5.444,
+        "selector": "#b2 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 250,
+          "top": 1606.14,
+          "right": 950,
+          "bottom": 1616.45,
+          "width": 700,
+          "height": 10.31
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Zero atrasos.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 4,
+          "end": 9.2
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 250,
+          "y": 1606.14,
+          "width": 700,
+          "height": 10.31
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 7,
+        "selector": "#gB",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 250.55,
+          "top": 133.5,
+          "right": 1140,
+          "bottom": 935.06,
+          "width": 889.45,
+          "height": 801.56
+        },
+        "containerSelector": "#sB",
+        "text": "02",
+        "fixHint": "Text is 889px x 802px inside 1080px x 1920px and overflows by up to 60px; widen the container to at least ~1140px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 250.55,
+          "y": 133.5,
+          "width": 889.45,
+          "height": 801.56
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 10.111,
+        "selector": "#gC",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 0,
+          "top": 96.58,
+          "right": 864.43,
+          "bottom": 1462.42,
+          "width": 864.43,
+          "height": 1365.84
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "03",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 8.9,
+          "end": 14
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 96.58,
+          "width": 864.43,
+          "height": 1365.84
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 10.111,
+        "selector": "#mC",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 120,
+          "right": 319.61,
+          "bottom": 151,
+          "width": 249.61,
+          "height": 31
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Próximo passo",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 8.9,
+          "end": 14
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 120,
+          "width": 249.61,
+          "height": 31
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 10.111,
+        "selector": "#c1 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 520,
+          "right": 590,
+          "bottom": 722.05,
+          "width": 520,
+          "height": 202.05
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "Um só",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 8.9,
+          "end": 14
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 520,
+          "width": 520,
+          "height": 202.05
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 10.111,
+        "selector": "#c2 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 760,
+          "right": 970,
+          "bottom": 1037.17,
+          "width": 900,
+          "height": 277.17
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "parceiro",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 8.9,
+          "end": 14
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 760,
+          "width": 900,
+          "height": 277.17
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 10.111,
+        "selector": "#c3 > span:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 1232.33,
+          "right": 1010,
+          "bottom": 1255.75,
+          "width": 940,
+          "height": 23.42
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "do traço à chave.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 8.9,
+          "end": 14
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1232.33,
+          "width": 940,
+          "height": 23.42
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 11.667,
+        "selector": "#gC",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": -30,
+          "top": 373.5,
+          "right": 859.45,
+          "bottom": 1175.06,
+          "width": 889.45,
+          "height": 801.56
+        },
+        "containerSelector": "#sC",
+        "text": "03",
+        "fixHint": "Text is 889px x 802px inside 1080px x 1920px and overflows by up to 30px; widen the container to at least ~1110px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 30
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -30,
+          "y": 373.5,
+          "width": 889.45,
+          "height": 801.56
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 11.667,
+        "selector": "#c1 > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 70,
+          "top": 472.63,
+          "right": 590.47,
+          "bottom": 713.63,
+          "width": 520.47,
+          "height": 241
+        },
+        "containerSelector": "#c1",
+        "text": "Um só",
+        "fixHint": "Text is 520px x 241px inside 520px x 202px and overflows by up to 47px; increase the container height to at least ~249px or shrink font-size from 217px to ~182px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 70,
+          "top": 520,
+          "right": 590,
+          "bottom": 722.05,
+          "width": 520,
+          "height": 202.05
+        },
+        "overflow": {
+          "top": 47.37
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 472.63,
+          "width": 520.47,
+          "height": 241
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 11.667,
+        "selector": "#c2 > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 70,
+          "top": 784.06,
+          "right": 970.44,
+          "bottom": 1063.93,
+          "width": 900.44,
+          "height": 279.87
+        },
+        "containerSelector": "#c2",
+        "text": "parceiro",
+        "fixHint": "Text is 900px x 280px inside 900px x 277px and overflows by up to 27px; increase the container height to at least ~304px or shrink font-size from 299px to ~296px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 70,
+          "top": 760,
+          "right": 970,
+          "bottom": 1037.17,
+          "width": 900,
+          "height": 277.17
+        },
+        "overflow": {
+          "bottom": 26.76
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 784.06,
+          "width": 900.44,
+          "height": 279.87
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 11.667,
+        "selector": "#c3 > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 70,
+          "top": 1100.63,
+          "right": 1010.42,
+          "bottom": 1290.63,
+          "width": 940.42,
+          "height": 190
+        },
+        "containerSelector": "#c3",
+        "text": "do traço à chave.",
+        "fixHint": "Text is 940px x 190px inside 940px x 126px and overflows by up to 35px; increase the container height to at least ~190px or shrink font-size from 134px to ~89px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 70,
+          "top": 1130,
+          "right": 1010,
+          "bottom": 1255.75,
+          "width": 940,
+          "height": 125.75
+        },
+        "overflow": {
+          "top": 29.37,
+          "bottom": 34.88
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1100.63,
+          "width": 940.42,
+          "height": 190
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "error",
+        "time": 11.667,
+        "selector": "#cF",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 70,
+          "top": 1730,
+          "right": 670,
+          "bottom": 1770,
+          "width": 600,
+          "height": 40
+        },
+        "containerSelector": "#root > div:nth-of-type(5)",
+        "text": "WhatsApp +244 000 000 000",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 8.9,
+          "end": 14
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1730,
+          "width": 600,
+          "height": 40
+        },
+        "firstSeen": 11.667,
+        "lastSeen": 13.967,
+        "occurrences": 3,
+        "heldMs": 745.000000000001,
+        "times": [
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 2.333,
+        "selector": "#gA",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -40,
+          "top": 880,
+          "right": 702.25,
+          "bottom": 1600,
+          "width": 742.25,
+          "height": 720
+        },
+        "containerSelector": "#sA",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 40
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -40,
+          "y": 880,
+          "width": 742.25,
+          "height": 720
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 4.125,
+        "selector": "#a4 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 113.38,
+          "top": 1220,
+          "right": 973.38,
+          "bottom": 1487.81,
+          "width": 860,
+          "height": 267.81
+        },
+        "containerSelector": "#b1 > span:nth-of-type(1)",
+        "text": "projecte.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 113.38,
+          "y": 1220,
+          "width": 860,
+          "height": 267.81
+        },
+        "firstSeen": 4.125,
+        "lastSeen": 4.25,
+        "occurrences": 2,
+        "heldMs": 125,
+        "times": [
+          4.125,
+          4.25
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "warning",
+        "time": 7,
+        "selector": "#gB",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 250.55,
+          "top": -138,
+          "right": 1140,
+          "bottom": 1217,
+          "width": 889.45,
+          "height": 1355
+        },
+        "containerSelector": "#root",
+        "text": "02",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 60,
+          "top": 138
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 250.55,
+          "y": -138,
+          "width": 889.45,
+          "height": 1355
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 7,
+        "selector": "#gB",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 250.55,
+          "top": 180,
+          "right": 1140,
+          "bottom": 900,
+          "width": 889.45,
+          "height": 720
+        },
+        "containerSelector": "#sB",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 60
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 250.55,
+          "y": 180,
+          "width": 889.45,
+          "height": 720
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 9,
+        "selector": "span.pl",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 82.92,
+          "top": 341,
+          "right": 1022.87,
+          "bottom": 1135.31,
+          "width": 939.95,
+          "height": 794.31
+        },
+        "containerSelector": "#c1 > span:nth-of-type(1)",
+        "text": "Uma obra sem projecto aprovado pode ser embargada, multada e, no pior caso, demolida. Cada kwanza gasto antes do licenciamento é um kwanza em risco: o terreno tem de estar legalizado, o projecto assinado por um técnico habilitado e o orçamento fechado por escrito, com prazos e fases definidos, antes de se assentar o primeiro tijolo.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 82.92,
+          "y": 341,
+          "width": 939.95,
+          "height": 794.31
+        },
+        "firstSeen": 9,
+        "lastSeen": 9.125,
+        "occurrences": 2,
+        "heldMs": 125,
+        "times": [
+          9,
+          9.125
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 11.667,
+        "selector": "#gC",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -30,
+          "top": 420,
+          "right": 859.45,
+          "bottom": 1140,
+          "width": 889.45,
+          "height": 720
+        },
+        "containerSelector": "#sC",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 30
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -30,
+          "y": 420,
+          "width": 889.45,
+          "height": 720
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 13.967,
+        "selector": "div.d1",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -105.74,
+          "top": -255.53,
+          "right": 1297.73,
+          "bottom": 2239.53,
+          "width": 1403.47,
+          "height": 2495.06
+        },
+        "containerSelector": "div.env.env-concrete",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 105.74,
+          "right": 217.73,
+          "top": 255.53,
+          "bottom": 319.53
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -105.74,
+          "y": -255.53,
+          "width": 1403.47,
+          "height": 2495.06
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 13.967,
+        "occurrences": 10,
+        "heldMs": 745.000000000001,
+        "times": [
+          0.778,
+          2.333,
+          3.889,
+          5.444,
+          7,
+          8.556,
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "selector": "#gA",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 562,
+          "width": 725.74,
+          "height": 1355
+        },
+        "time": 0.778,
+        "rect": {
+          "left": 0,
+          "top": 562,
+          "right": 725.74,
+          "bottom": 1917,
+          "width": 725.74,
+          "height": 1355
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "01",
+        "message": "<div> \"01\" is outside the safe area: TikTok (left and bottom edges), Instagram Reels (left and bottom edges), YouTube Shorts (left and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "selector": "#mA",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 120.01,
+          "width": 499.2,
+          "height": 31
+        },
+        "time": 0.778,
+        "rect": {
+          "left": 70,
+          "top": 120.01,
+          "right": 569.2,
+          "bottom": 151.01,
+          "width": 499.2,
+          "height": 31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Manifesto · Obra bem feita",
+        "message": "<div> \"Manifesto · Obra bem feita\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "selector": "#a1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 380,
+          "width": 940,
+          "height": 113.22
+        },
+        "time": 0.778,
+        "rect": {
+          "left": 70,
+          "top": 380,
+          "right": 1010,
+          "bottom": 493.22,
+          "width": 940,
+          "height": 113.22
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Antes de construir,",
+        "message": "<span> \"Antes de construir,\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "selector": "#a2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 170,
+          "y": 826.18,
+          "width": 760,
+          "height": 15.96
+        },
+        "time": 0.778,
+        "rect": {
+          "left": 170,
+          "top": 826.18,
+          "right": 930,
+          "bottom": 842.14,
+          "width": 760,
+          "height": 15.96
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "legalize.",
+        "message": "<span> \"legalize.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "selector": "#a3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1094.13,
+          "width": 940,
+          "height": 21.89
+        },
+        "time": 0.778,
+        "rect": {
+          "left": 70,
+          "top": 1094.13,
+          "right": 1010,
+          "bottom": 1116.02,
+          "width": 940,
+          "height": 21.89
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Antes de legalizar,",
+        "message": "<span> \"Antes de legalizar,\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "selector": "#a4 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 1470.7,
+          "width": 860,
+          "height": 17.11
+        },
+        "time": 0.778,
+        "rect": {
+          "left": 120,
+          "top": 1470.7,
+          "right": 980,
+          "bottom": 1487.81,
+          "width": 860,
+          "height": 17.11
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "projecte.",
+        "message": "<span> \"projecte.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "selector": "#gB",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 247.87,
+          "y": 0,
+          "width": 832.13,
+          "height": 1217
+        },
+        "time": 5.444,
+        "rect": {
+          "left": 247.87,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1217,
+          "width": 832.13,
+          "height": 1217
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "02",
+        "message": "<div> \"02\" is outside the safe area: TikTok (top and right edges), Instagram Reels (top and right edges), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "selector": "#mB",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 120,
+          "width": 480,
+          "height": 31
+        },
+        "time": 5.444,
+        "rect": {
+          "left": 70,
+          "top": 120,
+          "right": 550,
+          "bottom": 151,
+          "width": 480,
+          "height": 31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Porque é que isto importa",
+        "message": "<div> \"Porque é que isto importa\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "selector": "#pB",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 341,
+          "width": 939.95,
+          "height": 794.31
+        },
+        "time": 5.444,
+        "rect": {
+          "left": 70,
+          "top": 341,
+          "right": 1009.95,
+          "bottom": 1135.31,
+          "width": 939.95,
+          "height": 794.31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Uma obra sem projecto aprovado pode ser embargad",
+        "message": "<div> \"Uma obra sem projecto aprovado pode ser embargad\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "selector": "#b1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1372.62,
+          "width": 940,
+          "height": 24.69
+        },
+        "time": 5.444,
+        "rect": {
+          "left": 70,
+          "top": 1372.62,
+          "right": 1010,
+          "bottom": 1397.31,
+          "width": 940,
+          "height": 24.69
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Zero surpresas.",
+        "message": "<span> \"Zero surpresas.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "selector": "#b2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 250,
+          "y": 1606.14,
+          "width": 700,
+          "height": 10.31
+        },
+        "time": 5.444,
+        "rect": {
+          "left": 250,
+          "top": 1606.14,
+          "right": 950,
+          "bottom": 1616.45,
+          "width": 700,
+          "height": 10.31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Zero atrasos.",
+        "message": "<span> \"Zero atrasos.\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.444,
+        "lastSeen": 8.556,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7,
+          8.556
+        ]
+      },
+      {
+        "selector": "#gC",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 96.58,
+          "width": 864.43,
+          "height": 1365.84
+        },
+        "time": 10.111,
+        "rect": {
+          "left": 0,
+          "top": 96.58,
+          "right": 864.43,
+          "bottom": 1462.42,
+          "width": 864.43,
+          "height": 1365.84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "03",
+        "message": "<div> \"03\" is outside the safe area: TikTok (left and top and right and bottom edges), Instagram Reels (left and top and bottom edges), YouTube Shorts (left and top and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "selector": "#mC",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 120,
+          "width": 249.61,
+          "height": 31
+        },
+        "time": 10.111,
+        "rect": {
+          "left": 70,
+          "top": 120,
+          "right": 319.61,
+          "bottom": 151,
+          "width": 249.61,
+          "height": 31
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Próximo passo",
+        "message": "<div> \"Próximo passo\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "selector": "#c1 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 520,
+          "width": 520,
+          "height": 202.05
+        },
+        "time": 10.111,
+        "rect": {
+          "left": 70,
+          "top": 520,
+          "right": 590,
+          "bottom": 722.05,
+          "width": 520,
+          "height": 202.05
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Um só",
+        "message": "<span> \"Um só\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "selector": "#c2 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 760,
+          "width": 900,
+          "height": 277.17
+        },
+        "time": 10.111,
+        "rect": {
+          "left": 70,
+          "top": 760,
+          "right": 970,
+          "bottom": 1037.17,
+          "width": 900,
+          "height": 277.17
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "parceiro",
+        "message": "<span> \"parceiro\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "selector": "#c3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1232.33,
+          "width": 940,
+          "height": 23.42
+        },
+        "time": 10.111,
+        "rect": {
+          "left": 70,
+          "top": 1232.33,
+          "right": 1010,
+          "bottom": 1255.75,
+          "width": 940,
+          "height": 23.42
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "do traço à chave.",
+        "message": "<span> \"do traço à chave.\" is outside the safe area: TikTok (left and right edges), Instagram Reels (bottom edge), YouTube Shorts (right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "selector": "#cF",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1730,
+          "width": 600,
+          "height": 40
+        },
+        "time": 11.667,
+        "rect": {
+          "left": 70,
+          "top": 1730,
+          "right": 670,
+          "bottom": 1770,
+          "width": 600,
+          "height": 40
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "WhatsApp +244 000 000 000",
+        "message": "<div> \"WhatsApp +244 000 000 000\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 11.667,
+        "lastSeen": 13.967,
+        "occurrences": 3,
+        "heldMs": 745.000000000001,
+        "times": [
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 0.778,
+        "selector": "#gA",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -16.51,
+          "top": 562,
+          "right": 725.74,
+          "bottom": 1917,
+          "width": 742.25,
+          "height": 1355
+        },
+        "containerSelector": "#root",
+        "text": "01",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 16.51
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -16.51,
+          "y": 562,
+          "width": 742.25,
+          "height": 1355
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 3.889,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.778,
+        "selector": "#a1 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 70,
+          "top": 390.61,
+          "right": 1010,
+          "bottom": 501.3,
+          "width": 940,
+          "height": 110.69
+        },
+        "containerSelector": "#a1",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 70,
+          "top": 380,
+          "right": 1010,
+          "bottom": 493.22,
+          "width": 940,
+          "height": 113.22
+        },
+        "overflow": {
+          "bottom": 8.08
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 390.61,
+          "width": 940,
+          "height": 110.69
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 0.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.778
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.778,
+        "selector": "#a2 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 170,
+          "top": 876.18,
+          "right": 930,
+          "bottom": 1115.79,
+          "width": 760,
+          "height": 239.61
+        },
+        "containerSelector": "#a2",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 170,
+          "top": 600,
+          "right": 930,
+          "bottom": 842.14,
+          "width": 760,
+          "height": 242.14
+        },
+        "overflow": {
+          "bottom": 273.65
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 170,
+          "y": 876.18,
+          "width": 760,
+          "height": 239.61
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 0.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.778
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.778,
+        "selector": "#a3 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 70,
+          "top": 1131.13,
+          "right": 1010,
+          "bottom": 1244.62,
+          "width": 940,
+          "height": 113.48
+        },
+        "containerSelector": "#a3",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 70,
+          "top": 1000,
+          "right": 1010,
+          "bottom": 1116.02,
+          "width": 940,
+          "height": 116.02
+        },
+        "overflow": {
+          "bottom": 128.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1131.13,
+          "width": 940,
+          "height": 113.48
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 0.778,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.778
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.778,
+        "selector": "#a4 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 120,
+          "top": 1525.7,
+          "right": 980,
+          "bottom": 1790.98,
+          "width": 860,
+          "height": 265.28
+        },
+        "containerSelector": "#a4",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 120,
+          "top": 1220,
+          "right": 980,
+          "bottom": 1487.81,
+          "width": 860,
+          "height": 267.81
+        },
+        "overflow": {
+          "bottom": 303.17
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 1525.7,
+          "width": 860,
+          "height": 265.28
+        },
+        "firstSeen": 0.778,
+        "lastSeen": 2.333,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.778,
+          2.333
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 2.333,
+        "selector": "#a4 > span:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 120,
+          "top": 1261.53,
+          "right": 980.47,
+          "bottom": 1531.87,
+          "width": 860.47,
+          "height": 270.34
+        },
+        "containerSelector": "#a4",
+        "text": "projecte.",
+        "fixHint": "Text is 860px x 270px inside 860px x 268px and overflows by up to 44px; increase the container height to at least ~312px or shrink font-size from 288px to ~286px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 120,
+          "top": 1220,
+          "right": 980,
+          "bottom": 1487.81,
+          "width": 860,
+          "height": 267.81
+        },
+        "overflow": {
+          "bottom": 44.06
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120,
+          "y": 1261.53,
+          "width": 860.47,
+          "height": 270.34
+        },
+        "firstSeen": 2.333,
+        "lastSeen": 3.889,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          2.333,
+          3.889
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.444,
+        "selector": "#b1 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 70,
+          "top": 1415.62,
+          "right": 1010,
+          "bottom": 1550.4,
+          "width": 940,
+          "height": 134.78
+        },
+        "containerSelector": "#b1",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 70,
+          "top": 1260,
+          "right": 1010,
+          "bottom": 1397.31,
+          "width": 940,
+          "height": 137.31
+        },
+        "overflow": {
+          "bottom": 153.09
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1415.62,
+          "width": 940,
+          "height": 134.78
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 5.444,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.444
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.444,
+        "selector": "#b2 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 250,
+          "top": 1636.14,
+          "right": 950,
+          "bottom": 1780.06,
+          "width": 700,
+          "height": 143.92
+        },
+        "containerSelector": "#b2",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 250,
+          "top": 1470,
+          "right": 950,
+          "bottom": 1616.45,
+          "width": 700,
+          "height": 146.45
+        },
+        "overflow": {
+          "bottom": 163.61
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 250,
+          "y": 1636.14,
+          "width": 700,
+          "height": 143.92
+        },
+        "firstSeen": 5.444,
+        "lastSeen": 7,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          5.444,
+          7
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 10.111,
+        "selector": "#gC",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -32.13,
+          "top": 96.58,
+          "right": 864.43,
+          "bottom": 1462.42,
+          "width": 896.56,
+          "height": 1365.84
+        },
+        "containerSelector": "#root",
+        "text": "03",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 32.13
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -32.13,
+          "y": 96.58,
+          "width": 896.56,
+          "height": 1365.84
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 13.967,
+        "occurrences": 4,
+        "heldMs": 745.000000000001,
+        "times": [
+          10.111,
+          11.667,
+          13.222,
+          13.967
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.111,
+        "selector": "#c2 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 70,
+          "top": 788.99,
+          "right": 970,
+          "bottom": 1063.63,
+          "width": 900,
+          "height": 274.64
+        },
+        "containerSelector": "#c2",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 70,
+          "top": 760,
+          "right": 970,
+          "bottom": 1037.17,
+          "width": 900,
+          "height": 277.17
+        },
+        "overflow": {
+          "bottom": 26.46
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 788.99,
+          "width": 900,
+          "height": 274.64
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 10.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.111
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 10.111,
+        "selector": "#c3 > span:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 70,
+          "top": 1272.33,
+          "right": 1010,
+          "bottom": 1395.55,
+          "width": 940,
+          "height": 123.22
+        },
+        "containerSelector": "#c3",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 70,
+          "top": 1130,
+          "right": 1010,
+          "bottom": 1255.75,
+          "width": 940,
+          "height": 125.75
+        },
+        "overflow": {
+          "bottom": 139.8
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1272.33,
+          "width": 940,
+          "height": 123.22
+        },
+        "firstSeen": 10.111,
+        "lastSeen": 10.111,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          10.111
+        ]
+      }
+    ],
+    "duration": 14,
+    "samples": [
+      0.778,
+      2.333,
+      3.889,
+      5.444,
+      7,
+      8.556,
+      10.111,
+      11.667,
+      13.222,
+      13.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 65,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.778,
+      3.889,
+      7,
+      10.111,
+      13.222
+    ],
+    "checked": 26,
+    "passed": 26
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"Manifesto · Obra bem feita\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Manifesto · Obra bem feita",
+        "selector": "#mA",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 124.05,
+          "width": 499.2,
+          "height": 31
+        },
+        "time": 0.375,
+        "times": [
+          0.375,
+          4.375,
+          9.25
+        ],
+        "fontPx": 24,
+        "floorPx": 28,
+        "seconds": 4,
+        "elements": [
+          {
+            "selector": "#mA",
+            "text": "Manifesto · Obra bem feita",
+            "fontPx": 24,
+            "time": 0.375,
+            "seconds": 4
+          },
+          {
+            "selector": "#mB",
+            "text": "Porque é que isto importa",
+            "fontPx": 24,
+            "time": 4.375,
+            "seconds": 4.875
+          },
+          {
+            "selector": "#mC",
+            "text": "Próximo passo",
+            "fontPx": 24,
+            "time": 9.25,
+            "seconds": 4.75
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Uma obra sem projecto aprovado pode ser embargada, multad...\" (56 words) is on screen 4.60 s (±0.01 s), under its 12.98 s floor: hold it about 0.5 s + 0.3 s a word (17.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Uma obra sem projecto aprovado pode ser embargada, multada e, no pior caso, demolida. Cada kwanza gasto antes do licenciamento é um kwanza em risco: o terreno tem de estar legalizado, o projecto assinado por um técnico habilitado e o orçamento fechado por escrito, com prazos e fases definidos, antes de se assentar o primeiro tijolo.",
+        "selector": "#pB",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 351.16,
+          "width": 939.95,
+          "height": 794.3199999999999
+        },
+        "time": 4.539,
+        "words": 56,
+        "seconds": 4.602,
+        "floorSeconds": 12.975,
+        "measured": [
+          {
+            "time": 4.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 4.5,
+            "opacity": 0.44,
+            "heightPx": 794
+          },
+          {
+            "time": 4.625,
+            "opacity": 0.72,
+            "heightPx": 794
+          },
+          {
+            "time": 4.75,
+            "opacity": 0.9,
+            "heightPx": 794
+          },
+          {
+            "time": 4.875,
+            "opacity": 0.97,
+            "heightPx": 794
+          },
+          {
+            "time": 5,
+            "opacity": 0.99,
+            "heightPx": 794
+          },
+          {
+            "time": 8.75,
+            "opacity": 1,
+            "heightPx": 794
+          },
+          {
+            "time": 8.875,
+            "opacity": 0.98,
+            "heightPx": 794
+          },
+          {
+            "time": 9,
+            "opacity": 0.89,
+            "heightPx": 794
+          },
+          {
+            "time": 9.125,
+            "opacity": 0.63,
+            "heightPx": 794
+          },
+          {
+            "time": 9.25,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.5,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 112
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
