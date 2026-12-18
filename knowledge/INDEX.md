@@ -28,3 +28,4 @@ Deeper vendored craft guides: `library/openmontage/skills/creative/*.md` and `me
 - `16-niches.md` — 12 niche themes + playbooks (toolkit/themes).
 - `17-mograph-editing-craft.md` — camera language, rhythm, captions, overlays, 3D assets, tracking, edit recipes.
 - `18-master-standard-anti-slop.md` — slop tells, master habits → our implementation, pre-show loop (READ before any motion job).
+| 19 | knowledge/19-project-explainer-videos.md | Explainer films from our own project assets: master's questions, plan/render presentation, formats, brand bug |

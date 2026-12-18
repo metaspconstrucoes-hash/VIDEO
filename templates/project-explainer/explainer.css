@@ -1,0 +1,35 @@
+*{margin:0;padding:0;box-sizing:border-box}html,body{width:{{W}}px;height:{{H}}px;overflow:hidden;background:{{GROUND}}}
+#root{position:relative;width:{{W}}px;height:{{H}}px;overflow:hidden;background:{{GROUND}};color:{{INK}};font-family:'Manrope',sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden}
+.stage{position:absolute;overflow:hidden;background:#0a0d14;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.stage .mv,.stage .pw{position:absolute;will-change:transform}.mv img,.pw img{width:100%;height:100%;display:block}
+.bk{position:absolute;inset:0;filter:blur(38px) brightness(.55) saturate(1.1);transform:scale(1.15)}
+.fr{position:absolute;border:1px solid rgba(242,246,251,.16);pointer-events:none;z-index:5}
+.cm{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;z-index:6;pointer-events:none}
+.cm::before,.cm::after{content:"";position:absolute;background:{{ACC}}}.cm::before{left:12px;top:0;width:2px;height:26px}.cm::after{left:0;top:12px;width:26px;height:2px}
+.scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,9,17,.25),rgba(5,9,17,0) 30%,rgba(5,9,17,.15) 55%,rgba(5,9,17,.82))}.scrim.full{background:linear-gradient(180deg,rgba(5,9,17,.55),rgba(5,9,17,.7))}
+.tx{position:absolute;display:flex;flex-direction:column;gap:calc(14px*{{U}});overflow:visible}
+.k{font:500 calc(21px*{{U}}) 'JetBrains Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:{{ACC}}}
+.hm{overflow:hidden;padding:.3em 0 .32em;margin:-.3em 0 -.32em}
+.h{font-family:'Sora',sans-serif;font-weight:600;line-height:1.1;letter-spacing:-.025em;color:{{INK}}}
+.h em{line-height:.7}.h em,.s em,.lb em,.pill em,.chip em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:{{ACC}};letter-spacing:-.01em;font-size:1.12em}
+.s{font-weight:500;line-height:1.3;color:{{MUTED}}}
+.big .k{font-size:calc(24px*{{U}})}.big .h{font-weight:700}
+.ghost{position:absolute;font-family:'Sora';font-weight:800;line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(242,246,251,.09);pointer-events:none}
+.rule{position:absolute;width:calc(120px*{{U}});height:3px;background:{{ACC}}}
+.tbg{position:absolute;overflow:hidden}.tbg img{width:100%;height:100%}
+.pill{position:relative;align-self:flex-start;margin-top:calc(30px*{{U}});padding:calc(22px*{{U}}) calc(44px*{{U}});border-radius:999px;background:linear-gradient(90deg,{{ACC2}},{{ACC}});color:#04101f;font:700 calc(34px*{{U}}) 'Sora';letter-spacing:-.01em}
+.stats{position:absolute;display:flex;gap:calc(48px*{{U}});justify-content:space-between}
+.stat{flex:1 1 0;min-width:0;border-top:2px solid rgba(242,246,251,.22);padding-top:calc(18px*{{U}})}
+.n{font-family:'Sora';font-weight:700;letter-spacing:-.03em;line-height:1;color:{{INK}};font-variant-numeric:tabular-nums;white-space:nowrap}
+.lb{font:500 calc(26px*{{U}}) 'Manrope';color:{{MUTED}};margin-top:calc(10px*{{U}})}
+.hl{position:absolute;border:solid {{ACC}};background:rgba(108,196,245,.16);opacity:0}
+.scan{position:absolute;left:0;top:0;width:3px;height:100%;background:{{ACC}};box-shadow:0 0 30px 6px rgba(108,196,245,.55);opacity:0}
+.chip{position:absolute;left:calc(26px*{{U}});bottom:calc(26px*{{U}});padding:calc(14px*{{U}}) calc(22px*{{U}});background:rgba(5,9,17,.88);border-left:3px solid {{ACC}};opacity:0;display:flex;gap:calc(18px*{{U}});align-items:baseline;z-index:7}
+.chip b{font:700 calc(30px*{{U}}) 'Sora';color:{{INK}}}.chip span{font:500 calc(22px*{{U}}) 'JetBrains Mono';color:{{ACC}}}
+.cline{position:absolute;left:0;top:0;width:3px;height:100%;background:#fff;box-shadow:0 0 24px rgba(255,255,255,.6);z-index:4}
+.tag{position:absolute;top:calc(22px*{{U}});padding:calc(8px*{{U}}) calc(16px*{{U}});background:rgba(5,9,17,.8);font:500 calc(19px*{{U}}) 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase;z-index:5}.tag.l{left:calc(22px*{{U}})}.tag.r{right:calc(22px*{{U}})}
+#bug{position:absolute;z-index:60;display:flex;align-items:center;gap:calc(14px*{{U}});opacity:0;pointer-events:none}
+#bug .bn{font:600 1em 'JetBrains Mono';letter-spacing:.24em;color:{{INK}}}#bug .bh{font:500 .95em 'JetBrains Mono';letter-spacing:.14em;color:{{MUTED}}}
+.badge{position:absolute;z-index:6;font:500 calc(17px*{{U}}) 'JetBrains Mono';letter-spacing:.18em;text-transform:uppercase;color:{{MUTED}};opacity:.9}
+.tx>*{flex-shrink:0}

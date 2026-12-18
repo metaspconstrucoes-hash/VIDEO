@@ -113,3 +113,9 @@ Before any risky step (new tool, new API, long render), grep this file for the t
 - Cause: a darkening overlay appended inside `#envbg` with z-index:1 escaped into the root stacking context above the scenes.
 - Fix: give the env host `z-index:0;isolation:isolate`. Prevention: any scrim added to an Env host stays inside an isolated host.
 - Also: overflow-hidden line masks need ≥.5em top padding (with equal negative margin) or accents (Ó, À) are cut. Check accents in every PT-AO snapshot.
+
+## 2026-12-18 — project-explainer builder
+- Plan camera showed the LAST room's zoom at t=0: every `fromTo` renders its from-state immediately and later tweens override earlier ones. Fix: `immediateRender:false` on all but the first tween of a chain.
+- Lint text_box_overflow on headlines inside fixed-height flex boxes: flex children shrink. Fix `.tx>*{flex-shrink:0}`, line-height ≥1.1 (cedilla), mask padding .3em.
+- Real assets carry burned-in labels/disclaimers/title blocks: ALWAYS inspect the file before framing; crop; never show a preliminary study without our "Estudo prévio" badge.
+- Drive downloads land in `/root/.claude/projects/.../tool-results/` as .jpg/.pdf (not inline): copy to scratchpad, rasterise PDFs with `pdftoppm -r 400 -f N -l N`.

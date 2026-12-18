@@ -1,0 +1,24 @@
+{
+  "assets_dir": "assets",
+  "brand": {"mode": "wordmark", "handle": ""},
+  "theme": {"env": "studio"},
+  "grade": "filmic",
+  "captions": {"on": true, "style": "pop", "font": "clean", "max_words": 3, "max_chars": 20},
+  "shots": [
+    {"type": "title", "kicker": "Projecto · Lubango", "head": "Villa *Serra*", "sub": "T4 · 320 m² · piscina", "dur": 3.4, "src": "render_a.jpg",
+     "say": "Esta é a *Villa Serra*, em Lubango."},
+    {"type": "render", "src": "render_a.jpg", "kicker": "Fachada", "head": "Luz *natural* em cada divisão", "sub": "Fachada voltada ao pôr do sol.", "focus": [0.55, 0.45], "zoom": 1.15, "dur": 4.2,
+     "say": "A fachada abre-se ao pôr do sol e inunda a casa de luz natural."},
+    {"type": "render", "src": "pano.jpg", "kicker": "Vista exterior", "head": "Jardim e *piscina*", "sub": "Panorâmica do exterior.", "dur": 4.2, "dir": "ltr",
+     "say": "Lá fora, um jardim amplo e uma piscina para toda a família."},
+    {"type": "plan", "src": "plan.png", "kicker": "Planta", "head": "Cada metro *pensado*", "sub": "Seis divisões, um fluxo contínuo.", "dur": 9.5,
+     "rooms": [{"name": "Sala", "area": "42 m²", "rect": [0.04, 0.06, 0.433, 0.45]}, {"name": "Cozinha", "area": "26 m²", "rect": [0.473, 0.06, 0.267, 0.45]}, {"name": "Suite", "area": "24 m²", "rect": [0.04, 0.56, 0.3, 0.38]}],
+     "say": "Na planta, a sala, a cozinha e a suite ligam-se num fluxo contínuo."},
+    {"type": "compare", "before": "render_b.jpg", "after": "render_a.jpg", "kicker": "Evolução", "head": "Do projecto à *obra*", "dur": 5.0, "before_label": "Projecto", "after_label": "Obra",
+     "say": "Do projecto à obra, sem surpresas."},
+    {"type": "spec", "head": "Em *números*", "dur": 4.2, "items": [{"value": 320, "suffix": " m²", "label": "Área construída"}, {"value": 4, "label": "Quartos"}, {"value": 18, "suffix": " meses", "label": "Prazo de obra"}],
+     "say": "Trezentos e vinte metros quadrados, quatro quartos, dezoito meses."},
+    {"type": "cta", "kicker": "Próximo passo", "head": "Fale *connosco*", "contact": "WhatsApp +244 947 923 813", "dur": 4.0,
+     "say": "Fale connosco no WhatsApp."}
+  ]
+}

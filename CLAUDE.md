@@ -50,6 +50,7 @@ Full decision matrix: `toolbox/INDEX.md`. Short version:
 | Job | First choice | Also |
 | --- | --- | --- |
 | Premium art-directed motion (7 styles, 12 environments, 15 caption fonts, 3D alpha elements, overlays, tracking) | `templates/showcase/README.md` + `knowledge/17` + `knowledge/18` | `toolkit/motion/{env,fx,fit,captions,overlays}.js`, `toolkit/blender/mograph3d.py`, `tools/track_pin.py`, `tools/align_words.py` |
+| Explainer film from OUR project assets (plans, renders; any format 9:16/4:5/1:1/16:9; short or long) | `templates/project-explainer/README.md` + `knowledge/19` | `tools/asset_intake.py`, `training/DRIVE.md` (04_Projects ids) |
 | Niche promo from a spec (any industry, 12 themes) + matching SFX | `motion-kit` skill + `toolkit/README.md` | `toolkit/themes/*`, `tools/sound/auto_sfx.py` |
 | Narrator-led vertical motion film (voice → timeline → picture + mix) | `voiceover-film` skill + `playbooks/voiceover-led-film.md` | `templates/voiceover-film/` |
 | Motion graphics / promo / launch / kinetic type from code | `hyperframes` (HTML → MP4) | `remotion-best-practices` (React), `javascript-animation` |

@@ -44,3 +44,11 @@ Newest first. Record the owner's words where possible.
 - Act as a master (30y motion design / 40y editing): ask "what is missing, what would a master do, how exactly" and do it; must not look AI-generated/slop (knowledge/18).
 - Nothing lives only in chat: templates go to Drive (05_TEMPLATES) and the agent (repo) is updated continuously in the same session.
 - 3D means real 3D motion elements (Blender) like After Effects explainers/viral edits, not only architecture; also captions with demonstrative elements on arbitrary videos; camera moves, tracking, smooth transitions, mograph-style editing.
+
+## 2026-12-18 — project explainer films (owner, direct rules)
+- Use the owner's REAL completed project assets from Drive `04_Projects` (P0 Catedral, P1 Residencial); never self-made stand-ins. Ignore folder "ADD - apagar estes" (outdated).
+- **Do not build the 3D now** (3D models unfinished): use the renders.
+- Floor plans: keep simple; use the CATALOG version (`05 Demonstrativo (catálogo)`); never the full sheet — crop to the DRAWING only (no title block/tables/legend/notes). Plans are not used for measurements: no area/measure callouts.
+- Films in several sizes (9:16, 4:5, 1:1, 16:9; short AND long form); templates easy to edit; minimal brand name/logo present but unobtrusive.
+- Think like a master architect + editor + AE artist + advertiser: ask what is missing, answer it, implement it (knowledge/19).
+- The owner may set timers ("5 past 5"): a scheduled message `trig_018e34jY6BQHpzLiiULcFvtm` was created to resume work at 05:05 Luanda time.

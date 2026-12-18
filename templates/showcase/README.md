@@ -40,3 +40,4 @@ fromTo-only, no linear/default eases, transforms not layout props, one dominant 
 `python3 tools/align_words.py voice.mp3 "script text" --emph "kwanza,30%"` → words.json (offline, ±60–120 ms) or use a real aligner; feed to `Captions.build(tl,"#cap",words,{style:"hormozi"})`. Pin graphics to moving footage: `python3 tools/track_pin.py clip.mp4 --x 540 --y 900 --scale` → `Ov.pin(...)`.
 
 | `kinetic-manifesto` | 9:16, 14 s | Type-only manifesto: night-concrete env, Anton + Instrument Serif italic + Inter + JetBrains Mono, per-line Fit (hero lines vs supporting), ghost outline numerals, long paragraph fitted to box. Verified by snapshot. |
+| `project-explainer/` | 9:16·4:5·1:1·16:9 | Explainer film builder from the company's own plans/renders (see its README, knowledge/19) | Sora, Manrope | any |

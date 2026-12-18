@@ -1,0 +1,186 @@
+{
+ "_about": "REAL assets from the owner's Drive 04_Projects/P1 Residencial (ids in training/DRIVE.md). Copy to examples/assets-real/ (gitignored). Rules: renders only (no 3D), plan = CATALOG page 1 cropped to the drawing only, no measurements/areas/title block, burned-in labels cropped out.",
+ "assets_dir": "assets-real",
+ "brand": {
+  "mode": "wordmark"
+ },
+ "theme": {
+  "env": "studio"
+ },
+ "captions": {
+  "on": true,
+  "style": "pop",
+  "font": "clean",
+  "max_words": 3,
+  "max_chars": 20
+ },
+ "shots": [
+  {
+   "type": "title",
+   "kicker": "Projecto · Estudo prévio",
+   "head": "Casa *Catálogo*",
+   "sub": "Uma casa térrea, luminosa e contemporânea.",
+   "dur": 3.6,
+   "src": "P1_E3_perspectiva.jpg",
+   "crop": [
+    0,
+    0.12,
+    1,
+    0.62
+   ],
+   "say": "Esta é a *Casa Catálogo*, um projecto da METASP."
+  },
+  {
+   "type": "render",
+   "src": "P1_E1_alcado_norte.jpg",
+   "crop": {
+    "default": [
+     0,
+     0.28,
+     1,
+     0.58
+    ],
+    "16x9": [
+     0,
+     0.14,
+     1,
+     0.74
+    ]
+   },
+   "badge": "Estudo prévio",
+   "kicker": "Alçado norte",
+   "head": "Duas águas, *luz* a toda a altura",
+   "sub": "Vidro de piso a tecto e revestimento em madeira.",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "zoom": 1.15,
+   "dur": 4.6,
+   "say": "Duas coberturas inclinadas e vidro de piso a tecto trazem luz natural para dentro.",
+   "layout": {
+    "16x9": "full"
+   }
+  },
+  {
+   "type": "render",
+   "src": "P1_I1_interior_sala.jpg",
+   "crop": {
+    "default": [
+     0,
+     0.09,
+     1,
+     0.79
+    ],
+    "16x9": [
+     0,
+     0.09,
+     1,
+     0.79
+    ]
+   },
+   "badge": "Estudo prévio",
+   "kicker": "Interior",
+   "head": "Sala *ampla* e luminosa",
+   "sub": "Sala, jantar e cozinha num só espaço.",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "zoom": 1.14,
+   "dur": 4.6,
+   "say": "Por dentro, uma sala ampla, com tecto em madeira e luz natural.",
+   "layout": {
+    "16x9": "full"
+   }
+  },
+  {
+   "type": "plan",
+   "src": "P1_Casa_Catalogo.pdf",
+   "page": 1,
+   "crop": [
+    0.1842,
+    0.1981,
+    0.4728,
+    0.5866
+   ],
+   "kicker": "Planta",
+   "head": "Cada espaço *pensado*",
+   "sub": "A zona social de um lado, a zona íntima do outro.",
+   "dur": 9.0,
+   "rooms": [
+    {
+     "name": "Sala, jantar e cozinha",
+     "area": "",
+     "rect": [
+      0.5523,
+      0.1656,
+      0.4302,
+      0.8212
+     ]
+    },
+    {
+     "name": "Zona dos quartos",
+     "area": "",
+     "rect": [
+      0.014,
+      0.2291,
+      0.3465,
+      0.6543
+     ]
+    },
+    {
+     "name": "Terraço",
+     "area": "",
+     "rect": [
+      0.1453,
+      0.0132,
+      0.6884,
+      0.4967
+     ]
+    }
+   ],
+   "say": "Na planta, a zona social de um lado e os quartos do outro, ligados pelo hall."
+  },
+  {
+   "type": "render",
+   "src": "P1_E2_alcado_sul.jpg",
+   "crop": {
+    "default": [
+     0,
+     0.27,
+     1,
+     0.6
+    ],
+    "16x9": [
+     0,
+     0.2,
+     1,
+     0.68
+    ]
+   },
+   "badge": "Estudo prévio",
+   "kicker": "Alçado sul",
+   "head": "Do *projecto* à obra",
+   "sub": "Cada detalhe estudado antes de construir.",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "zoom": 1.14,
+   "dur": 4.4,
+   "say": "Do projecto à obra, cada detalhe estudado antes de construir.",
+   "layout": {
+    "16x9": "full"
+   }
+  },
+  {
+   "type": "cta",
+   "kicker": "Próximo passo",
+   "head": "Vamos *construir*?",
+   "contact": "WhatsApp +244 947 923 813",
+   "dur": 4.0,
+   "say": "Fale connosco no WhatsApp."
+  }
+ ]
+}

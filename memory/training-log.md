@@ -56,3 +56,6 @@ Scores are honest. A failure written down is worth more than a success claimed.
 - 2026-12-16: Ingested Manus study (14 transcripts, analyses, synthesis) → training/inbox/youtube-study-2026-12-16/, distilled to knowledge/15. Owner has no computer now: video files / real audio measurement deferred until owner says so. Next: build motion templates + sound upgrades from what we have (V-labelled rules), test by render.
 - 2026-12-17: Motion Kit (toolkit/) + sfx_kit/auto_sfx added; see lessons.
 - 2026-12-17: 5 showcase templates + Blender villa pipeline (see lessons).
+
+## 2026-12-18 — project-explainer (multi-aspect, real assets)
+One JSON spec → 4 aspect builds (check = 0 errors each) from real P1 Residencial renders + catalog plan page 1 cropped to the drawing; plan tour (room-by-room camera), render fit modes (cover/contain/scan/full-bleed), brand bug minimal. Not yet: sound, chapters/progress, real VO timing, MP4 renders of the new template (draft render only started).
