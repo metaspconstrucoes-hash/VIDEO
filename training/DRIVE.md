@@ -49,6 +49,7 @@ Facts learned from the real files: renders are 1920×1280 (P1) / 1284×1283 (P0 
 | …_1x1_preview.mp4 (2.7 MB) | `1QcL2f1fhFyj1R6Yn1J2nrFaX71P9YOop` | ″ |
 | …_4x5_preview.mp4 (3.0 MB) | `1FUUKuZgQrU747hFpsKSKBPm9FCwBWgiX` | ″ |
 | …_16x9_preview.mp4 (4.6 MB) | `1u2uyJ6oNy8uBSp6x3YpPj-pcXySjO7m6` | ″ (renders full-bleed + lower thirds) |
+| showcase_explainer-3d_9x16_preview.mp4 (1.6 MB) | `1dFJ04mkVw_e2cZhytafrDIC-e6qPPqZb` | 14 s, Blender mograph elements (coin, bars, device, check) + overlays + captions; checked, 0 errors |
 
 ## Folder ids
 root 164ex8WMZqphDWaapnoYFGXCdb2VfdB1I · 01_INBOX 1TGZBGx2HFt6DsiyGz8YVTWK--M5Sf08W · 02_CLIENTS 1mL1Yrf1EifDt6ClH3Zkbf90wzvfnZ-qx · METASP 10VhpPzWbg4_EE1BMQEg7g-qLElYEwNux (01_brand 1ABwIZmjAqGI3PHpmKyRzjUIi-Hp89Bsx, 02_voiceovers 1qHHvbLiCgIXxYFBrdgVeskOlI_Mv0DJz → film-002 1J-qP2q7PYuoR1Xa5Nq3_7ojHS1IGiE21, 03_source-assets 1WeQwVs6QBO8hIwwua01b63dKB9YZCo4Y, 04_deliveries 1d7fhf24lYGXKPFVyMqzmV7cILbpPjW7w → film-002 1hKS_ovJq4dTH8SHvehAK88ff85AWOgmV) · 03_REFERENCE_LIBRARY 1bt046RqUq90NUNLhPIxHY8OM1Sk7b2KW (videos-to-reverse-engineer 16wVMYLPvA3BeqML0Fhlnloi6Ybs-3B1Y, audio-references 1WOYZqmtKLYrZ-shkSqSCEMC4gbR34YB3, tutorial-studies 1ESSIftzXncyeDQ-C8BQiO_JQBOQWmLW1, research-exports 1PdgHfdlBgr6iJBHWXuKCjOMGbcmvTLxj) · 04_ARCHIVE 1LZs6XncxxTLjAWGWPDvJz3zevX_8eTiT.

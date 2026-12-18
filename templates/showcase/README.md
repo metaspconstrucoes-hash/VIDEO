@@ -8,7 +8,7 @@ Hand-designed, not generated from the generic spec builder. Each folder is a com
 | `brutal-pop/` | Neo-brutalist: hard colour blocks, offset shadows, slam-in type, marquee tapes, sticker, colour-wipe cuts | sales, events, retail, restaurants, youth brands | Bebas Neue, Space Grotesk | 9.4 s |
 | `aurora-glass/` | Drifting gradient light, frosted-glass dashboard in 3D, drawing chart line, floating KPIs, glowing CTA | SaaS, fintech, clinics/apps, tech | Sora, Manrope | 10.4 s |
 | `editorial-swiss/` | Swiss/editorial: oversized grotesk + italic serif accent, rules that draw, indexed service list that lights in turn, full-bleed colour CTA | studios, agencies, consultancies, architecture | Inter, Playfair Display | 10.2 s |
-| `explainer-3d/` | Explainer with **Blender 3D elements** (coin, bars, device, check) as alpha WebM over a drifting-light scene + captions + drawn circle/arrow/callouts + continuous camera push/punch/pull-back | any explanation video | Inter | 14 s |
+| `explainer-3d/` (verified 2026-12-18: check 0 errors, rendered; elements via `toolkit/blender/render_elements.sh`) | Explainer with **Blender 3D elements** (coin, bars, device, check) as alpha WebM over a drifting-light scene + captions + drawn circle/arrow/callouts + continuous camera push/punch/pull-back | any explanation video | Inter | 14 s |
 | `environments-lab/` | Specimen of the 12 textured environments (`toolkit/motion/env.js`) with varied display faces | backgrounds for any job | Anton, Instrument Serif, Syne… | 26 s |
 | `captions-lab/` | Specimen of the 12 caption styles (`toolkit/motion/captions.js`) — copy the style you need | captions on any video | 15 font presets × 10 positions, short+long copy | 51 s |
 

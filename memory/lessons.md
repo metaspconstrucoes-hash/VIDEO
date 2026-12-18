@@ -101,3 +101,6 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 - Texture sources that work headless in Chromium: SVG feTurbulence (+feDiffuseLighting for paper/concrete relief), seeded particles, conic-gradient rays, SVG perspective grid. Grain = tiled noise jittered at 12 fps on overlay blend, 7–10 %.
 - Caption fit rule that gives variety: target width fraction by copy length (≤10 ch 84 %, ≤18 74 %, ≤26 66 %, else 58 %), cap multiplier 4× for ≤6 ch.
 - Alpha 3D: Cycles film_transparent → RGBA PNG → VP9 yuva420p WebM; ~3.5–5 s/frame at 720², 32 samples, 4 cores. Tracker (LK optical flow + median) = 0.74 px mean error on a synthetic pan.
+
+## 2026-12-18 — 3D elements in HyperFrames
+`<video>` element clips must be top-level (not inside timed `.scene.clip`): give each its own data-start/duration/track and animate its opacity with the scene's fades. Put big CTA text away from the element's footprint (check disc = y 440–1300 of 1920) or captions/CTA collide. Premium look needs the softbox/DOF setup in `mograph3d.py`; re-render older elements after look changes (`render_elements.sh`).
