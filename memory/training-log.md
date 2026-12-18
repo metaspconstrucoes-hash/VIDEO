@@ -59,3 +59,4 @@ Scores are honest. A failure written down is worth more than a success claimed.
 
 ## 2026-12-18 — project-explainer (multi-aspect, real assets)
 One JSON spec → 4 aspect builds (check = 0 errors each) from real P1 Residencial renders + catalog plan page 1 cropped to the drawing; plan tour (room-by-room camera), render fit modes (cover/contain/scan/full-bleed), brand bug minimal. Not yet: sound, chapters/progress, real VO timing, MP4 renders of the new template (draft render only started).
+- 2026-12-18: Built the instructions → video pipeline (MVS v1) in METASP_0; playbooks/instructions-to-video.md. Tests 10/10 + editor 30/30.

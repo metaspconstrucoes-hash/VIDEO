@@ -57,3 +57,9 @@ Format: **date — decision** · Options · Chosen · Why · Revisit when.
 
 ## 2026-12-18 — project films come from our own files, one spec, four formats
 Decision: `templates/project-explainer` builds 9:16, 4:5, 1:1, 16:9 from one JSON spec using the owner's real renders and the CATALOG plan (cropped to the drawing). Trade-off: auto fit modes (cover/contain/scan/full-bleed) instead of hand-framing every shot; per-aspect `crop`/`layout` overrides exist for the cases where auto is not enough. Project 3D models and the invented villa are not used; generic mograph 3D elements (coin/bars/device/check) ARE allowed (owner clarification). Previews + source pack on Drive 05_TEMPLATES (ids in training/DRIVE.md).
+
+## 2026-12-18 — Owner direction: "input (message or code) → output always a video"
+- Owner: stop building each video from scratch. Explain once → produce instructions (code) → infrastructure places everything; usable by any agent and by hand.
+- Chosen: **METASP Video Script (MVS v1)** in repo METASP_0 (`video/script/`, branch `claude/video-editor`). One JSON = one video in any of 4 formats. Compiler `video/src/ve-script.js` (10 blocks: photo, video, title, plan, list, stat, compare, quote, logo, cta; voice word-sync `until`/`fit`; captions; repairs + report; brand contact rule; PT-AO spelling). Renderer `node video/tools/render.mjs x.mvs.json` → light MP4 + editable `projecto.json`. Editor tab «Instruções» (text → Claude → JSON → editable video).
+- Why: a 31 s video renders in ~25 s; same instructions → same video; every layer stays editable.
+- Perplexity CapCut-class spec (5 parts) kept as reference only: METASP_0 `video/docs/spec/`.
