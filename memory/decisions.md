@@ -63,3 +63,4 @@ Decision: `templates/project-explainer` builds 9:16, 4:5, 1:1, 16:9 from one JSO
 - Chosen: **METASP Video Script (MVS v1)** in repo METASP_0 (`video/script/`, branch `claude/video-editor`). One JSON = one video in any of 4 formats. Compiler `video/src/ve-script.js` (10 blocks: photo, video, title, plan, list, stat, compare, quote, logo, cta; voice word-sync `until`/`fit`; captions; repairs + report; brand contact rule; PT-AO spelling). Renderer `node video/tools/render.mjs x.mvs.json` → light MP4 + editable `projecto.json`. Editor tab «Instruções» (text → Claude → JSON → editable video).
 - Why: a 31 s video renders in ~25 s; same instructions → same video; every layer stays editable.
 - Perplexity CapCut-class spec (5 parts) kept as reference only: METASP_0 `video/docs/spec/`.
+- Drive 05_TEMPLATES demos (from instructions): P1 A `196-pa8z8cf8gcbfkISCTd0AMRsfoGNDr`, todos-os-blocos 9:16 `161LTo9He9llNH0Rxr_wGAGnRin1lWuXj`, 16:9 `1EhW3SAJHTMXP-IszQzojhM09dTKxqbtc`.
