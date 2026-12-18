@@ -47,7 +47,7 @@ Newest first. Record the owner's words where possible.
 
 ## 2026-12-18 — project explainer films (owner, direct rules)
 - Use the owner's REAL completed project assets from Drive `04_Projects` (P0 Catedral, P1 Residencial); never self-made stand-ins. Ignore folder "ADD - apagar estes" (outdated).
-- **Do not build the 3D now** (3D models unfinished): use the renders.
+- **Do not use the invented 3D house (villa.py) nor the owner's unfinished project 3D models**: use the renders. CLARIFIED same day: the generic mograph 3D ELEMENTS (coin, bars, device, check…) are allowed and wanted in explainers.
 - Floor plans: keep simple; use the CATALOG version (`05 Demonstrativo (catálogo)`); never the full sheet — crop to the DRAWING only (no title block/tables/legend/notes). Plans are not used for measurements: no area/measure callouts.
 - Films in several sizes (9:16, 4:5, 1:1, 16:9; short AND long form); templates easy to edit; minimal brand name/logo present but unobtrusive.
 - Think like a master architect + editor + AE artist + advertiser: ask what is missing, answer it, implement it (knowledge/19).

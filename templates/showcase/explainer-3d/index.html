@@ -22,21 +22,21 @@
  <div class="ring" id="r1" style="width:700px;height:700px"></div><div class="ring" id="r2" style="width:1000px;height:1000px"></div>
  <div id="sA" class="scene clip" data-start="0" data-duration="3.8" data-track-index="1">
    <div class="tag" id="tA" style="top:210px">Poupança</div>
-   <video class="el" id="vA" src="assets/el_coin.webm" muted playsinline data-start="0" data-duration="3" data-track-index="0"></video>
  </div>
  <div id="sB" class="scene clip" data-start="3.6" data-duration="4.8" data-track-index="2">
    <div class="tag" id="tB" style="top:210px">Planeamento</div>
-   <video class="el" id="vB" src="assets/el_bars.webm" muted playsinline data-start="0" data-duration="3" data-track-index="0" style="top:240px"></video>
-   <div class="big" id="pct" style="top:1000px;color:#FFE600">-30%</div>
+   <div class="big" id="pct" style="top:1070px;color:#FFE600">-30%</div>
  </div>
  <div id="sC" class="scene clip" data-start="8.2" data-duration="3.6" data-track-index="3">
    <div class="tag" id="tC" style="top:210px">Tudo num só lugar</div>
-   <video class="el" id="vC" src="assets/el_device.webm" muted playsinline data-start="0" data-duration="3" data-track-index="0" style="top:260px"></video>
  </div>
  <div id="sD" class="scene clip" data-start="11.6" data-duration="2.4" data-track-index="4">
-   <video class="el" id="vD" src="assets/el_check.webm" muted playsinline data-start="0" data-duration="3" data-track-index="0" style="top:330px"></video>
-   <div class="big" id="cta" style="top:1180px;font-size:110px">Obra no prazo.</div>
+   <div class="big" id="cta" style="top:1330px;font-size:110px">Obra no prazo.</div>
  </div>
+ <video class="el" id="vA" src="assets/el_coin.webm" muted playsinline data-start="0" data-duration="3.8" data-track-index="10"></video>
+ <video class="el" id="vB" src="assets/el_bars.webm" muted playsinline data-start="3.6" data-duration="4.8" data-track-index="11" style="top:240px"></video>
+ <video class="el" id="vC" src="assets/el_device.webm" muted playsinline data-start="8.2" data-duration="3.6" data-track-index="12" style="top:260px"></video>
+ <video class="el" id="vD" src="assets/el_check.webm" muted playsinline data-start="11.6" data-duration="2.4" data-track-index="13" style="top:330px"></video>
  <div id="ov" style="position:absolute;inset:0"></div>
 </div>
 <div id="cap"></div>
@@ -75,5 +75,15 @@ tl.fromTo("#cta", { opacity: 0, y: 50, filter: "blur(14px)" }, { opacity: 1, y: 
 Ov.push(tl, "#cam", 0, 3.6, { from: 1, to: 1.07, ox: 50, oy: 42 });
 Ov.punch(tl, "#cam", 0.65, { s: 1.06 }); Ov.punch(tl, "#cam", 4.75, { s: 1.06 }); Ov.punch(tl, "#cam", 6.2, { s: 1.08 }); Ov.punch(tl, "#cam", 9.25, { s: 1.06 });
 Ov.push(tl, "#cam", 11.6, 2.4, { from: 1.08, to: 1.0, ox: 50, oy: 45 });
+
+// ---- element videos are top-level clips (not nested in timed scenes): give them the scene fades
+tl.fromTo("#vA",{opacity:0},{opacity:1,duration:0.3,ease:"none"},0);
+tl.fromTo("#vA",{opacity:1},{opacity:0,duration:0.4,ease:E.in,immediateRender:false},3.4);
+tl.fromTo("#vB",{opacity:0},{opacity:1,duration:0.3,ease:"none"},3.6);
+tl.fromTo("#vB",{opacity:1},{opacity:0,duration:0.4,ease:E.in,immediateRender:false},8.0);
+tl.fromTo("#vC",{opacity:0},{opacity:1,duration:0.3,ease:"none"},8.2);
+tl.fromTo("#vC",{opacity:1},{opacity:0,duration:0.4,ease:E.in,immediateRender:false},11.4);
+tl.fromTo("#vD",{opacity:0},{opacity:1,duration:0.3,ease:"none"},11.6);
+tl.fromTo("#vD",{opacity:1},{opacity:0,duration:0.4,ease:E.in,immediateRender:false},13.6);
 window.__timelines["main"] = tl;
 </script></body></html>

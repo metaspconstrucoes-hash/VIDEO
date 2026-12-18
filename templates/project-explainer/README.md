@@ -10,7 +10,7 @@ node $CLI render -q delivery -f 30 -o out.mp4                  # background; the
 Worked example with REAL assets: `examples/spec.casa-catalogo.json` (Drive `04_Projects/P1 Residencial`; ids in `training/DRIVE.md`). Copy the files named there into `examples/assets-real/` (gitignored). `examples/spec.example.json` + `make_demo_assets.py` = synthetic stand-ins for dry runs only.
 
 ## Owner rules (do not break)
-- **Renders only. Do NOT build/animate 3D models** (the 3D models are not finished) — no Blender work for project films.
+- **Project visuals = the owner's renders only.** Do NOT use the 3D house I built (`toolkit/blender/villa.py`, an invented villa) nor the owner's unfinished 3D models of the projects. The generic **mograph 3D elements** (coin, bars, device, check, cards… `toolkit/blender/mograph3d.py`, alpha WebM) ARE allowed in explainers (owner, 2026-12-18).
 - **Plans: keep simple.** Use the CATALOG sheet (`05 Demonstrativo (catálogo)/Projecto_Casa_Catalogo_METASP_v2.pdf`, page 1 = coloured planta baixa). Show ONLY the drawing: `crop` away title block, tables, legend, north arrow, notes. Never use a plan for measurements; no area/measure chips (chips carry the room name only).
 - Never use files from `04_Projects/ADD - apagar estes` (outdated).
 - Burned-in labels/disclaimers in renders ("E1 · Alçado norte", "ESTUDO PRÉVIO – NÃO VÁLIDO PARA CONSTRUÇÃO", corner glyph) are cropped out; the disclaimer stays honest through our own `badge: "Estudo prévio"`.

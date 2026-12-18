@@ -3,7 +3,7 @@ Source: owner brief 2026-12-18 (+ same-day corrections) and the builder `templat
 
 ## The master's questions (ask before building, answer from the repo/Drive, don't bother the owner)
 1. **What is the single claim of this film?** (e.g. "a bright, single-storey house, planned room by room") — every shot must prove it. Short form = 1 claim; long form = 1 claim per chapter. **M**
-2. **Which assets exist and are FINAL?** Inventory `04_Projects` (ids in training/DRIVE.md). Renders and catalog plans yes; 3D models not finished → not used (**O**). Folder "ADD - apagar" = outdated, never (**O**).
+2. **Which assets exist and are FINAL?** Inventory `04_Projects` (ids in training/DRIVE.md). Renders and catalog plans yes; the owner's 3D models are not finished → not used, and never the invented villa (`villa.py`) (**O**). Generic mograph 3D elements (coin, bars, device, check) are allowed (**O**). Folder "ADD - apagar" = outdated, never (**O**).
 3. **What is burned into the asset?** Titles, disclaimers, logos, title blocks, empty ground. Crop them; keep honesty via our own badge "Estudo prévio". Never present a preliminary study as approved. **O/M**
 4. **Is the asset big enough for each format?** Upscale >1.6× = soft. Frame it, don't full-bleed it; or ask the owner for a bigger export. (`tools/asset_intake.py`, builder warnings) **M**
 5. **Which formats?** 9:16 (Reels/TikTok/Shorts), 4:5 (feed), 1:1, 16:9 (YouTube/site/long form). One spec → all four; design 9:16 safe zones first. **O**
