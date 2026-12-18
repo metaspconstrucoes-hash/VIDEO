@@ -1,6 +1,6 @@
 {
  "root": "164ex8WMZqphDWaapnoYFGXCdb2VfdB1I",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "folders": {
   "01_INBOX": "1TGZBGx2HFt6DsiyGz8YVTWK--M5Sf08W",
   "02_CLIENTS": "1mL1Yrf1EifDt6ClH3Zkbf90wzvfnZ-qx",
@@ -16,7 +16,9 @@
   "REF/audio-references": "1WOYZqmtKLYrZ-shkSqSCEMC4gbR34YB3",
   "REF/tutorial-studies": "1ESSIftzXncyeDQ-C8BQiO_JQBOQWmLW1",
   "REF/research-exports": "1PdgHfdlBgr6iJBHWXuKCjOMGbcmvTLxj",
-  "04_ARCHIVE": "1LZs6XncxxTLjAWGWPDvJz3zevX_8eTiT"
+  "04_ARCHIVE": "1LZs6XncxxTLjAWGWPDvJz3zevX_8eTiT",
+  "05_TEMPLATES": "1vs8ZVAh75n6bKYtcikUNXWwJl_InNyb0",
+  "04_Projects(owner, real assets; read-only)": "1SljbKs1ghNrLVBY3EnqaFwaPJr2gc4s2"
  },
  "files": {
   "vo_keren": "1zL5274R20zTDS1-qPnCoAdNdVe9DxJUn",
@@ -34,6 +36,11 @@
   "manus_step1": "1R8sKSbG8FDYj-l0gjC_cawUOEcLYTCtd",
   "manus_step2": "1DY29CQTR8ffkRgjlec9D3iefbIPIEnUr",
   "manus_owner_upload_copy": "1LDbZhJULjIhkfUmmJQvpQgOTdD4fFojE",
-  "readme": "1GAzLcxcViSSMsFKPCJcNezN2VWFv7VRx"
+  "readme": "1GAzLcxcViSSMsFKPCJcNezN2VWFv7VRx",
+  "templates_source_zip_2026-12-18": "1ADNukclshO0ogUEGdPCM5RZ80-lPv1NU",
+  "explainer_casa-catalogo_9x16_preview": "1AZsxDJALIgXhNXiR9Ow_fxEpAKt7EOm5",
+  "explainer_casa-catalogo_1x1_preview": "1QcL2f1fhFyj1R6Yn1J2nrFaX71P9YOop",
+  "explainer_casa-catalogo_4x5_preview": "1FUUKuZgQrU747hFpsKSKBPm9FCwBWgiX",
+  "explainer_casa-catalogo_16x9_preview": "1u2uyJ6oNy8uBSp6x3YpPj-pcXySjO7m6"
  }
 }

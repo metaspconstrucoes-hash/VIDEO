@@ -41,6 +41,15 @@ Folder `04_Projects` id `1SljbKs1ghNrLVBY3EnqaFwaPJr2gc4s2` (owner link). Read-o
 | ~~ADD - apagar estes (ficheiros desactualizados)~~ | `1Q9njZxMzjpbhAlFPF2JQ4QJKrK_c41ba` | **OUTDATED files the owner marked for deletion: NEVER use.** |
 Facts learned from the real files: renders are 1920×1280 (P1) / 1284×1283 (P0 p13); they have **burned-in** top-left label ("E1 · Alçado norte"), bottom-left disclaimer "ESTUDO PRÉVIO – NÃO VÁLIDO PARA CONSTRUÇÃO" and a bottom-right logo glyph → crop them out of framed shots or keep the disclaimer visible via our own badge; large empty ground area in the lower half → crop to content. Plans are vector PDFs → `pdftoppm -r 200 -png`. Downloads via the Drive tool land in `/root/.claude/projects/.../tool-results/*.jpg|pdf` (copy to scratchpad).
 
+## 05_TEMPLATES (id `1vs8ZVAh75n6bKYtcikUNXWwJl_InNyb0`, under the V agent root) — added 2026-12-18
+| File | Drive id | Notes |
+|---|---|---|
+| metasp_templates_source_2026-12-18.zip (3.3 MB) | `1ADNukclshO0ogUEGdPCM5RZ80-lPv1NU` | source pack: templates/project-explainer + templates/showcase + toolkit/motion|fonts|blender + tools (asset_intake, align_words, track_pin) + knowledge 17–19. No renders/assets. Repo is the source of truth. |
+| project-explainer_casa-catalogo_9x16_preview.mp4 (3.7 MB) | `1AZsxDJALIgXhNXiR9Ow_fxEpAKt7EOm5` | 28 s, real P1 renders + catalog plan; no audio yet |
+| …_1x1_preview.mp4 (2.7 MB) | `1QcL2f1fhFyj1R6Yn1J2nrFaX71P9YOop` | ″ |
+| …_4x5_preview.mp4 (3.0 MB) | `1FUUKuZgQrU747hFpsKSKBPm9FCwBWgiX` | ″ |
+| …_16x9_preview.mp4 (4.6 MB) | `1u2uyJ6oNy8uBSp6x3YpPj-pcXySjO7m6` | ″ (renders full-bleed + lower thirds) |
+
 ## Folder ids
 root 164ex8WMZqphDWaapnoYFGXCdb2VfdB1I · 01_INBOX 1TGZBGx2HFt6DsiyGz8YVTWK--M5Sf08W · 02_CLIENTS 1mL1Yrf1EifDt6ClH3Zkbf90wzvfnZ-qx · METASP 10VhpPzWbg4_EE1BMQEg7g-qLElYEwNux (01_brand 1ABwIZmjAqGI3PHpmKyRzjUIi-Hp89Bsx, 02_voiceovers 1qHHvbLiCgIXxYFBrdgVeskOlI_Mv0DJz → film-002 1J-qP2q7PYuoR1Xa5Nq3_7ojHS1IGiE21, 03_source-assets 1WeQwVs6QBO8hIwwua01b63dKB9YZCo4Y, 04_deliveries 1d7fhf24lYGXKPFVyMqzmV7cILbpPjW7w → film-002 1hKS_ovJq4dTH8SHvehAK88ff85AWOgmV) · 03_REFERENCE_LIBRARY 1bt046RqUq90NUNLhPIxHY8OM1Sk7b2KW (videos-to-reverse-engineer 16wVMYLPvA3BeqML0Fhlnloi6Ybs-3B1Y, audio-references 1WOYZqmtKLYrZ-shkSqSCEMC4gbR34YB3, tutorial-studies 1ESSIftzXncyeDQ-C8BQiO_JQBOQWmLW1, research-exports 1PdgHfdlBgr6iJBHWXuKCjOMGbcmvTLxj) · 04_ARCHIVE 1LZs6XncxxTLjAWGWPDvJz3zevX_8eTiT.
 ## Procedures
