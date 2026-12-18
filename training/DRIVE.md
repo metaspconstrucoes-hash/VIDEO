@@ -63,3 +63,6 @@ root 164ex8WMZqphDWaapnoYFGXCdb2VfdB1I · 01_INBOX 1TGZBGx2HFt6DsiyGz8YVTWK--M5S
 - B "Do traço à obra" — `1Skc7A87pPSgAep1E-dVuyaLc1aXqfDVk` (7.0 MB)
 - C "Ritmo" — `1X1MJ2sA_Aug6JwU6aZLX5b5_GEYbvvUs` (6.8 MB)
 Rebuild: `projects/p1-promo-casa-catalogo/` (`make_proposals.py`, `make_sound.py`, `proposals.md`, `log.md`). Voice file "Humpata 9.m4a" NOT yet received (only its transcript).
+
+## P1 promo — FINAL 9:16 with the owner's voice "Humpata 9" (2026-12-18), in `05_TEMPLATES` (supersede the no-voice previews above)
+- A "Luz" — `1tXba5oriopYSJi8Hmc03qz4DgUOeCh-O` (6.6 MB) · B "Do traço à obra" — `18TU5WcsJcH-sxjOwa_ERv2HZ-PMeFPCB` (5.4 MB) · C "Ritmo" — `1vbPCi-dvqEvk72FOA8HreTYvYkw6r3FZ` (6.7 MB). All -14.3 LUFS, TP -1.3..-1.5 dBTP.

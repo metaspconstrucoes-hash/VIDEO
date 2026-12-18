@@ -9,6 +9,6 @@ ffmpeg -y -v error -i "$PIC" -i "$VO" -i "$BED" -i "$SFX" -filter_complex "
 [1:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=3,equalizer=f=3000:t=q:w=1:g=1.5,asplit=2[vo][vk];
 [2:a]volume=${BG}dB[bed0];[bed0][vk]sidechaincompress=threshold=0.03:ratio=4:attack=15:release=350[bed];
 [3:a]aresample=48000[sfx];
-[vo][bed][sfx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5:LRA=9[a]" \
- -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$OUT"
+[vo][bed][sfx]amix=inputs=3:normalize=0:duration=longest,loudnorm=I=-13.5:TP=-1.5:LRA=9,aresample=48000[a]" \
+ -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$OUT"
 echo "mixed -> $OUT"; ffmpeg -v info -nostats -i "$OUT" -af ebur128=peak=true -f null - 2>&1 | grep -E "^\s+(I:|LRA:|Peak:)" | tr '\n' ' '; echo

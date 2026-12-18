@@ -65,7 +65,7 @@ def render(style, length):
     else:  # drive
         bpm = 108; b = 60 / bpm; roots = [45, 45, 41, 43]
         for i in range(int(length / b)):
-            t0 = i * b; bar = int(t0 / (b * 4)); intense = 1.0 if 11 <= t0 < 44 else .55
+            t0 = i * b; bar = int(t0 / (b * 4)); intense = 1.0 if 11.7 <= t0 < 48 else .55
             if t0 > 1.0: put(m, kick(), t0, .9 * intense)
             put(m, hat(rng=rng), t0 + b / 2, .55 * intense)
             if i % 2 == 1 and t0 > 11: put(m, hat(.05, rng), t0 + b / 4, .4)
