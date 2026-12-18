@@ -104,3 +104,6 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 
 ## 2026-12-18 — 3D elements in HyperFrames
 `<video>` element clips must be top-level (not inside timed `.scene.clip`): give each its own data-start/duration/track and animate its opacity with the scene's fades. Put big CTA text away from the element's footprint (check disc = y 440–1300 of 1920) or captions/CTA collide. Premium look needs the softbox/DOF setup in `mograph3d.py`; re-render older elements after look changes (`render_elements.sh`).
+
+- 2026-12-18 **VO-led ad = build from the transcript's timestamps**: scene starts = VO beats (generator `projects/p1-promo-casa-catalogo/make_proposals.py`: one beat list → 3 different edits). Full-bleed vertical crops of 16:9 CGI renders are far more cinematic than framed stages but need big sources (ours are 1920 px → ×2.3 upscale; ask for 4K exports). Wide elevations in 9:16 → `fit:"scan"` (pan) not a static crop.
+- 2026-12-18 A CTA that must hold ~15 s (phone numbers spoken slowly) must keep moving (slow push + finite pill pulses) or QC flags frozen frames; builder `cta` now does this.

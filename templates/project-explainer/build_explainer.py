@@ -165,8 +165,8 @@ def build(spec, aspect, out, assets_dir):
             j = [tf, f'tl.fromTo("#st{i}",{{clipPath:"{reveal_prop}"}},{{clipPath:"inset(0% 0 0 0)",duration:1.0,ease:E.inOut}},{s});']
             if g["mode"] == "scan":
                 span = g["bw"] - sw; dirn = -1 if sh.get("dir", "ltr") == "ltr" else 1
-                x0, x1 = (0, -span) if dirn < 0 else (-span, 0)
-                j.append(f'tl.fromTo("#mv{i}",{{x:{x0:.1f},scale:1.0}},{{x:{x1:.1f},scale:1.03,duration:{d-0.2},ease:"power1.inOut"}},{s+.1});')
+                x0, x1 = (span / 2, -span / 2) if dirn < 0 else (-span / 2, span / 2)  # .mv is centred (left = (fw-bw)/2): pan around the centre, edge to edge
+                j.append(f'tl.fromTo("#mv{i}",{{x:{x0:.1f},scale:1.0,transformOrigin:"{'100% 50%' if dirn < 0 else '0% 50%'}"}},{{x:{x1:.1f},scale:1.03,duration:{d-0.2},ease:"power1.inOut",transformOrigin:"{'100% 50%' if dirn < 0 else '0% 50%'}"}},{s+.1});')  # origin on the trailing edge: the 3 % push never exposes the image edge
             else:
                 z0, z1 = (1.0, zoom) if move == "push" else (zoom, 1.0) if move == "pull" else (1.0, 1.0)
                 if g["mode"] == "contain": z1 = min(z1, 1.1); z0 = min(z0, 1.1)
@@ -271,9 +271,14 @@ def build(spec, aspect, out, assets_dir):
         elif typ == "cta":
             box = (70 if L["portrait"] else 110, round(H * (0.40 if L["portrait"] else 0.26)), W - 140 if L["portrait"] else 1200, round(H * (0.28 if L["portrait"] else 0.34)))
             pill = f'<div class="pill" id="pl{i}">{rich(sh.get("contact","WhatsApp"))}</div>'
-            tb, tf = textblock(i, sh, box, extra_cls="big", head_max=1.4, tail=pill)
+            tb, tf = textblock(i, sh, box, extra_cls="big", head_max=1.2, tail=pill)
             html.append(base + ghost + tb + "</div>")
-            j = [tf, f'tl.fromTo("#sc{i}",{{opacity:0}},{{opacity:1,duration:.5,ease:"none"}},{s});', text_anim(i, sh, s), f'tl.fromTo("#pl{i}",{{opacity:0,y:26,scale:.96}},{{opacity:1,y:0,scale:1,duration:.7,ease:E.pop}},{s+1.2});']
+            j = [tf, f'tl.fromTo("#sc{i}",{{opacity:0}},{{opacity:1,duration:.5,ease:"none"}},{s});', text_anim(i, sh, s), f'tl.fromTo("#pl{i}",{{opacity:0,y:26,scale:.96}},{{opacity:1,y:0,scale:1,duration:.7,ease:E.pop}},{s+1.2});',
+                 # a CTA that sits for many seconds must not freeze: slow push on the headline + a calm breathing pulse on the pill (finite, deterministic)
+                 f'tl.fromTo("#h{i}",{{scale:1}},{{scale:1.035,duration:{max(1.0,d-1.8):.2f},ease:"sine.inOut",transformOrigin:"0% 50%",immediateRender:false}},{s+1.8});']
+            pulses = int(max(0, d - 3.2) // 2.4)
+            for pz in range(pulses):
+                j.append(f'tl.fromTo("#pl{i}",{{scale:1}},{{scale:1.045,duration:1.2,ease:"sine.inOut",yoyo:true,repeat:1,transformOrigin:"0% 50%",immediateRender:false}},{round(s+2.4+pz*2.4,2)});')
             js.append("\n".join(j))
         else:
             sys.exit(f"unknown shot type {typ}")
@@ -310,6 +315,13 @@ def build(spec, aspect, out, assets_dir):
     # ---------------------------------------------------------------- assemble
     fonts = [("sora-latin-wght-normal.woff2", "Sora", "100 800", "normal"), ("manrope-latin-wght-normal.woff2", "Manrope", "200 800", "normal"), ("jetbrains-mono-latin-500-normal.woff2", "JetBrains Mono", "500", "normal"),
              ("instrument-serif-latin-400-italic.woff2", "Instrument Serif", "400", "italic")]
+    # caption font presets (toolkit/motion/captions.js FONTS) -> the font files they need; without @font-face the caption silently falls back to a system face
+    CAPF = {"impact": [("anton-latin-400-normal.woff2", "Anton", "400", "normal")], "grotesk": [("inter-latin-wght-normal.woff2", "Inter", "100 900", "normal")],
+            "editorial": [("instrument-serif-latin-400-normal.woff2", "Instrument Serif", "400", "normal")], "serif": [("fraunces-latin-700-normal.woff2", "Fraunces", "700", "normal")],
+            "clean": [("dm-sans-latin-800-normal.woff2", "DM Sans", "800", "normal")], "mont": [("montserrat-latin-900-normal.woff2", "Montserrat", "900", "normal")],
+            "didone": [("cormorant-garamond-latin-700-normal.woff2", "Cormorant Garamond", "700", "normal")], "display": [("bebas-neue-latin-400-normal.woff2", "Bebas Neue", "400", "normal")],
+            "round": [("poppins-latin-800-normal.woff2", "Poppins", "800", "normal")], "bricolage": [("bricolage-grotesque-latin-800-normal.woff2", "Bricolage Grotesque", "800", "normal")]}
+    fonts += CAPF.get(cap.get("font", "clean"), [])
     (out / "assets/fonts").mkdir(parents=True, exist_ok=True)
     ff = ""
     for fn, fam, wt, st in fonts:

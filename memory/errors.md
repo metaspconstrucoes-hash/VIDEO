@@ -119,3 +119,8 @@ Before any risky step (new tool, new API, long render), grep this file for the t
 - Lint text_box_overflow on headlines inside fixed-height flex boxes: flex children shrink. Fix `.tx>*{flex-shrink:0}`, line-height ≥1.1 (cedilla), mask padding .3em.
 - Real assets carry burned-in labels/disclaimers/title blocks: ALWAYS inspect the file before framing; crop; never show a preliminary study without our "Estudo prévio" badge.
 - Drive downloads land in `/root/.claude/projects/.../tool-results/` as .jpg/.pdf (not inline): copy to scratchpad, rasterise PDFs with `pdftoppm -r 400 -f N -l N`.
+
+- 2026-12-18 **Unknown env name** (`night-concrete` is a showcase look, not an `Env` name) → page_error. Valid: studio,paper,concrete,blueprint,aurora,bokeh,halftone,floor,topo,linen,rays,ember. Prevention: check `env.js` list before writing a spec.
+- 2026-12-18 CTA headline overflowed its box by 4 px (descender of "ç" in mask) when a tail pill exists → cta `head_max` 1.4→1.2.
+- 2026-12-18 Name clash in generator (`B` used for both a path and a proposal list) → TypeError; keep path vars distinct.
+- 2026-12-18 Owner sent only the TRANSCRIPT of "Humpata 9.m4a", not the audio → cannot mux the VO; built picture+sound to the transcript timing and left `mix_vo.sh` ready. Always ask the owner (in the summary) to attach the audio file itself.

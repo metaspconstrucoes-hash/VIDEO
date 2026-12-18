@@ -52,3 +52,5 @@ Newest first. Record the owner's words where possible.
 - Films in several sizes (9:16, 4:5, 1:1, 16:9; short AND long form); templates easy to edit; minimal brand name/logo present but unobtrusive.
 - Think like a master architect + editor + AE artist + advertiser: ask what is missing, answer it, implement it (knowledge/19).
 - The owner may set timers ("5 past 5"): a scheduled message `trig_018e34jY6BQHpzLiiULcFvtm` was created to resume work at 05:05 Luanda time.
+
+- 2026-12-18 Owner recorded Script A (VO "Humpata 9", 49,56 s) and wants **3 different professional proposals** of the film: think like an After Effects master (VO-driven cuts, elements treated with intent, sound design per picture event). Owner adds a second phone number in the VO (924 26 48 96): on screen keep only WhatsApp +244 947 923 813 unless told otherwise.
