@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script src="kit.js"></script>
+<script src="kit.js"></script><script src="env.js"></script><script src="fit.js"></script>
 <style>
 @font-face{font-family:'Bebas Neue';font-weight:400;font-display:block;src:url('assets/fonts/bebas-neue-latin-400-normal.woff2') format('woff2')}
 @font-face{font-family:'Bebas Neue';font-weight:400;font-display:block;src:url('assets/fonts/bebas-neue-latin-ext-400-normal.woff2') format('woff2')}
@@ -77,5 +77,9 @@ tl.fromTo("#k2", { opacity: 0, y: 700, rotate: 22 }, { opacity: 1, y: 0, rotate:
 tl.fromTo("#bt", { opacity: 0, y: 120 }, { opacity: 1, y: 0, duration: 0.5, ease: E.out }, 7.2);
 Kit.press(tl, "#bt", 8.1);
 tl.fromTo("#ar", { x: 0 }, { x: 24, duration: 0.5, ease: E.inOut, yoyo: true, repeat: 3, immediateRender: false }, 7.7);
+["#sA", "#sB", "#sC"].forEach((id, i) => { const el = document.querySelector(id); const wrap = document.createElement("div"); wrap.style.cssText = "position:absolute;inset:0;pointer-events:none;z-index:50"; el.appendChild(wrap);
+  Env.build(wrap, i === 1 ? "halftone" : "halftone", { seed: 3 + i, palette: { base: "transparent", dot: i === 2 ? "rgba(255,255,255,.14)" : "rgba(17,17,17,.16)" } }); Fx.grain(wrap, { opacity: 0.16, blend: "multiply" }); });
+Fx.grain("#root", { opacity: 0.06, tl, at: 0, dur: 9.4 });
+["#w1", "#w2", "#w3", "#w4"].forEach((s) => Fit.text(s, { w: 940, min: 120, max: 300 }));
 window.__timelines["main"] = tl;
 </script></body></html>

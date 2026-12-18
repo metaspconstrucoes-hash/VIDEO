@@ -14,12 +14,12 @@ def opt(k, d, n=1, f=float):
         return v if n > 1 else v[0]
     return d
 N = int(opt("--frames", 60)); W, H = opt("--res", (720, 720), 2, int); SAMP = int(opt("--samples", 24)); STILL = opt("--still", None)
-TINT = tuple(opt("--color", (0.30, 0.45, 1.0), 3)) + (1,); TEXT = a[a.index("--text") + 1] if "--text" in a else "KZ"
+FLOOR = opt("--floor", None); TINT = tuple(opt("--color", (0.30, 0.45, 1.0), 3)) + (1,); TEXT = a[a.index("--text") + 1] if "--text" in a else "KZ"
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene; sc.render.engine = "CYCLES"; sc.cycles.device = "CPU"; sc.cycles.samples = SAMP; sc.cycles.use_denoising = True; sc.cycles.max_bounces = 5
 sc.render.resolution_x, sc.render.resolution_y = W, H; sc.render.film_transparent = True; sc.render.fps = 24; sc.frame_start, sc.frame_end = 1, N
 sc.render.image_settings.file_format = "PNG"; sc.render.image_settings.color_mode = "RGBA"; sc.render.image_settings.color_depth = "8"
-sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Base Contrast"
+sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
 # ---------- easing (ours) ----------
 def bez(x1, y1, x2, y2):
     cx, bx = 3 * x1, 3 * (x2 - x1) - 3 * x1; ax = 1 - cx - bx; cy, by = 3 * y1, 3 * (y2 - y1) - 3 * y1; ay = 1 - cy - by
@@ -59,13 +59,26 @@ def text3d(s, size, ext, m, loc=(0, 0, 0), font=None):
 GOLD = mat("gold", (1.0, .72, .25, 1), .22, 1.0); INK = mat("ink", (.02, .025, .04, 1), .25, 0, coat=1); WHITE = mat("white", (.9, .92, .96, 1), .35, 0, coat=.6)
 BRAND = mat("brand", TINT, .28, 0, coat=1.0); GLASS = mat("glass", (.85, .93, 1, 1), .04, 0, trans=1.0)
 def studio():
-    w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; bg = w.node_tree.nodes["Background"]; bg.inputs[0].default_value = (.9, .93, 1, 1); bg.inputs[1].default_value = .55
-    for nm, loc, e, sz, col in [("key", (4, -5, 6), 900, 5, (1, .96, .9)), ("rim", (-6, 3, 4), 700, 4, (.6, .75, 1)), ("fill", (0, -7, -1), 160, 8, (1, 1, 1))]:
+    """premium look: dark-to-light gradient world (reflections), 3 emissive softbox cards invisible to the camera but visible in reflections,
+    key/rim area lights, optional shadow-catcher floor (soft grounded shadows land in the alpha)."""
+    w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True; nt = w.node_tree; nt.nodes.clear()
+    tc = nt.nodes.new("ShaderNodeTexCoord"); sp = nt.nodes.new("ShaderNodeSeparateXYZ"); mr = nt.nodes.new("ShaderNodeMapRange"); ramp = nt.nodes.new("ShaderNodeValToRGB"); bg = nt.nodes.new("ShaderNodeBackground"); out = nt.nodes.new("ShaderNodeOutputWorld")
+    mr.inputs[1].default_value = -1; mr.inputs[2].default_value = 1
+    ramp.color_ramp.elements[0].color = (0.015, 0.02, 0.04, 1); ramp.color_ramp.elements[1].color = (0.55, 0.62, 0.8, 1)
+    nt.links.new(tc.outputs["Generated"], sp.inputs[0]); nt.links.new(sp.outputs[2], mr.inputs[0]); nt.links.new(mr.outputs[0], ramp.inputs[0]); nt.links.new(ramp.outputs[0], bg.inputs[0]); nt.links.new(bg.outputs[0], out.inputs[0]); bg.inputs[1].default_value = 1.0
+    def card(name, loc, size, strength, col):
+        bpy.ops.mesh.primitive_plane_add(location=loc); p = bpy.context.object; p.name = name; p.scale = (size[0] / 2, size[1] / 2, 1)
+        p.rotation_euler = (Vector((0, 0, .3)) - Vector(loc)).to_track_quat("Z", "Y").to_euler(); m = mat(name, col, 1, emit=col, es=strength); p.data.materials.append(m); p.visible_camera = False; p.visible_shadow = False
+    card("sb_key", (5, -6, 5), (5, 3.5), 14, (1, .95, .88, 1)); card("sb_rim", (-7, 2, 3), (1.6, 7), 22, (.55, .72, 1, 1)); card("sb_top", (0, -2, 9), (8, 3), 8, (1, 1, 1, 1))
+    for nm, loc, e, sz, col in [("key", (4, -5, 6), 500, 5, (1, .96, .9)), ("rim", (-6, 3, 4), 400, 4, (.6, .75, 1))]:
         bpy.ops.object.light_add(type="AREA", location=loc); l = bpy.context.object; l.data.energy = e; l.data.size = sz; l.data.color = col
         l.rotation_euler = (Vector((0, 0, .5)) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    if FLOOR is not None:
+        bpy.ops.mesh.primitive_plane_add(size=60, location=(0, 0, FLOOR)); f = bpy.context.object; f.is_shadow_catcher = True
+    sc.render.use_motion_blur = True; sc.render.motion_blur_position = "CENTER"; sc.render.motion_blur_shutter = 0.45
 def camera(loc, tgt=(0, 0, 0), lens=60):
     bpy.ops.object.camera_add(location=loc); c = bpy.context.object; sc.camera = c; c.data.lens = lens
-    c.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat("-Z", "Y").to_euler(); return c
+    c.rotation_euler = (Vector(tgt) - Vector(loc)).to_track_quat("-Z", "Y").to_euler(); c.data.dof.use_dof = True; c.data.dof.focus_distance = (Vector(loc) - Vector(tgt)).length; c.data.dof.aperture_fstop = 9.0; return c
 def rig_for(*objs):
     r = bpy.data.objects.new("rig", None); sc.collection.objects.link(r)
     for o in objs:
@@ -73,6 +86,7 @@ def rig_for(*objs):
             bpy.ops.object.select_all(action='DESELECT'); bpy.context.view_layer.objects.active = o; o.select_set(True); bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
         o.parent = r
     return r
+if SCENE == "bars" and FLOOR is None: FLOOR = -0.22
 studio(); objs = {}
 # ---------- scenes ----------
 if SCENE == "coin":

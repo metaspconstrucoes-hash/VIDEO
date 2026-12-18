@@ -8,6 +8,9 @@ Hand-designed, not generated from the generic spec builder. Each folder is a com
 | `brutal-pop/` | Neo-brutalist: hard colour blocks, offset shadows, slam-in type, marquee tapes, sticker, colour-wipe cuts | sales, events, retail, restaurants, youth brands | Bebas Neue, Space Grotesk | 9.4 s |
 | `aurora-glass/` | Drifting gradient light, frosted-glass dashboard in 3D, drawing chart line, floating KPIs, glowing CTA | SaaS, fintech, clinics/apps, tech | Sora, Manrope | 10.4 s |
 | `editorial-swiss/` | Swiss/editorial: oversized grotesk + italic serif accent, rules that draw, indexed service list that lights in turn, full-bleed colour CTA | studios, agencies, consultancies, architecture | Inter, Playfair Display | 10.2 s |
+| `explainer-3d/` | Explainer with **Blender 3D elements** (coin, bars, device, check) as alpha WebM over a drifting-light scene + captions + drawn circle/arrow/callouts + continuous camera push/punch/pull-back | any explanation video | Inter | 14 s |
+| `environments-lab/` | Specimen of the 12 textured environments (`toolkit/motion/env.js`) with varied display faces | backgrounds for any job | Anton, Instrument Serif, Syne… | 26 s |
+| `captions-lab/` | Specimen of the 12 caption styles (`toolkit/motion/captions.js`) — copy the style you need | captions on any video | 15 font presets × 10 positions, short+long copy | 51 s |
 
 ## Use
 ```
@@ -29,3 +32,9 @@ Renders are NOT committed (big, regenerable). Write your own scene script beside
 
 ## Rules these templates follow (knowledge/05, 15)
 fromTo-only, no linear/default eases, transforms not layout props, one dominant direction per scene, seam = blur/clip/colour wipe with overlapped timing, type never stretched, centred or deliberately grid-locked, safe zones (nothing critical in the top 200 / bottom 300 px except footers).
+
+## 3D elements (alpha WebM) — `toolkit/blender/mograph3d.py`
+`python mograph3d.py coin|bars|text3d|device|check|cards OUT --frames 60 --res 720 720 --samples 32 [--text "-30%"] [--color r g b]` → RGBA PNG sequence →
+`ffmpeg -framerate 24 -i OUT/f_%04d.png -c:v libvpx-vp9 -pix_fmt yuva420p -b:v 0 -crf 24 -auto-alt-ref 0 el_coin.webm` → `<video muted playsinline>` in the composition (explainer-3d). ≈3.5 s/frame at 720², 4 cores.
+## Captions on real footage
+`python3 tools/align_words.py voice.mp3 "script text" --emph "kwanza,30%"` → words.json (offline, ±60–120 ms) or use a real aligner; feed to `Captions.build(tl,"#cap",words,{style:"hormozi"})`. Pin graphics to moving footage: `python3 tools/track_pin.py clip.mp4 --x 540 --y 900 --scale` → `Ov.pin(...)`.

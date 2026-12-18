@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script src="kit.js"></script>
+<script src="kit.js"></script><script src="env.js"></script><script src="fit.js"></script>
 <style>
 @font-face{font-family:'Sora';font-weight:100 800;font-display:block;src:url('assets/fonts/sora-latin-wght-normal.woff2') format('woff2')}
 @font-face{font-family:'Sora';font-weight:100 800;font-display:block;src:url('assets/fonts/sora-latin-ext-wght-normal.woff2') format('woff2')}
@@ -110,5 +110,7 @@ tl.fromTo("#sC1", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: E.out }, 8.
 tl.fromTo("#cta", { opacity: 0, y: 80, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.7, ease: E.out }, 8.3);
 tl.fromTo("#shine", { x: -160 }, { x: 800, duration: 0.9, ease: E.inOut }, 9.0);
 Kit.press(tl, "#cta", 9.7);
+const H0 = Env.build("#root", "aurora", { seed: 2 }); document.getElementById("root").prepend(document.querySelector("#root > .env")); Env.drift(tl, H0, 0, 10.4, { amount: 0.8 });
+Fx.vignette("#root", { strength: 0.45 }); Fx.grain("#root", { opacity: 0.09, tl, at: 0, dur: 10.4 }); Fx.leak(tl, "#root", 6.9, { color: "rgba(155,140,255,.55)", dur: 1.5 });
 window.__timelines["main"] = tl;
 </script></body></html>

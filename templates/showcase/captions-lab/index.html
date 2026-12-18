@@ -1,33 +1,64 @@
 <!doctype html>
 <html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script src="kit.js"></script><script src="captions.js"></script>
+<script src="kit.js"></script><script src="fit.js"></script><script src="env.js"></script><script src="captions.js"></script>
 <style>
 @font-face{font-family:'Inter';font-weight:100 900;font-display:block;src:url('assets/fonts/inter-latin-wght-normal.woff2') format('woff2')}
-@font-face{font-family:'Inter';font-weight:100 900;font-display:block;src:url('assets/fonts/inter-latin-ext-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Playfair Display';font-weight:100 900;font-display:block;src:url('assets/fonts/playfair-display-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Oswald';font-weight:100 900;font-display:block;src:url('assets/fonts/oswald-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Space Grotesk';font-weight:100 900;font-display:block;src:url('assets/fonts/space-grotesk-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Manrope';font-weight:200 800;font-display:block;src:url('assets/fonts/manrope-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'Sora';font-weight:100 800;font-display:block;src:url('assets/fonts/sora-latin-wght-normal.woff2') format('woff2')}
+@font-face{font-family:'DM Serif Display';font-weight:400;font-display:block;src:url('assets/fonts/dm-serif-display-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Bebas Neue';font-weight:400;font-display:block;src:url('assets/fonts/bebas-neue-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Anton';font-weight:400;font-style:normal;font-display:block;src:url('assets/fonts/anton-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Archivo Black';font-weight:400;font-style:normal;font-display:block;src:url('assets/fonts/archivo-black-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:400;font-style:normal;font-display:block;src:url('assets/fonts/bricolage-grotesque-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-style:normal;font-display:block;src:url('assets/fonts/bricolage-grotesque-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Syne';font-weight:700;font-style:normal;font-display:block;src:url('assets/fonts/syne-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Syne';font-weight:800;font-style:normal;font-display:block;src:url('assets/fonts/syne-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Unbounded';font-weight:500;font-style:normal;font-display:block;src:url('assets/fonts/unbounded-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Unbounded';font-weight:800;font-style:normal;font-display:block;src:url('assets/fonts/unbounded-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Fraunces';font-weight:400;font-style:italic;font-display:block;src:url('assets/fonts/fraunces-latin-400-italic.woff2') format('woff2')}
+@font-face{font-family:'Fraunces';font-weight:700;font-style:normal;font-display:block;src:url('assets/fonts/fraunces-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Instrument Serif';font-weight:400;font-style:normal;font-display:block;src:url('assets/fonts/instrument-serif-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Instrument Serif';font-weight:400;font-style:italic;font-display:block;src:url('assets/fonts/instrument-serif-latin-400-italic.woff2') format('woff2')}
+@font-face{font-family:'Jetbrains Mono';font-weight:500;font-style:normal;font-display:block;src:url('assets/fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Jetbrains Mono';font-weight:800;font-style:normal;font-display:block;src:url('assets/fonts/jetbrains-mono-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Caveat';font-weight:700;font-style:normal;font-display:block;src:url('assets/fonts/caveat-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Permanent Marker';font-weight:400;font-style:normal;font-display:block;src:url('assets/fonts/permanent-marker-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:600;font-style:normal;font-display:block;src:url('assets/fonts/montserrat-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Montserrat';font-weight:900;font-style:normal;font-display:block;src:url('assets/fonts/montserrat-latin-900-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;font-style:normal;font-display:block;src:url('assets/fonts/poppins-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Poppins';font-weight:800;font-style:normal;font-display:block;src:url('assets/fonts/poppins-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Dm Sans';font-weight:500;font-style:normal;font-display:block;src:url('assets/fonts/dm-sans-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Dm Sans';font-weight:800;font-style:normal;font-display:block;src:url('assets/fonts/dm-sans-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:normal;font-display:block;src:url('assets/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:500;font-style:italic;font-display:block;src:url('assets/fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-weight:700;font-style:normal;font-display:block;src:url('assets/fonts/cormorant-garamond-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Big Shoulders Display';font-weight:800;font-style:normal;font-display:block;src:url('assets/fonts/big-shoulders-display-latin-800-normal.woff2') format('woff2')}
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0d14}
-#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(1200px 1200px at 50% 30%,#1c2238,#0b0d14 70%);font-family:'Inter',sans-serif;color:#fff}
-#lab{position:absolute;left:0;width:1080px;top:140px;text-align:center;font-weight:700;font-size:30px;letter-spacing:.3em;text-transform:uppercase;color:#7f8bb5}
-#cap{position:absolute;inset:0}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter',sans-serif;color:#fff}
+.sc{position:absolute;inset:0;overflow:hidden}.cap{position:absolute;inset:0;z-index:20}
+.ll{position:absolute;left:0;width:1080px;top:120px;text-align:center;font:500 24px 'JetBrains Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.55);z-index:30}
 </style></head><body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="26.4" data-width="1080" data-height="1920">
-<div id="lab">caption lab</div><div id="cap"></div>
-</div>
+<div id="root" data-composition-id="main" data-start="0" data-duration="51.2" data-width="1080" data-height="1920"></div>
 <script>
 window.__timelines = window.__timelines || {};
-const tl = gsap.timeline({ paused: true });
-const S = ["hormozi", "pop", "karaoke", "boxed", "typewriter", "stack", "mask", "blur", "underline", "punch", "lower", "outline"];
-const BASE = [["Cada", 0.1, 0.35], ["obra", 0.38, 0.75], ["começa", 0.8, 1.2], ["com", 1.25, 1.4], ["um", 1.43, 1.55], ["bom", 1.58, 1.85], ["projecto", 1.9, 2.5, 1]];
-const labels = document.querySelectorAll("#lab");
-S.forEach((st, i) => {
-  const off = i * 2.2;
-  const words = BASE.map(([t, s, e, em]) => ({ t, s: off + s * 0.85, e: off + e * 0.85, emph: !!em }));
-  Captions.build(tl, "#cap", words, { style: st, y: 960, size: st === "stack" ? 84 : 104, maxWords: st === "stack" ? 4 : 3, maxChars: 20, accent: i % 2 ? "#6BE3FF" : "#FFE600" });
-  // label swap (text changes are not tweenable: stack one label per style)
-  const l = document.createElement("div"); l.className = "ll"; l.textContent = (i + 1) + " / 12 — " + st; l.style.cssText = "position:absolute;left:0;width:1080px;top:140px;text-align:center;font-weight:700;font-size:30px;letter-spacing:.3em;text-transform:uppercase;color:#7f8bb5;opacity:0";
-  document.getElementById("root").appendChild(l);
-  tl.fromTo(l, { opacity: 0 }, { opacity: 1, duration: 0.01, immediateRender: false }, off); tl.fromTo(l, { opacity: 1 }, { opacity: 0, duration: 0.01, immediateRender: false }, off + 2.15);
+const tl = gsap.timeline({ paused: true }); const root = document.getElementById("root");
+const S = [["hormozi", "impact", "lower", "Atenção!", 1], ["pop", "bricolage", "center", "Cada obra começa com um bom projecto", 0], ["karaoke", "clean", "lower", "Antes de comprar o terreno, confirme sempre a documentação e o licenciamento com um profissional", 0], ["boxed", "mont", "upper", "Orçamento sem surpresas", 1], ["typewriter", "mono", "lower-left", "Projecto aprovado em 15 dias úteis", 0], ["stack", "display", "center", "Planear construir entregar", 0], ["mask", "didone", "lower", "A sua casa, do primeiro traço à entrega das chaves", 0], ["blur", "editorial", "center", "Construir bem é uma questão de tempo e cuidado", 0], ["underline", "serif", "top", "Legalize antes de construir", 1], ["punch", "unbounded", "lower", "30% menos desperdício", 1], ["outline", "wide", "center", "Obra", 0], ["hormozi", "marker", "tilt", "Não deixe para depois, o preço sobe todos os meses", 0], ["pop", "hand", "zig", "Visite a obra com o engenheiro responsável antes de assinar", 0], ["lower", "round", "lower", "Metaspe Construções, Lubango", 0], ["blur", "grotesk", "cycle", "Projecto, legalização e obra na mesma equipa, sem intermediários, sem atrasos e sem surpresas", 0], ["boxed", "impact", "alt", "Peça já o seu orçamento gratuito", 0]]; const ENV = ["studio","bokeh","aurora","concrete","blueprint","floor","ember","paper","linen","topo","rays","halftone","studio","aurora","bokeh","ember"];
+const D = 3.2;
+S.forEach(([st, font, pos, text, em], i) => {
+  const t0 = i * D, sc = document.createElement("div"); sc.className = "sc clip"; sc.dataset.start = t0; sc.dataset.duration = D; sc.dataset.trackIndex = 1; root.appendChild(sc);
+  const bg = document.createElement("div"); bg.style.cssText = "position:absolute;inset:0"; sc.appendChild(bg); const env = ENV[i], h = Env.build(bg, env, { seed: 4 + i });
+  const light = ["paper", "linen", "halftone", "concrete"].includes(env);
+  const cap = document.createElement("div"); cap.className = "cap"; cap.id = "cap" + i; sc.appendChild(cap);
+  Fx.vignette(sc, { strength: light ? 0.2 : 0.5 }); Fx.grain(sc, { opacity: 0.09, tl, at: t0, dur: D }); Env.drift(tl, h, t0, D, {});
+  const ws = text.split(" "), tot = ws.reduce((a, w) => a + w.length + 2, 0); let t = t0 + 0.35; const span = D - 1.0;
+  const words = ws.map((w, k) => { const d = span * (w.length + 2) / tot, o = { t: w, s: t, e: t + d * 0.92, emph: em && k === ws.length - 1 ? true : (em && k === 0) }; t += d; return o; });
+  Captions.build(tl, "#cap" + i, words, { style: st, fontPreset: font, pos: pos, y: 1300, size: 108, maxWords: st === "stack" ? 4 : (text.length > 60 ? 4 : 3), maxChars: 26, accent: light ? "#e63a1e" : (i % 2 ? "#6BE3FF" : "#FFE600"), ink: light ? "#17140f" : "#ffffff", shadow: !light });
+  const l = document.createElement("div"); l.className = "ll"; l.textContent = (i + 1) + "/" + S.length + " · " + st + " · " + font + " · " + pos + " · " + text.length + " ch"; l.style.color = light ? "rgba(0,0,0,.5)" : ""; sc.appendChild(l);
+  tl.fromTo(sc, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, t0);
 });
-document.getElementById("lab").style.display = "none";
 window.__timelines["main"] = tl;
 </script></body></html>

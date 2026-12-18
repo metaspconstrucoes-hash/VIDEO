@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script src="kit.js"></script>
+<script src="kit.js"></script><script src="env.js"></script><script src="fit.js"></script>
 <style>
 @font-face{font-family:'Inter';font-weight:100 900;font-display:block;src:url('assets/fonts/inter-latin-wght-normal.woff2') format('woff2')}
 @font-face{font-family:'Inter';font-weight:100 900;font-display:block;src:url('assets/fonts/inter-latin-ext-wght-normal.woff2') format('woff2')}
@@ -12,7 +12,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#efece4}
 .scene{position:absolute;inset:0;overflow:hidden}
 .hl{position:absolute;left:70px;right:70px;height:3px;background:#121212;transform-origin:left;transform:scaleX(0)}
 .lab{position:absolute;font-weight:600;font-size:23px;letter-spacing:.14em;text-transform:uppercase}
-.mask{display:block;overflow:hidden;padding-top:.06em}.mask>span{display:block}
+.mask{display:block;overflow:hidden;padding:.06em 0 .16em;margin-bottom:-.12em}.mask>span{display:block}
 .big{position:absolute;left:62px;font-weight:800;font-size:238px;line-height:.9;letter-spacing:-.065em}
 .it{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;letter-spacing:-.03em;color:#e63a1e}
 .row{position:absolute;left:70px;right:70px;height:210px;border-top:3px solid #121212;overflow:hidden}
@@ -23,9 +23,9 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#efece4}
 .dot{position:absolute;width:44px;height:44px;border-radius:50%;background:#e63a1e}
 .mq{position:absolute;left:0;width:3600px;font-weight:800;font-size:200px;letter-spacing:-.06em;white-space:nowrap;line-height:1}
 </style></head><body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="10.2" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="10.2" data-width="1080" data-height="1920"><div id="envbg" style="position:absolute;inset:0"></div>
 
-<div id="sA" class="scene clip" data-start="0" data-duration="3.6" data-track-index="1">
+<div id="sA" class="scene clip" style="background:none" data-start="0" data-duration="3.6" data-track-index="1">
   <div class="lab" style="left:70px;top:110px" id="la1">Estúdio de arquitectura</div><div class="lab" style="right:70px;top:110px" id="la2">Nº 014 / 2026</div>
   <div class="hl" id="h1" style="top:170px"></div>
   <div class="big" style="top:420px"><span class="mask"><span id="g1">Projectar</span></span><span class="mask"><span id="g2">é <span class="it">decidir</span></span></span><span class="mask"><span id="g3">o futuro.</span></span></div>
@@ -78,5 +78,9 @@ tl.fromTo("#e1", { yPercent: 115 }, { yPercent: 0, duration: 0.85, ease: E.out }
 tl.fromTo("#e2", { yPercent: 115 }, { yPercent: 0, duration: 0.85, ease: E.out }, 7.62);
 tl.fromTo("#e4", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: E.inOut }, 8.3);
 tl.fromTo("#e3", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.6, ease: E.out }, 8.5);
+const H0 = Env.build("#envbg", "paper", { seed: 6 }); Env.drift(tl, H0, 0, 7.2, { amount: 0.6 });
+{ const w = document.createElement("div"); w.style.cssText = "position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply;opacity:.55"; document.getElementById("sC").appendChild(w); Env.build(w, "paper", { seed: 8, palette: { base: "#ffffff" } }); }
+Fx.grain("#root", { opacity: 0.07, tl, at: 0, dur: 10.2 });
+["#g1", "#g2", "#g3"].forEach((s) => Fit.text(s, { w: 940, min: 110, max: 270 }));
 window.__timelines["main"] = tl;
 </script></body></html>

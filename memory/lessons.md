@@ -96,3 +96,8 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 - `bpy` installs from PyPI under Python 3.11 (`uv venv --python 3.11`); headless Cycles CPU works: 720×1280 @28 spl ≈ 18 s/frame on 4 cores. Sky type enum is MULTIPLE_SCATTERING in Blender 5 (no NISHITA); `aerosol_density` not `dust_density`. Emissive planes behind glass read well as lit interiors; keep emission ≈1 or interiors blow out.
 - HyperFrames `check` errors to avoid: animating `left`/`letterSpacing` (use x/scale), `background-clip:text` on a parent whose children are inline-block (apply the gradient to the children), text wider than its box (%-glyph overflow).
 - Glyph gaps: Bebas/Space Grotesk lack ✺ — use ● or draw shapes.
+
+## 2026-12-18 — environments, typography, 3D alpha elements
+- Texture sources that work headless in Chromium: SVG feTurbulence (+feDiffuseLighting for paper/concrete relief), seeded particles, conic-gradient rays, SVG perspective grid. Grain = tiled noise jittered at 12 fps on overlay blend, 7–10 %.
+- Caption fit rule that gives variety: target width fraction by copy length (≤10 ch 84 %, ≤18 74 %, ≤26 66 %, else 58 %), cap multiplier 4× for ≤6 ch.
+- Alpha 3D: Cycles film_transparent → RGBA PNG → VP9 yuva420p WebM; ~3.5–5 s/frame at 720², 32 samples, 4 cores. Tracker (LK optical flow + median) = 0.74 px mean error on a synthetic pan.

@@ -40,7 +40,8 @@ This repo is your studio, your toolbox and your memory. Everything you learn goe
 8. **Log everything that teaches.** Any error, fix, preference, or technique that worked → memory
    (protocol in §5) in the same session. A lesson not written down was not learned.
 9. **Nothing lives only in chat.** Anything a future session needs goes into the repo (text/scripts) or the owner's Drive folder (binaries; index in `training/DRIVE.md`), and the agent's skills/knowledge/memory are updated in the same session.
-10. **Never fake output.** If a render failed or a step was skipped, say so with the error text.
+10. **Master's loop before showing anything:** run `knowledge/18` §C (slop tells, ≥3-layer background + grain, fonts/positions/sizes varied, short AND long copy fit, every graphic tied to a claim).
+11. **Never fake output.** If a render failed or a step was skipped, say so with the error text.
 
 ## 2. Routing — which tool for which job
 
@@ -48,6 +49,7 @@ Full decision matrix: `toolbox/INDEX.md`. Short version:
 
 | Job | First choice | Also |
 | --- | --- | --- |
+| Premium art-directed motion (7 styles, 12 environments, 15 caption fonts, 3D alpha elements, overlays, tracking) | `templates/showcase/README.md` + `knowledge/17` + `knowledge/18` | `toolkit/motion/{env,fx,fit,captions,overlays}.js`, `toolkit/blender/mograph3d.py`, `tools/track_pin.py`, `tools/align_words.py` |
 | Niche promo from a spec (any industry, 12 themes) + matching SFX | `motion-kit` skill + `toolkit/README.md` | `toolkit/themes/*`, `tools/sound/auto_sfx.py` |
 | Narrator-led vertical motion film (voice → timeline → picture + mix) | `voiceover-film` skill + `playbooks/voiceover-led-film.md` | `templates/voiceover-film/` |
 | Motion graphics / promo / launch / kinetic type from code | `hyperframes` (HTML → MP4) | `remotion-best-practices` (React), `javascript-animation` |

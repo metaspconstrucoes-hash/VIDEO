@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="pt-AO"><head><meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-<script src="kit.js"></script>
+<script src="kit.js"></script><script src="env.js"></script><script src="fit.js"></script>
 <style>
 @font-face{font-family:'DM Serif Display';font-weight:400;font-display:block;src:url('assets/fonts/dm-serif-display-latin-400-normal.woff2') format('woff2')}
 @font-face{font-family:'DM Serif Display';font-weight:400;font-display:block;src:url('assets/fonts/dm-serif-display-latin-ext-400-normal.woff2') format('woff2')}
 @font-face{font-family:'Inter';font-weight:100 900;font-display:block;src:url('assets/fonts/inter-latin-wght-normal.woff2') format('woff2')}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#050505}
-#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(900px 1100px at 50% 40%,#17130c,#070606 60%,#000);font-family:'Inter',sans-serif;color:#efe6d3}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'Inter',sans-serif;color:#efe6d3}
 .scene{position:absolute;inset:0}
 .gold{background:linear-gradient(100deg,#8a6a2c 0%,#e9cf93 28%,#b58a3a 50%,#f4e3b3 72%,#8a6a2c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .cap{font-weight:500;font-size:24px;letter-spacing:.42em;text-transform:uppercase;color:#bda26a}
@@ -30,7 +30,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#050505}
 .ul{position:absolute;left:290px;width:500px;height:2px;background:#bda26a;transform-origin:left;transform:scaleX(0)}
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1920">
-<div class="frame" id="frame"></div>
+<div id="envbg" style="position:absolute;inset:0"></div><div class="frame" id="frame"></div>
 
 <div id="sA" class="scene clip" data-start="0" data-duration="4.2" data-track-index="1">
   <div class="vline" id="vl" style="top:360px;height:420px"></div>
@@ -83,5 +83,8 @@ tl.fromTo("#c3", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: E.out }, 8.9
 tl.fromTo("#ul1", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: E.inOut }, 9.5);
 tl.fromTo("#c4", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.8, ease: E.out }, 9.7);
 tl.fromTo("#c5", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: E.out }, 10.3);
+const H0 = Env.build("#envbg", "studio", { seed: 9, palette: { base: "#050505", mid: "#1d170c", glow: "rgba(222,186,110,.32)", dust: "233,207,147" } }); Env.drift(tl, H0, 0, 12, { amount: 1 });
+Fx.vignette("#root", { strength: 0.6 }); Fx.grain("#root", { opacity: 0.07, tl, at: 0, dur: 12 }); Fx.grade("#root", "warm");
+Fit.text("#a2 .w", { w: 900, min: 120, max: 260 });
 window.__timelines["main"] = tl;
 </script></body></html>

@@ -22,3 +22,9 @@ Deterministic, fromTo-only: `eases` (out/inOut/snap/settle/soft/pop/press), `up 
 Layout centred on the canvas axis; captions bottom-anchored; image paths relative to the spec dir, then repo root; client logos only from the owner's originals (see memory/brands). Spec the brief first (templates/brief.md); owner gates A/B/C still apply.
 ## Known gaps
 Draft render only checked on stills + frame count (no real-audio mix test); no 3D/camera-rig scene type yet; count-up end value not re-verified at last frame; 60 fps A/B untested.
+
+## Craft modules (added 2026-12-17) — see knowledge/17-mograph-editing-craft.md
+- `motion/captions.js` — 12 caption styles; `motion/overlays.js` — circle/underline/arrow/highlight/callout/pin/punch/push.
+- `blender/mograph3d.py` (3D elements, alpha), `blender/villa.py` (architecture hero).
+- `tools/align_words.py` (script+audio → word times), `tools/track_pin.py` (2D point tracking → pins).
+- Showcase templates in `templates/showcase/` (7 folders).

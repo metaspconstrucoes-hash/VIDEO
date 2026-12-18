@@ -78,5 +78,296 @@
   "variable": false,
   "licence": "OFL-1.1",
   "source": "npm @fontsource/bebas-neue"
+ },
+ "Anton": {
+  "files": [
+   "anton-latin-400-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "anton-latin-400-normal.woff2",
+    "weight": "400",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/anton"
+ },
+ "Archivo Black": {
+  "files": [
+   "archivo-black-latin-400-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "archivo-black-latin-400-normal.woff2",
+    "weight": "400",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/archivo-black"
+ },
+ "Bricolage Grotesque": {
+  "files": [
+   "bricolage-grotesque-latin-400-normal.woff2",
+   "bricolage-grotesque-latin-800-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "bricolage-grotesque-latin-400-normal.woff2",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "file": "bricolage-grotesque-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/bricolage-grotesque"
+ },
+ "Syne": {
+  "files": [
+   "syne-latin-700-normal.woff2",
+   "syne-latin-800-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "syne-latin-700-normal.woff2",
+    "weight": "700",
+    "style": "normal"
+   },
+   {
+    "file": "syne-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/syne"
+ },
+ "Unbounded": {
+  "files": [
+   "unbounded-latin-500-normal.woff2",
+   "unbounded-latin-800-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "unbounded-latin-500-normal.woff2",
+    "weight": "500",
+    "style": "normal"
+   },
+   {
+    "file": "unbounded-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/unbounded"
+ },
+ "Fraunces": {
+  "files": [
+   "fraunces-latin-400-italic.woff2",
+   "fraunces-latin-700-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "fraunces-latin-400-italic.woff2",
+    "weight": "400",
+    "style": "italic"
+   },
+   {
+    "file": "fraunces-latin-700-normal.woff2",
+    "weight": "700",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/fraunces"
+ },
+ "Instrument Serif": {
+  "files": [
+   "instrument-serif-latin-400-normal.woff2",
+   "instrument-serif-latin-400-italic.woff2"
+  ],
+  "faces": [
+   {
+    "file": "instrument-serif-latin-400-normal.woff2",
+    "weight": "400",
+    "style": "normal"
+   },
+   {
+    "file": "instrument-serif-latin-400-italic.woff2",
+    "weight": "400",
+    "style": "italic"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/instrument-serif"
+ },
+ "Jetbrains Mono": {
+  "files": [
+   "jetbrains-mono-latin-500-normal.woff2",
+   "jetbrains-mono-latin-800-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "jetbrains-mono-latin-500-normal.woff2",
+    "weight": "500",
+    "style": "normal"
+   },
+   {
+    "file": "jetbrains-mono-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/jetbrains-mono"
+ },
+ "Caveat": {
+  "files": [
+   "caveat-latin-700-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "caveat-latin-700-normal.woff2",
+    "weight": "700",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/caveat"
+ },
+ "Permanent Marker": {
+  "files": [
+   "permanent-marker-latin-400-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "permanent-marker-latin-400-normal.woff2",
+    "weight": "400",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/permanent-marker"
+ },
+ "Montserrat": {
+  "files": [
+   "montserrat-latin-600-normal.woff2",
+   "montserrat-latin-900-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "montserrat-latin-600-normal.woff2",
+    "weight": "600",
+    "style": "normal"
+   },
+   {
+    "file": "montserrat-latin-900-normal.woff2",
+    "weight": "900",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/montserrat"
+ },
+ "Poppins": {
+  "files": [
+   "poppins-latin-600-normal.woff2",
+   "poppins-latin-800-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "poppins-latin-600-normal.woff2",
+    "weight": "600",
+    "style": "normal"
+   },
+   {
+    "file": "poppins-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/poppins"
+ },
+ "Dm Sans": {
+  "files": [
+   "dm-sans-latin-500-normal.woff2",
+   "dm-sans-latin-800-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "dm-sans-latin-500-normal.woff2",
+    "weight": "500",
+    "style": "normal"
+   },
+   {
+    "file": "dm-sans-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/dm-sans"
+ },
+ "Cormorant Garamond": {
+  "files": [
+   "cormorant-garamond-latin-500-normal.woff2",
+   "cormorant-garamond-latin-500-italic.woff2",
+   "cormorant-garamond-latin-700-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "cormorant-garamond-latin-500-normal.woff2",
+    "weight": "500",
+    "style": "normal"
+   },
+   {
+    "file": "cormorant-garamond-latin-500-italic.woff2",
+    "weight": "500",
+    "style": "italic"
+   },
+   {
+    "file": "cormorant-garamond-latin-700-normal.woff2",
+    "weight": "700",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/cormorant-garamond"
+ },
+ "Big Shoulders Display": {
+  "files": [
+   "big-shoulders-display-latin-800-normal.woff2"
+  ],
+  "faces": [
+   {
+    "file": "big-shoulders-display-latin-800-normal.woff2",
+    "weight": "800",
+    "style": "normal"
+   }
+  ],
+  "variable": false,
+  "licence": "OFL-1.1",
+  "source": "npm @fontsource/big-shoulders-display"
  }
 }

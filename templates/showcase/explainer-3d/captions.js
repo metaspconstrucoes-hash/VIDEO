@@ -8,6 +8,19 @@
   "use strict";
   const E = (root.Kit && root.Kit.eases) || { out: "power3.out", in: "power2.in", inOut: "power3.inOut", pop: "back.out(1.6)" };
   const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  // font presets: family stack, weight, case, tracking, size multiplier (width-aware), line-height
+  const FONTS = {
+    impact: ["'Anton',sans-serif", 400, true, "0", 1.18, 1.0], grotesk: ["'Inter',sans-serif", 900, true, "-.02em", 1, 1.05], wide: ["'Syne',sans-serif", 800, true, "-.02em", .78, 1.0],
+    editorial: ["'Instrument Serif',serif", 400, false, "-.01em", 1.28, 1.0], serif: ["'Fraunces',serif", 700, false, "-.02em", 1.0, 1.05], mono: ["'JetBrains Mono',monospace", 800, false, "-.02em", .8, 1.1],
+    hand: ["'Caveat',cursive", 700, false, "0", 1.45, 1.0], marker: ["'Permanent Marker',cursive", 400, true, ".01em", .95, 1.05], round: ["'Poppins',sans-serif", 800, false, "-.02em", .95, 1.05],
+    display: ["'Bebas Neue',sans-serif", 400, true, ".01em", 1.3, .95], bricolage: ["'Bricolage Grotesque',sans-serif", 800, false, "-.03em", 1.0, 1.0], unbounded: ["'Unbounded',sans-serif", 800, true, "-.02em", .72, 1.05],
+    clean: ["'DM Sans',sans-serif", 800, false, "-.02em", 1.0, 1.05], mont: ["'Montserrat',sans-serif", 900, true, "-.02em", .9, 1.05], didone: ["'Cormorant Garamond',serif", 700, false, "-.01em", 1.25, 1.0]
+  };
+  // position presets -> {y (fraction of H), align, x (px margin), rot, anchor}
+  const POS = {
+    lower: { y: .68, a: "center" }, center: { y: .47, a: "center" }, top: { y: .16, a: "center" }, upper: { y: .30, a: "center" }, "lower-left": { y: .70, a: "left", x: 70 }, "lower-right": { y: .70, a: "right", x: 70 },
+    left: { y: .47, a: "left", x: 70 }, right: { y: .47, a: "right", x: 70 }, tilt: { y: .50, a: "center", rot: -6 }, "tilt-up": { y: .55, a: "center", rot: 5 }
+  };
   function group(words, o) {
     const L = []; let cur = [];
     words.forEach((w, i) => {
@@ -20,9 +33,10 @@
     return L;
   }
   function build(tl, rootSel, words, opt) {
-    const o = Object.assign({ style: "pop", W: 1080, H: 1920, y: 1300, size: 96, font: "'Inter',sans-serif", accent: "#FFE600", ink: "#ffffff", weight: 900, upper: true, maxWords: 3, maxChars: 22, gap: 0.55, shadow: true }, opt || {});
+    const o = Object.assign({ fontPreset: null, pos: null, fit: true, boxW: 0.88, minScale: 0.5, maxScale: 1.3, style: "pop", W: 1080, H: 1920, y: 1300, size: 96, font: "'Inter',sans-serif", accent: "#FFE600", ink: "#ffffff", weight: 900, upper: true, maxWords: 3, maxChars: 22, gap: 0.55, shadow: true }, opt || {});
+    const fp = o.fontPreset && FONTS[o.fontPreset]; if (fp) { o.font = fp[0]; o.weight = fp[1]; o.upper = fp[2]; o.tracking = fp[3]; o.size = Math.round(o.size * fp[4]); o.lh = fp[5]; }
     const host = document.querySelector(rootSel); const lines = group(words, o); const uid = "cp" + (root.__capN = (root.__capN || 0) + 1);
-    const base = "position:absolute;left:0;width:" + o.W + "px;text-align:center;font-family:" + o.font + ";font-weight:" + o.weight + ";font-size:" + o.size + "px;line-height:1.05;color:" + o.ink + ";letter-spacing:-.02em;" + (o.upper ? "text-transform:uppercase;" : "") + (o.shadow ? "text-shadow:0 6px 28px rgba(0,0,0,.55);" : "");
+    const base = "position:absolute;left:0;width:" + o.W + "px;text-align:center;font-family:" + o.font + ";font-weight:" + o.weight + ";font-size:" + o.size + "px;line-height:" + (o.lh || 1.05) + ";color:" + o.ink + ";letter-spacing:" + (o.tracking || "-.02em") + ";" + (o.upper ? "text-transform:uppercase;" : "") + (o.shadow ? "text-shadow:0 6px 28px rgba(0,0,0,.55);" : "");
     lines.forEach((ln, li) => {
       const nxt = lines[li + 1], t0 = ln[0].s - 0.06, t1 = Math.min(ln[ln.length - 1].e + 0.12, nxt ? nxt[0].s - 0.06 - 0.01 : 1e9), id = uid + "_" + li; const st = o.style;
       const el = document.createElement("div"); el.id = id; el.style.cssText = base + "top:" + o.y + "px;opacity:0;will-change:transform,opacity;";
@@ -31,9 +45,14 @@
       if (st === "stack") { el.style.cssText = base + "top:" + (o.y - o.size * 1.2) + "px;opacity:0;"; }
       const spans = ln.map((w, wi) => {
         const sz = st === "stack" ? " style='display:block;font-size:" + Math.round(o.size * (w.emph ? 1.5 : wi % 2 ? .8 : 1.05)) + "px'" : "";
-        return "<span class='cw' data-i='" + wi + "'" + sz + " style='display:inline-block;margin:0 .13em;" + (st === "stack" ? "display:block;" : "") + "'>" + esc(w.t) + "</span>";
+        return "<span class='cw' data-i='" + wi + "'" + sz + " style='display:inline-block;margin:0 .05em;" + (st === "stack" ? "display:block;" : "") + "'>" + esc(w.t) + "</span>";
       }).join(st === "stack" ? "" : " ");
       el.innerHTML = spans; host.appendChild(el);
+      // position preset (per line; 'alt' alternates top/bottom, 'zig' alternates left/right)
+      let pz = o.pos; if (pz === "alt") pz = li % 2 ? "upper" : "lower"; if (pz === "zig") pz = li % 2 ? "lower-right" : "lower-left"; if (pz === "cycle") pz = ["lower", "center", "upper", "tilt"][li % 4];
+      if (pz && POS[pz]) { const q = POS[pz]; el.style.top = Math.round(o.H * q.y) + "px"; el.style.textAlign = q.a; if (q.x != null) { el.style.left = q.x + "px"; el.style.width = (o.W - 140) + "px"; } if (q.rot) el.style.rotate = q.rot + "deg"; }
+      if (o.fit && st !== "stack") { const bw = o.W * o.boxW, txtLen = ln.reduce((a, x) => a + x.t.length + 1, 0), mult = Math.min(o.maxScale, Math.max(o.minScale, root.Fit ? root.Fit.scale(txtLen, { short: 6, long: 26, big: o.maxScale, small: o.minScale }) : 1));
+        el.style.whiteSpace = "nowrap"; const frac = txtLen <= 10 ? 0.84 : txtLen <= 18 ? 0.74 : txtLen <= 26 ? 0.66 : 0.58; const doFit = () => { el.style.fontSize = o.size + "px"; const w0 = el.scrollWidth || 1; let fs = o.size * (bw * frac) / w0; fs = Math.max(o.size * o.minScale, Math.min(o.size * (txtLen <= 6 ? 4 : txtLen <= 10 ? 3 : o.maxScale + 0.9), fs)); el.style.fontSize = Math.round(fs) + "px"; const w = el.scrollWidth; if (w > bw) el.style.fontSize = Math.floor(fs * bw / w) + "px"; }; doFit(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(doFit); }
       const ws = Array.from(el.querySelectorAll(".cw"));
       const inT = Math.max(0, t0), outT = t1;
       // ---- line in/out by style
@@ -86,5 +105,5 @@
     });
     return lines.length;
   }
-  root.Captions = { build, group, styles: ["hormozi", "pop", "karaoke", "boxed", "typewriter", "stack", "mask", "blur", "underline", "punch", "lower", "outline"] };
+  root.Captions = { build, group, fonts: Object.keys(FONTS), positions: Object.keys(POS), styles: ["hormozi", "pop", "karaoke", "boxed", "typewriter", "stack", "mask", "blur", "underline", "punch", "lower", "outline"] };
 })(typeof window !== "undefined" ? window : this);

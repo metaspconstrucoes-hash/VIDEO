@@ -1,0 +1,279 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": false,
+    "errorCount": 1,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "page_error",
+        "severity": "error",
+        "message": "SyntaxError: Failed to execute 'querySelector' on 'Document': '[object HTMLDivElement]' is not a valid selector.\nObject.vignette (http://127.0.0.1:46069/:253:110)",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "26.4",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#fg0 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 557,
+          "width": 48.23,
+          "height": 20
+        },
+        "time": 1.467,
+        "rect": {
+          "left": 70,
+          "top": 557,
+          "right": 118.23,
+          "bottom": 577,
+          "width": 48.23,
+          "height": 20
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Studio",
+        "message": "<div> \"Studio\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.467,
+        "lastSeen": 1.467,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.467
+        ]
+      },
+      {
+        "selector": "#fg0 > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 1494,
+          "width": 249.61,
+          "height": 35
+        },
+        "time": 1.467,
+        "rect": {
+          "left": 70,
+          "top": 1494,
+          "right": 319.61,
+          "bottom": 1529,
+          "width": 249.61,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "env · studio",
+        "message": "<div> \"env · studio\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.467,
+        "lastSeen": 1.467,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.467
+        ]
+      }
+    ],
+    "duration": 26.4,
+    "samples": [
+      1.467,
+      4.4,
+      7.333,
+      10.267,
+      13.2,
+      16.133,
+      19.067,
+      22,
+      24.933,
+      26.367
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 2,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1.467,
+      7.333,
+      13.2,
+      19.067,
+      24.933
+    ],
+    "checked": 2,
+    "passed": 2
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"Studio\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Studio",
+        "selector": "#fg0 > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 70,
+          "y": 557,
+          "width": 48.23,
+          "height": 20
+        },
+        "time": 0,
+        "times": [
+          0,
+          0
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 2.242,
+        "elements": [
+          {
+            "selector": "#fg0 > div:nth-of-type(1)",
+            "text": "Studio",
+            "fontPx": 16,
+            "time": 0,
+            "seconds": 2.242
+          },
+          {
+            "selector": "#fg0 > div:nth-of-type(2)",
+            "text": "env · studio",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 2.242
+          }
+        ]
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 26 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 21.16 s (2.24–23.40 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 2.242,
+        "seconds": 21.158,
+        "floorSeconds": 3,
+        "until": 23.4
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 212
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

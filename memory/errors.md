@@ -100,3 +100,10 @@ Before any risky step (new tool, new API, long render), grep this file for the t
 - youtu.be / www.youtube.com / i.ytimg.com return 403 from the agent proxy; yt-dlp not installed. Do not retry. Route: Manus prompt (prompts/research/manus-video-study.md). Environment not changed (owner did not ask).
 - 2026-12-16 (Opus): model change does not change network. With YouTube hosts allowed, YouTube still refuses datacenter IPs (bot check). Don't try to bypass it (denied). Use Drive (owner uploads the files) or text research.
 - 2026-12-16: Manus synthesis labelled sound numbers MEASURED that the tutor never said (VO −12…−6 dB, music −24…−18, pitch ±3–8 %). Cause: summariser filling gaps. Prevention: grep the transcript for each number before promoting; demote to U.
+
+## 2026-12-18 — template build errors
+- Env layer appended last in #root with z-index 0 covered the scenes (positioned later DOM wins) → `root.prepend(env)`.
+- HyperFrames lint: `<video data-start>` nested inside a timed `.clip` wrapper → wrong frames/disappears; make the video a top-level clip and animate clip-path on the video itself.
+- Inline HTML attribute quoting with font stacks ('Anton') broke style attr → text rendered at default size; use &quot; or DOM styles.
+- Syne 800 / wide faces overflowed fixed sizes → every headline goes through Fit.text; captions auto-fit.
+- Blender: applying rotation on a parent breaks children parented in world space → build a rig Empty and parent everything to it; text objects cannot apply rotation.

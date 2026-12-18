@@ -37,3 +37,10 @@ Newest first. Record the owner's words where possible.
 - Everything the agent needs later must live in the repo or on the owner's Drive folder (`training/DRIVE.md`): text/scripts → git; binaries → Drive + a row in DRIVE.md; every external resource → `memory/sources.md`. Update the agent (skills, knowledge, playbooks, memory) in the same session as the work.
 - Perplexity is the owner's research channel: prepare complete prompts under `prompts/research/`; the answers come back into `training/inbox/` and get distilled.
 - 2026-12-16: Owner works without a computer at times; keep going with what exists, store in memory, resume the file-based steps when the owner says the computer is back.
+
+## 2026-12-18 — owner feedback on the showcase templates (taste + process)
+- Backgrounds looked monotonous: always add environment layers + texture (toolkit/motion/env.js); some briefs may stay basic, others need texture — decide per brief.
+- Use different fonts and different caption positions/sizes per template; do NOT lock to one size or short copy only — fit long and short copy (Fit.text / captions fit).
+- Act as a master (30y motion design / 40y editing): ask "what is missing, what would a master do, how exactly" and do it; must not look AI-generated/slop (knowledge/18).
+- Nothing lives only in chat: templates go to Drive (05_TEMPLATES) and the agent (repo) is updated continuously in the same session.
+- 3D means real 3D motion elements (Blender) like After Effects explainers/viral edits, not only architecture; also captions with demonstrative elements on arbitrary videos; camera moves, tracking, smooth transitions, mograph-style editing.
