@@ -11,3 +11,6 @@ Default path for any new METASP video since 2026-12-18.
 7. Owner wants changes by hand → open `projecto.json` in the editor («Abrir ficheiro»).
 
 Repo: METASP_0, branch `claude/video-editor`. Examples: `video/script/examples/`.
+
+## Estilo Apple (2026-12-19)
+Usar `style: apple-claro|apple-escuro` e ler METASP_0/video/script/APPLE_STYLE.md (regras, receitas, elementos 3D). Agente sem Node: entregar só o JSON; o dono cola em Instruções → Criar vídeo editável → Exportar.

@@ -64,3 +64,7 @@ Decision: `templates/project-explainer` builds 9:16, 4:5, 1:1, 16:9 from one JSO
 - Why: a 31 s video renders in ~25 s; same instructions → same video; every layer stays editable.
 - Perplexity CapCut-class spec (5 parts) kept as reference only: METASP_0 `video/docs/spec/`.
 - Drive 05_TEMPLATES demos (from instructions): P1 A `196-pa8z8cf8gcbfkISCTd0AMRsfoGNDr`, todos-os-blocos 9:16 `161LTo9He9llNH0Rxr_wGAGnRin1lWuXj`, 16:9 `1EhW3SAJHTMXP-IszQzojhM09dTKxqbtc`.
+
+## 2026-12-19 · Estilo Apple + elementos 3D passaram para a app (METASP_0, ramo claude/video-editor, commit 1160033)
+- MVS tem estilos apple-claro/escuro, aurora, noir, swiss, brutal; blocos chat e bento; photo layout:card e panel:glass; `elements` 3D (coin/bars/text3d/device/check, WebM alfa; sem alfa no Safari iPhone, MP4 exportado OK); transições blur/rise; motion dolly; sons automáticos (swish no meio da transição, pop nos cartões).
+- Guias para agentes fracos: video/script/APPLE_STYLE.md, ASSETS.md, recipes/*.mvs.json (placeholders <<…>> avisados pelo compilador). Testes S01–S14 (14/14) e 30/30 do editor.
