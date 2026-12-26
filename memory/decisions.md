@@ -70,3 +70,5 @@ Decision: `templates/project-explainer` builds 9:16, 4:5, 1:1, 16:9 from one JSO
 - Guias para agentes fracos: video/script/APPLE_STYLE.md, ASSETS.md, recipes/*.mvs.json (placeholders <<…>> avisados pelo compilador). Testes S01–S14 (14/14) e 30/30 do editor.
 
 - 2026-12-26: 3 reverse-engineered templates live in METASP_0 (`claude/video-editor`, commit 21dd4ef): infografia (Rickshaw), documentario (Churchill/Holl), reel (opera reel). Examples built on the NEW P5 renders (Drive 04_Projects/P5). Analyses sit in `projects/reverse-churchill-doc` and `projects/reverse-opera-reel`.
+
+- 2026-12-26 · First five voice-over videos (infografia template): Bend (comece pelo projecto), Bands07 (o mestre já sabe fazer), Bands13 (um grande edifício), Bands12 (reformas), Bans06 (o erro no desenho). Scripts, trimmed voice and image list: METASP_0 `video/script/voz/`. Removed from audio: a stutter and a stray end phrase (Bands07), "estamos de Luanda" (Bans06).
