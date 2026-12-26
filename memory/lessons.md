@@ -108,3 +108,10 @@ A lesson that holds 3 times gets promoted into a `video-*` skill.
 - 2026-12-18 **VO-led ad = build from the transcript's timestamps**: scene starts = VO beats (generator `projects/p1-promo-casa-catalogo/make_proposals.py`: one beat list → 3 different edits). Full-bleed vertical crops of 16:9 CGI renders are far more cinematic than framed stages but need big sources (ours are 1920 px → ×2.3 upscale; ask for 4K exports). Wide elevations in 9:16 → `fit:"scan"` (pan) not a static crop.
 - 2026-12-18 A CTA that must hold ~15 s (phone numbers spoken slowly) must keep moving (slow push + finite pill pulses) or QC flags frozen frames; builder `cta` now does this.
 - 2026-12-18 **Coarse ASR transcript timestamps (1 s grid, drifting up to ~2 s) are NOT cut points.** Always derive beats from the audio itself: 20 ms RMS envelope → speech segments → phrase windows (split a merged segment by syllable count) → picture cuts on phrase starts. Re-check `loudnorm` output sample rate (it upsamples to 96 kHz → add `aresample=48000`). Final mix recipe: loudnorm I=-13.5 gives ≈ -14.3 LUFS measured on short files.
+
+## 2026-12-26 — voice videos from transcripts (METASP_0 video/)
+- Owner rule: each image appears ONCE in a video; one exterior per building; choose among all projects; **never the cathedral (P0)** in these videos.
+- Use only current renders from each project's render folder; never anything from the "apagar estes" folder.
+- Wide renders are shown whole in 9:16 (cards), not cropped to fill.
+- **Every spoken sentence must be on screen.** Videos 1–3 shipped once with sentences missing; run `python3 -I video/tools/check-coverage.py` before delivering (empty list = pass).
+- Pixabay: `video/tools/pixabay.py`; the key `PIXABAY_KEY` is on the Default cloud environment only (2026-12-26), so from the VIDEO agent environment run downloads in a second session there, or add the variable here. It rate-limits (HTTP 429): pause between searches. It had no African engineering team, no cut-out block wall and no Lubango pictures.
