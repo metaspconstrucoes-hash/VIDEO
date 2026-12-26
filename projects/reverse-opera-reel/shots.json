@@ -1,0 +1,413 @@
+{
+ "video": {
+  "w": 720,
+  "h": 1280,
+  "fps": 30,
+  "frames": 330,
+  "dur_s": 11.0,
+  "audio_s": 9.194
+ },
+ "cuts_frames": [
+  28,
+  51,
+  75,
+  100,
+  124,
+  154,
+  181,
+  210
+ ],
+ "cuts_s": [
+  0.933,
+  1.7,
+  2.5,
+  3.333,
+  4.133,
+  5.133,
+  6.033,
+  7.0
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "f0": 0,
+   "f1": 27,
+   "t0": 0.0,
+   "t1": 0.933,
+   "frames": 28,
+   "dur_s": 0.933,
+   "content": "Oslo Opera House from the fjord, low wide, water foreground (static/handheld)",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [-4.7, 3.7]",
+   "transition_in": "start (no fade-in)",
+   "texts": [
+    {
+     "id": "caption",
+     "text": "Norway's most unconventional Opera House"
+    }
+   ],
+   "icon_topright": "white",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 2,
+   "f0": 28,
+   "f1": 50,
+   "t0": 0.933,
+   "t1": 1.7,
+   "frames": 23,
+   "dur_s": 0.767,
+   "content": "Glass-and-gold wing close, fjord side, birds in sky",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [-0.3, 4.7]",
+   "transition_in": "none (hard cut, 0 frames)",
+   "texts": [
+    {
+     "id": "caption",
+     "text": "Norway's most unconventional Opera House"
+    }
+   ],
+   "icon_topright": "white",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 3,
+   "f0": 51,
+   "f1": 74,
+   "t0": 1.7,
+   "t1": 2.5,
+   "frames": 24,
+   "dur_s": 0.8,
+   "content": "Ground-level walk up the white marble roof ramp toward a glass wall, person walking away",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [7.3, 13.4]",
+   "transition_in": "none (hard cut, 0 frames)",
+   "texts": [
+    {
+     "id": "caption",
+     "text": "Norway's most unconventional Opera House"
+    }
+   ],
+   "icon_topright": "white",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 4,
+   "f0": 75,
+   "f1": 99,
+   "t0": 2.5,
+   "t1": 3.333,
+   "frames": 25,
+   "dur_s": 0.833,
+   "content": "Marble ramp beside glass facade, person with pram, tilted-up angle",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [-11, -9.4]",
+   "transition_in": "none (hard cut, 0 frames)",
+   "texts": [],
+   "icon_topright": "gradient",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 5,
+   "f0": 100,
+   "f1": 123,
+   "t0": 3.333,
+   "t1": 4.133,
+   "frames": 24,
+   "dur_s": 0.8,
+   "content": "Roof slope against clouds, silhouettes at the crest",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [-18.2, -1.4]",
+   "transition_in": "none (hard cut, 0 frames)",
+   "texts": [],
+   "icon_topright": "gradient",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 6,
+   "f0": 124,
+   "f1": 153,
+   "t0": 4.133,
+   "t1": 5.133,
+   "frames": 30,
+   "dur_s": 1.0,
+   "content": "High-angle over the roof plaza toward harbour/city, dark clouds",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [-1.1, 1.6]",
+   "transition_in": "none (hard cut, 0 frames)",
+   "texts": [],
+   "icon_topright": "gradient",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 7,
+   "f0": 154,
+   "f1": 180,
+   "t0": 5.133,
+   "t1": 6.033,
+   "frames": 27,
+   "dur_s": 0.9,
+   "content": "Interior: timber-clad curved wall + angled glass facade, looking up",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [-6.8, 2.7]",
+   "transition_in": "none (hard cut, 0 frames)",
+   "texts": [],
+   "icon_topright": "white",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 8,
+   "f0": 181,
+   "f1": 209,
+   "t0": 6.033,
+   "t1": 7.0,
+   "frames": 29,
+   "dur_s": 0.967,
+   "content": "Dusk exterior, blue hour, opera lit, moon; freeze-like still",
+   "move": "handheld footage as shot; digital zoom none (scale 1.00\u00b10.006); drift over clip dx,dy px = [0.8, -0.4]",
+   "transition_in": "none (hard cut, 0 frames)",
+   "texts": [],
+   "icon_topright": "white",
+   "overlay": "top-right glyph+handle (see overlays)"
+  },
+  {
+   "id": 9,
+   "f0": 210,
+   "f1": 329,
+   "t0": 7.0,
+   "t1": 11.0,
+   "frames": 120,
+   "dur_s": 4.0,
+   "content": "end card: still of shot 8 darkened x0.247 (black overlay ~75%), no blur",
+   "move": "none (static, drift <0.1px)",
+   "transition_in": "hard cut + hard darken step (0 frames); audio muted 7.00-7.33 s",
+   "texts": [
+    {
+     "id": "handle_big",
+     "text": "@ARCHITECTURE_HUNTER",
+     "appear_f": 216
+    }
+   ],
+   "icon": "big glyph centre; white f210-221, gradient f222-234 fade, hold to f286, fade to white f287-299"
+  }
+ ],
+ "overlays": {
+  "caption": {
+   "text": "Norway's most unconventional Opera House",
+   "f0": 0,
+   "f1": 74,
+   "x_px": [
+    104,
+    615
+   ],
+   "cx_pct": 49.9,
+   "cy_pct": 43.0,
+   "cap_h_px": 18,
+   "width_pct": 71,
+   "colour": "#FFFFFF",
+   "shadow": "~1px right,2px down, rgb(~30,30,40) a~0.7, blur<=1px",
+   "entrance": "none (present on frame 0)",
+   "exit": "hard removal on cut f75"
+  },
+  "glyph_topright": {
+   "bbox_px": [
+    632,
+    299,
+    666,
+    333
+   ],
+   "centre_pct": [
+    90.1,
+    24.7
+   ],
+   "size_px": 34,
+   "size_pct_w": 4.7,
+   "in": {
+    "f": [
+     6,
+     9
+    ],
+    "alpha": [
+     0.5,
+     1.0
+    ],
+    "scale": [
+     0.88,
+     1.0
+    ],
+    "note": "ghost rounded-square f6-7, circle f9, dot f12; stepped ~20fps"
+   },
+   "colour_timeline": [
+    {
+     "f": [
+      9,
+      61
+     ],
+     "state": "white #EEF8FC-ish (236,248,252)"
+    },
+    {
+     "f": [
+      62,
+      75
+     ],
+     "state": "white->conic gradient crossfade, linear 13f"
+    },
+    {
+     "f": [
+      75,
+      127
+     ],
+     "state": "gradient, rotating ~4.2deg/frame clockwise (~126deg/s)"
+    },
+    {
+     "f": [
+      127,
+      140
+     ],
+     "state": "gradient->white crossfade 13f"
+    },
+    {
+     "f": [
+      140,
+      209
+     ],
+     "state": "white (244,242,240)"
+    }
+   ]
+  },
+  "handle_topright": {
+   "text": "@ARCHITECTURE_HUNTER",
+   "bbox_px": [
+    515,
+    358,
+    666,
+    371
+   ],
+   "right_edge_pct": 92.5,
+   "cy_pct": 28.5,
+   "width_px": 151,
+   "cap_h_px": 13,
+   "colour": "#FFFFFF",
+   "in": {
+    "f": [
+     17,
+     24
+    ],
+    "alpha": [
+     0,
+     0.28,
+     0.66,
+     0.77,
+     0.9,
+     0.96,
+     0.99
+    ],
+    "ease": "out",
+    "note": "fade only, no travel"
+   },
+   "out": "stays to f209; hard removed at f210"
+  },
+  "endcard": {
+   "darken": {
+    "f": 210,
+    "factor": 0.247,
+    "ramp": "none (1-frame step)",
+    "blur": 0
+   },
+   "glyph_big": {
+    "bbox_px": [
+     312,
+     565,
+     407,
+     660
+    ],
+    "centre_pct": [
+     49.9,
+     47.9
+    ],
+    "size_px": 96,
+    "size_pct_w": 13.3,
+    "scale_keys": [
+     [
+      210,
+      0.98
+     ],
+     [
+      216,
+      1.09
+     ],
+     [
+      219,
+      0.9
+     ],
+     [
+      221,
+      0.9
+     ],
+     [
+      225,
+      1.0
+     ],
+     [
+      227,
+      1.0
+     ]
+    ],
+    "gradient": {
+     "in_f": [
+      221,
+      234
+     ],
+     "hold_f": [
+      234,
+      286
+     ],
+     "out_f": [
+      287,
+      299
+     ]
+    }
+   },
+   "handle_big": {
+    "bbox_px": [
+     223,
+     716,
+     495,
+     740
+    ],
+    "centre_pct": [
+     49.9,
+     56.9
+    ],
+    "width_px": 272,
+    "width_pct": 37.8,
+    "cap_h_px": 24,
+    "appear_f": 216,
+    "scale_keys": [
+     [
+      216,
+      1.1
+     ],
+     [
+      219,
+      0.9
+     ],
+     [
+      221,
+      0.9
+     ],
+     [
+      225,
+      1.0
+     ]
+    ],
+    "alpha": "1 on first frame"
+   }
+  }
+ },
+ "audio": {
+  "lufs_i": -12.5,
+  "true_peak_dbfs": 0.1,
+  "lra": 3.1,
+  "music_bpm": 129,
+  "silence_gap_s": [
+   7.0,
+   7.33
+  ],
+  "impact_s": 7.37,
+  "ends_s": 9.19
+ }
+}

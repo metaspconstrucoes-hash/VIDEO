@@ -54,3 +54,5 @@ Newest first. Record the owner's words where possible.
 - The owner may set timers ("5 past 5"): a scheduled message `trig_018e34jY6BQHpzLiiULcFvtm` was created to resume work at 05:05 Luanda time.
 
 - 2026-12-18 Owner recorded Script A (VO "Humpata 9", 49,56 s) and wants **3 different professional proposals** of the film: think like an After Effects master (VO-driven cuts, elements treated with intent, sound design per picture event). Owner adds a second phone number in the VO (924 26 48 96): on screen keep only WhatsApp +244 947 923 813 unless told otherwise.
+
+- 2026-12-26 (owner, templates): NO sound effects in videos (swish/pop/tick removed; "terrible"). Brand top-left = logo symbol first, then the name METASP, small. Transitions must be smooth: old content leaves while the new enters (no dead frames). Default music = Lil Uzi Vert instrumental (owner-supplied). Templates are saved and improved over time (METASP_0 `video/script/TEMPLATES.md`, library `T-*.json`).

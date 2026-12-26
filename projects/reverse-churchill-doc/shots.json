@@ -1,0 +1,509 @@
+{
+ "source": {
+  "w": 1280,
+  "h": 720,
+  "fps": 30,
+  "dur": 92.9,
+  "frames": 2787
+ },
+ "cuts_frames": [
+  123,
+  235,
+  362,
+  643,
+  808,
+  1069,
+  1124,
+  1221,
+  1444,
+  1664,
+  1787,
+  1932,
+  2085,
+  2245,
+  2380,
+  2603
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "f0": 0,
+   "f1": 122,
+   "frames": 123,
+   "t0": 0.0,
+   "t1": 4.1,
+   "dur": 4.1,
+   "type": "aerial",
+   "desc": "Top-down drone over forest canopy, house at left-centre, slow drift",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.058
+     ],
+     "dx_pct": -1.0,
+     "dy_pct": -0.7
+    },
+    "ease": "linear (constant velocity)",
+    "kind": "real drone move + 5.8% digital-equivalent growth"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 2,
+   "f0": 123,
+   "f1": 234,
+   "frames": 112,
+   "t0": 4.1,
+   "t1": 7.833,
+   "dur": 3.733,
+   "type": "forest-approach",
+   "desc": "Low gimbal/FPV walk down a forest path toward the white house; house grows as camera advances",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.25
+     ],
+     "dx_pct": -0.6,
+     "dy_pct": -0.2
+    },
+    "ease": "linear",
+    "kind": "forward dolly (parallax, 3D)"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 3,
+   "f0": 235,
+   "f1": 361,
+   "frames": 127,
+   "t0": 7.833,
+   "t1": 12.067,
+   "dur": 4.233,
+   "type": "exterior-detail",
+   "desc": "Drone slides past the round window of the house; interior visible through glass",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.1
+     ],
+     "dx_pct": 7.2,
+     "dy_pct": -4.7
+    },
+    "ease": "linear",
+    "kind": "lateral drone slide + slight push"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 4,
+   "f0": 362,
+   "f1": 642,
+   "frames": 281,
+   "t0": 12.067,
+   "t1": 21.433,
+   "dur": 9.367,
+   "type": "interior-reveal",
+   "desc": "Interior timber room: starts on skylight/ceiling, tilts/dollies down to the green chairs and bed",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      0.76
+     ],
+     "dy_pct": -78
+    },
+    "ease": "approx linear, handheld/gimbal",
+    "kind": "tilt-down + pull (3D)"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 5,
+   "f0": 643,
+   "f1": 807,
+   "frames": 165,
+   "t0": 21.433,
+   "t1": 26.933,
+   "dur": 5.5,
+   "type": "interior-bedroom",
+   "desc": "Bedroom wide with round window, almost static, tiny drift",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      0.984
+     ],
+     "dy_pct": -3.1
+    },
+    "ease": "near static",
+    "kind": "slow sliding dolly"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 6,
+   "f0": 808,
+   "f1": 1068,
+   "frames": 261,
+   "t0": 26.933,
+   "t1": 35.633,
+   "dur": 8.7,
+   "type": "interview-wide",
+   "desc": "Two architects seated in front of round window, static tripod. LOWER THIRDS on",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.0
+     ]
+    },
+    "ease": "static",
+    "kind": "none"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": [
+    {
+     "string": "Steven Holl\nPrincipal Architect",
+     "line1": "roman serif 40px",
+     "line2": "italic serif ~27px",
+     "pos_px": {
+      "x": 138,
+      "baseline1": 362,
+      "baseline2": 387
+     },
+     "t0": 26.933,
+     "t1": 35.633,
+     "in": "hard on at first frame of shot (no animation)",
+     "out": "hard off with cut"
+    },
+    {
+     "string": "Dimitra Tsachrelia\nAssociate Architect",
+     "pos_px": {
+      "x": 736,
+      "baseline1": 362,
+      "baseline2": 387
+     },
+     "t0": 26.933,
+     "t1": 35.633,
+     "in": "hard on",
+     "out": "hard off"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "f0": 1069,
+   "f1": 1123,
+   "frames": 55,
+   "t0": 35.633,
+   "t1": 37.467,
+   "dur": 1.833,
+   "type": "interview-closeup",
+   "desc": "Tight two-shot (him left, her right), face-level, shallow DOF",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      0.972
+     ],
+     "dx_pct": 1.4
+    },
+    "ease": "slow drift out",
+    "kind": "handheld-slight"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 8,
+   "f0": 1124,
+   "f1": 1220,
+   "frames": 97,
+   "t0": 37.467,
+   "t1": 40.7,
+   "dur": 3.233,
+   "type": "interview-wide",
+   "desc": "Wide, static, same set as shot 5 (no names)",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.0
+     ]
+    },
+    "ease": "static",
+    "kind": "none"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 9,
+   "f0": 1221,
+   "f1": 1443,
+   "frames": 223,
+   "t0": 40.7,
+   "t1": 48.133,
+   "dur": 7.433,
+   "type": "interview-medium",
+   "desc": "Medium two-shot with the man holding a book",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      0.975
+     ],
+     "dy_pct": -0.9
+    },
+    "ease": "slow drift",
+    "kind": "handheld-slight"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 10,
+   "f0": 1444,
+   "f1": 1663,
+   "frames": 220,
+   "t0": 48.133,
+   "t1": 55.467,
+   "dur": 7.333,
+   "type": "sketch-pan",
+   "desc": "Spiral sketchbook page, B/W watercolour, camera pans right to reveal a white model",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "pan_dx_pct_of_width": -49.8
+    },
+    "ease": "ease-in t^1.4 (accelerating, ends at speed)",
+    "kind": "2D pan across flat artwork"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 11,
+   "f0": 1664,
+   "f1": 1786,
+   "frames": 123,
+   "t0": 55.467,
+   "t1": 59.567,
+   "dur": 4.1,
+   "type": "sketch-pushin",
+   "desc": "Pencil+watercolour sketch with yellow-green discs, push-in",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.026
+     ]
+    },
+    "ease": "ease-in t^1.7",
+    "kind": "2D push-in on flat artwork"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 12,
+   "f0": 1787,
+   "f1": 1931,
+   "frames": 145,
+   "t0": 59.567,
+   "t1": 64.4,
+   "dur": 4.833,
+   "type": "sketch-pushin",
+   "desc": "Watercolour sketch of round window with orange floor, push-in",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.026
+     ]
+    },
+    "ease": "ease-in t^1.4",
+    "kind": "2D push-in on flat artwork"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 13,
+   "f0": 1932,
+   "f1": 2084,
+   "frames": 153,
+   "t0": 64.4,
+   "t1": 69.5,
+   "dur": 5.1,
+   "type": "interview-wide",
+   "desc": "Wide, static; man gestures, hand on wooden model",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.0
+     ]
+    },
+    "ease": "static",
+    "kind": "none"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 14,
+   "f0": 2085,
+   "f1": 2244,
+   "frames": 160,
+   "t0": 69.5,
+   "t1": 74.833,
+   "dur": 5.333,
+   "type": "interview-closeup",
+   "desc": "Tight on the man handling a white model",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      0.97
+     ],
+     "dy_pct": -5.9
+    },
+    "ease": "handheld",
+    "kind": "handheld"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 15,
+   "f0": 2245,
+   "f1": 2379,
+   "frames": 135,
+   "t0": 74.833,
+   "t1": 79.333,
+   "dur": 4.5,
+   "type": "interview-wide",
+   "desc": "Wide, static; man holds model to his face",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.0
+     ]
+    },
+    "ease": "static",
+    "kind": "none"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 16,
+   "f0": 2380,
+   "f1": 2602,
+   "frames": 223,
+   "t0": 79.333,
+   "t1": 86.767,
+   "dur": 7.433,
+   "type": "model-detail",
+   "desc": "Macro of 3D-printed white model cube on a wooden table, shallow DOF, slider move + focus shift",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.44
+     ],
+     "dx_pct": -1.8
+    },
+    "ease": "slider, approx linear",
+    "kind": "slider dolly-in (3D parallax)"
+   },
+   "transition_out": "hard cut (1 frame, no dissolve)",
+   "texts": []
+  },
+  {
+   "id": 17,
+   "f0": 2603,
+   "f1": 2786,
+   "frames": 184,
+   "t0": 86.767,
+   "t1": 92.9,
+   "dur": 6.133,
+   "type": "aerial-closing",
+   "desc": "Closing drone shot of the white house with round window, slow push/rotate",
+   "move": {
+    "from": {
+     "scale": 1.0
+    },
+    "to": {
+     "scale": [
+      1,
+      1.078
+     ],
+     "dx_pct": 3.9,
+     "dy_pct": -1.5
+    },
+    "ease": "linear",
+    "kind": "drone push"
+   },
+   "transition_out": "end of film (no fade)",
+   "texts": []
+  }
+ ]
+}
